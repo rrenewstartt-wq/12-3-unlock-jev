@@ -1,0 +1,7 @@
+episodes/*/renders/
+episodes/*/.hyperframes/
+episodes/*/node_modules/
+episodes/*/thumbnail/raw.png
+__pycache__/
+# 벤치마크 원본(채널의 저작물) — 분석용, 커밋하지 않는다
+data/benchmark/*/raw/
