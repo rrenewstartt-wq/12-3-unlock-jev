@@ -3,19 +3,17 @@
 cues q[i] is the scene-local start (s) of caption i; visuals land on their caption.
 """
 from scenes_kit import *  # noqa: F401,F403
-from scenes_kit import AMBER, INK, GROUND, wrap, clip, scene3d  # noqa: F401
+from scenes_kit import AMBER, INK, GROUND, BOARD, wrap, clip, scene3d, cam_shots, person_card  # noqa: F401
 
 
 def beach(sid, dur, q):
-    cam = f"""[
-      {{ t: 0, pos: [10, 5.2, 15], look: [0, 0.6, -2.6], fov: 34 }},
-      {{ t: {q[2] - 0.4}, pos: [6.5, 3.4, 9], look: [0, 0.5, -2.6], fov: 34 }},
-      {{ t: {q[2] + 1.8}, pos: [2.6, 1.25, 2.2], look: [0, 0.45, -2.5], fov: 32 }},
-      {{ t: {q[3] + 0.2}, pos: [1.25, 0.55, 0.1], look: [0, 0.18, -1.55], fov: 30 }},
-      {{ t: {q[3] + 2.6}, pos: [1.25, 0.55, 0.1], look: [0, 0.18, -1.55], fov: 30 }},
-      {{ t: {q[4] + 0.3}, pos: [0.85, 0.98, -1.95], look: [0.08, 0.62, -2.72], fov: 30 }},
-      {{ t: {dur}, pos: [0.78, 0.95, -2.03], look: [0.08, 0.62, -2.72], fov: 28 }}
-    ]"""
+    cam = cam_shots([
+        (0, [10, 5.2, 15], [0, 0.6, -2.6], 34),
+        (q[1] - 0.1, [6.5, 0.9, 6.0], [-0.5, 0.9, -2.8], 30),
+        (q[2], [2.6, 1.25, 2.2], [0, 0.45, -2.5], 32),
+        (q[3], [1.25, 0.55, 0.1], [0, 0.18, -1.55], 30),
+        (q[4], [0.95, 0.95, -1.75], [0.08, 0.58, -2.75], 30),
+    ], dur)
     opts = f'{{ mode: "morning", camera: {cam} }}'
     overlay = f"""    {clip('beach-date', q[0], q[2] - q[0] - 0.2, 'stamp disp', '1948.12.01<small>오전 6:30</small>')}
     {clip('beach-place', q[1], q[2] - q[1] - 0.2, 'place', '서머턴 해변<small>호주 애들레이드 남서쪽 약 11km</small>')}"""
@@ -32,14 +30,15 @@ def beach(sid, dur, q):
 
 
 def dusk(sid, dur, q):
-    cam = f"""[
-      {{ t: 0, pos: [4.2, 1.5, 4.6], look: [-1.6, 1.4, -3.6], fov: 36 }},
-      {{ t: {q[2] + 0.6}, pos: [3.4, 1.3, 3.2], look: [-1.2, 1.1, -3.2], fov: 34 }},
-      {{ t: {q[3] - 0.1}, pos: [2.0, 0.95, 1.5], look: [-0.7, 1.05, -2.9], fov: 36 }},
-      {{ t: {q[4]}, pos: [1.8, 0.9, 1.25], look: [-0.7, 1.05, -2.9], fov: 36 }},
-      {{ t: {q[5] + 1.0}, pos: [3.2, 1.4, 2.4], look: [0, 0.45, -2.5], fov: 33 }},
-      {{ t: {dur}, pos: [6.0, 2.4, 6.2], look: [-1.5, 1.3, -3.5], fov: 34 }}
-    ]"""
+    cam = cam_shots([
+        (0, [4.2, 1.5, 4.6], [-1.6, 1.4, -3.6], 36),
+        (q[1], [-6.2, 2.8, -7.4], [-2.3, 2.6, -4.7], 34),
+        (q[2], [2.0, 0.95, 1.5], [-0.7, 1.05, -2.9], 36),
+        (q[3], [1.5, 0.75, 0.3], [0.05, 0.6, -2.5], 32),
+        (q[4], [5.8, 0.55, 3.2], [-1.2, 2.6, -3.4], 36),
+        (q[5], [-1.0, 1.05, -1.75], [0.0, 0.7, -2.85], 30),
+        (q[6], [6.0, 2.4, 6.2], [-1.5, 1.3, -3.5], 34),
+    ], dur)
     opts = f'{{ mode: "dusk", camera: {cam}, cues: {{ arm: {q[3] + 0.3}, lampsOn: {q[4] + 0.2} }} }}'
     overlay = f"""    {clip('dusk-rew', q[0], q[1] - q[0] + 2.6, 'rew disp', '<span>◀◀</span> 하루 전')}
     {clip('dusk-time', q[1], dur - q[1], 'clock disp', '<b>11.30</b><i id="dusk-hh">오후 7:00</i>')}"""
@@ -60,14 +59,15 @@ def dusk(sid, dur, q):
 
 
 def station(sid, dur, q):
-    cam = f"""[
-      {{ t: 0, pos: [-5.5, 2.6, 7.5], look: [0, 1.4, 0], fov: 36 }},
-      {{ t: {q[1] + 0.4}, pos: [-2.2, 2.0, 3.8], look: [0, 1.15, 0], fov: 34 }},
-      {{ t: {q[3] - 0.3}, pos: [-1.2, 2.25, 2.0], look: [0, 1.1, 0], fov: 32 }},
-      {{ t: {q[4] + 0.3}, pos: [-0.5, 1.75, 1.1], look: [0.2, 1.15, 0.05], fov: 28 }},
-      {{ t: {q[5]}, pos: [0.7, 1.8, 1.3], look: [-0.25, 1.12, 0], fov: 28 }},
-      {{ t: {dur}, pos: [0.9, 2.0, 1.9], look: [-0.25, 1.12, 0], fov: 30 }}
-    ]"""
+    cam = cam_shots([
+        (0, [-5.5, 2.6, 7.5], [0, 1.4, 0], 36),
+        (q[1], [-2.2, 2.0, 3.8], [0, 1.15, 0], 34),
+        (q[2], [1.6, 2.6, 2.2], [0, 1.1, 0], 30),
+        (q[3], [-1.2, 2.25, 2.0], [0, 1.1, 0], 32),
+        (q[4], [-0.5, 1.75, 1.1], [0.2, 1.15, 0.05], 28),
+        (q[5], [-0.15, 1.6, 0.95], [-0.62, 1.07, 0.15], 30),
+        (q[6], [-3.6, 2.2, 4.2], [0, 1.2, 0], 34),
+    ], dur)
     opts = f'{{ camera: {cam}, cues: {{ open: {q[3] - 0.2}, thread: {q[3] + 0.4}, tie: {q[5] - 0.2} }} }}'
     overlay = f"""    {clip('st-date', q[0], q[2] - q[0], 'stamp disp', '1949.01.14<small>애들레이드 기차역 수하물 보관소</small>')}
     {clip('st-ticket', q[2], q[3] - q[2] + 0.2, 'ticket', '<b>맡긴 시각</b><span class="disp">1948.11.30 오전 11:00 이후</span><em>사망 추정 약 15시간 전</em>')}
@@ -106,12 +106,12 @@ def station(sid, dur, q):
 
 def ending(sid, dur, q):
     title_at = q[-1] + 2.6
-    cam = f"""[
-      {{ t: 0, pos: [0.9, 0.9, -1.6], look: [0, 0.5, -2.7], fov: 32 }},
-      {{ t: {q[2]}, pos: [3.2, 1.8, 3.2], look: [0, 0.5, -2.6], fov: 34 }},
-      {{ t: {title_at}, pos: [14, 9, 22], look: [0, 0.6, -2.6], fov: 34 }},
-      {{ t: {dur}, pos: [15, 9.6, 23.5], look: [0, 0.6, -2.6], fov: 34 }}
-    ]"""
+    cam = cam_shots([
+        (0, [0.95, 0.95, -1.75], [0.08, 0.58, -2.75], 30),
+        (q[1], [3.2, 1.2, 1.6], [0, 0.6, -2.6], 32),
+        (q[2], [7.0, 0.7, 6.5], [0, 0.9, -2.8], 34),
+        (q[3], [14, 9, 22], [0, 0.6, -2.6], 34),
+    ], dur, push=0.12)
     opts = f'{{ mode: "end", camera: {cam} }}'
     overlay = f"""    {clip('end-q1', q[1], q[3] - q[1] - 0.2, 'qlist', '<p id="end-qa">왜 상표를 잘라냈나</p><p id="end-qb">그날 밤 무슨 일이 있었나</p>')}
     {clip('end-title', title_at, dur - title_at, 'title', '<div class="disp"><em>73년</em> 만에<br/>이름을 찾은 해변의 남자</div><small>서머턴 맨 · 1948</small>', extra=' data-layout-allow-caption-zone')}"""
@@ -158,7 +158,7 @@ def evidence(sid, dur, q):
       </div>''')}
     {clip('ev-b', q[3], dur - q[3], 'phase-b', chr(10) + item_html + chr(10) + '      <div class="pocket-title disp">주머니 속 물건</div>')}"""
     css = """
-    .table { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 40%, #33363A 0%, #24272B 70%), #24272B; }
+    .table { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 42%, #1D1F22 0%, #0E0F11 78%); }
     .phase-a, .phase-b { position: absolute; inset: 0; }
     .jacket { position: absolute; left: 230px; top: 110px; width: 760px; height: 820px; }
     .jacket svg { position: absolute; left: 0; top: 0; filter: drop-shadow(0 24px 30px rgba(0,0,0,.45)); }
@@ -217,7 +217,7 @@ def counter(sid, dur, q):
         <div id="ct-row2" class="row"><span>그날 밤 무슨 일이 있었나</span><b id="ct-q" class="q">?</b><b id="ct-un" class="un disp">미상</b></div>
       </div>''')}"""
     css = """
-    .ctwrap { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 40%, #2A2D31 0%, #1C1E21 75%); }
+    .ctwrap { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 42%, #1D1F22 0%, #0E0F11 78%); }
     #ct-ledger, #ct-row1, #ct-row2, #ct-un { opacity: 0; }
     .top { position: absolute; left: 0; right: 0; top: 0; height: 1080px; transform-origin: 50% 0; }
     .axis { position: absolute; left: 220px; right: 220px; top: 230px; height: 12px; }
@@ -266,7 +266,7 @@ def autopsy(sid, dur, q):
       <div id="ap-card" class="card"><div class="head"><span class="disp">검안 소견</span><em>1948 · 남호주</em></div>{rh}</div>
       <div id="ap-quote" class="quote"><p class="disp">“자연사일 리가 없다”</p><small>병리학자 존 드와이어</small></div>''')}"""
     css = """
-    .apwrap { position: absolute; inset: 0; background: #23262A; }
+    .apwrap { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 42%, #1D1F22 0%, #0E0F11 78%); }
     .card { position: absolute; left: 150px; top: 110px; width: 1000px; background: #D9D5CC; color: #1E2125; padding: 50px 60px 30px; box-shadow: 0 30px 60px rgba(0,0,0,.45); }
     .head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 4px solid #1E2125; padding-bottom: 18px; margin-bottom: 14px; }
     .head span { font-size: 64px; }
@@ -346,14 +346,14 @@ def book(sid, dur, q):
       <div id="bk-press" class="tag t2"><b>눌린 자국</b><span>희미하게 눌린 글자</span></div>
       <svg id="bk-svg" class="links" width="1920" height="1080" viewBox="0 0 1920 1080"><path id="bk-path" d="M 600 312 C 900 312, 980 330, 1180 330" pathLength="100" stroke-dasharray="100 120" stroke-dashoffset="110"/></svg>
       <div id="bk-nurse" class="person">
-        <div class="sil"><b></b><i></i></div>
+        <div class="sil">{person_card(150, 180, sw=4)}</div>
         <div class="who"><small>전화번호 주인</small><b class="disp">간호사</b><span>해변 근처 거주</span></div>
       </div>
       <div id="bk-deny" class="deny disp">“모르는 사람입니다”</div>
       <div id="bk-stamp" class="stamp disp">미해독</div>''')}
     {clip('bk-re', 0.3, dur - 0.3, 'tag-re', '재현')}"""
     css = """
-    .bkwrap { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 40%, #2A2D31 0%, #1C1E21 75%); }
+    .bkwrap { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 42%, #1D1F22 0%, #0E0F11 78%); }
     #bk-phone, #bk-brace, #bk-torn, #bk-press, #bk-nurse, #bk-deny, #bk-stamp, #bk-cover .tear, #bk-code p { opacity: 0; }
     .cover { position: absolute; left: 150px; top: 120px; width: 780px; height: 820px; background: linear-gradient(135deg, #3C4A3E, #2E3A31); box-shadow: 0 30px 60px rgba(0,0,0,.5); }
     .ctitle { position: absolute; left: 70px; top: 40px; font-family: "EB Garamond", serif; font-size: 30px; letter-spacing: .2em; color: rgba(233,229,221,.62); }
@@ -373,12 +373,10 @@ def book(sid, dur, q):
     .t1 { left: 1000px; top: 160px; }
     .t2 { left: 1000px; top: 420px; }
     .links { position: absolute; left: 0; top: 0; }
-    .links path { fill: none; stroke: #F0A23B; stroke-width: 6; stroke-linecap: round; }
-    .person { position: absolute; left: 1190px; top: 210px; width: 600px; height: 250px; background: #D9D5CC; color: #1E2125; display: flex; align-items: center; gap: 34px; padding: 0 36px; box-shadow: 0 30px 50px rgba(0,0,0,.45); }
-    .sil { position: relative; width: 150px; height: 180px; background: #B9B4AC; overflow: hidden; flex: none; }
-    .sil b { position: absolute; left: 47px; top: 22px; width: 56px; height: 68px; border-radius: 50%; background: #6D6A66; }
-    .sil i { position: absolute; left: 18px; top: 104px; width: 114px; height: 110px; border-radius: 57px 57px 0 0; background: #4F4840; }
-    .who small { display: block; font-size: 30px; color: #4A4743; }
+    .links path { fill: none; stroke: #F0A23B; stroke-width: 4; stroke-linecap: round; }
+    .person { position: absolute; left: 1190px; top: 210px; width: 600px; height: 250px; color: #F3F0EA; display: flex; align-items: center; gap: 34px; padding: 0 36px; border: 3px solid #E9E5DD; background: #0E0F11; }
+    .sil { width: 150px; height: 180px; flex: none; }
+    .who small { display: block; font-size: 30px; color: rgba(233,229,221,.8); }
     .who b { display: block; font-weight: 400; font-size: 84px; line-height: 1.1; }
     .who span { display: block; font-size: 34px; }
     .deny { position: absolute; left: 1190px; top: 500px; width: 600px; text-align: center; font-size: 66px; color: #F3F0EA; }
@@ -449,14 +447,13 @@ def dna(sid, dur, q):
         {gen_labels}
         {branch(xs[0], 'ba')}{branch(xs[1], 'bb')}{branch_down(xs[2], 'bu')}
         {mids}
-        <g id="dn-anc"><circle class="anc" cx="{anc[0] - 30}" cy="{anc[1]}" r="26"/><circle class="anc" cx="{anc[0] + 30}" cy="{anc[1]}" r="26"/></g>
       </svg>"""
 
     # Database grid of anonymous profiles; two will match.
-    cols, rws, cw, ch, gx, gy = 10, 4, 130, 80, 26, 24
+    cols, rws, cw, ch, gx, gy = 11, 3, 100, 124, 24, 22
     x0 = 960 - (cols * cw + (cols - 1) * gx) / 2
     y0 = 380
-    hit = {12: "A", 27: "B"}
+    hit = {13: "A", 29: "B"}
     cards = []
     for i in range(cols * rws):
         r, c = divmod(i, cols)
@@ -464,12 +461,12 @@ def dna(sid, dur, q):
         y = round(y0 + r * (ch + gy))
         cls = "pc hit" if i in hit else "pc"
         cid = f' id="dn-hit{hit[i]}"' if i in hit else ""
-        cards.append(f'<div{cid} class="{cls}" style="left:{x}px;top:{y}px"><i></i><i></i><i></i></div>')
+        cards.append(f'<div{cid} class="{cls}" style="left:{x}px;top:{y}px">{person_card(cw, ch, color="rgba(233,229,221,.55)", sw=3)}</div>')
     # Where the two hits fly to (card centre onto node A/B).
     def hit_xy(i):
         r, c = divmod(i, cols)
         return x0 + c * (cw + gx) + cw / 2, y0 + r * (ch + gy) + ch / 2
-    (hax, hay), (hbx, hby) = hit_xy(12), hit_xy(27)
+    (hax, hay), (hbx, hby) = hit_xy(13), hit_xy(29)
     dxa, dya = round(A[0] - hax), round(A[1] - hay)
     dxb, dyb = round(B[0] - hbx), round(B[1] - hby)
 
@@ -485,14 +482,15 @@ def dna(sid, dur, q):
       <div id="dn-strip" class="strip"><span>머리카락 DNA</span><div class="bars">{bars}</div></div>
       <div id="dn-db" class="db"><div class="dbt">유전자 계보 데이터베이스</div>{"".join(cards)}</div>
       {svg}
-      <div id="dn-lab-a" class="nlab" style="left:{A[0] - 120}px;top:{A[1] + 58}px">먼 친척</div>
-      <div id="dn-lab-b" class="nlab" style="left:{B[0] - 120}px;top:{B[1] + 58}px">먼 친척</div>
-      <div id="dn-unk" class="unk disp" style="left:{U[0] - 60}px;top:{U[1] - 60}px">?</div>
+      <div id="dn-anc" class="anc2" style="left:{anc[0] - 112}px;top:{anc[1] - 62}px">{person_card(100, 124, sw=3)}{person_card(100, 124, sw=3)}</div>
+      <div id="dn-lab-a" class="nlab" style="left:{A[0] - 120}px;top:{A[1] + 72}px">먼 친척</div>
+      <div id="dn-lab-b" class="nlab" style="left:{B[0] - 120}px;top:{B[1] + 72}px">먼 친척</div>
+      <div id="dn-unk" class="unk" style="left:{U[0] - 50}px;top:{U[1] - 62}px"><svg width="100" height="124" viewBox="0 0 100 124"><rect x="2" y="2" width="96" height="120" rx="6" fill="#0E0F11" stroke="#F0A23B" stroke-width="4" stroke-dasharray="10 8"/></svg><b class="disp">?</b></div>
       <div id="dn-lab-u" class="nlab amber" style="left:{U[0] - 190}px;top:{U[1] + 72}px">기록이 끊긴 사람</div>
       <div id="dn-note" class="note">도식 · 실제 가계도 아님</div>
       <div id="dn-date" class="date disp">2022.07</div>
       <div id="dn-card" class="card">
-        <div class="before"><div class="sil"><b></b><i></i></div><s>신원 미상 · 1948</s></div>
+        <div class="before"><div class="sil">{person_card(220, 260, color="#4A4743", sw=5, fill="#C9C4BB")}</div><s>신원 미상 · 1948</s></div>
         <div class="arrow disp">→</div>
         <div class="after"><b class="disp">칼 ‘찰스’ 웹</b><em>Carl “Charles” Webb</em>
           <p id="dn-meta"><span>1905년생</span><span>멜버른 풋스크레이</span><span>전기 기술자</span></p></div>
@@ -500,7 +498,7 @@ def dna(sid, dur, q):
       <div id="dn-stamp" class="stamp">남호주 경찰 · 공식 확인 전</div>''')}"""
 
     css = f"""
-    .dnwrap {{ position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 40%, #2A2D31 0%, #1C1E21 75%); }}
+    .dnwrap {{ position: absolute; inset: 0; background: {BOARD}; }}
     #dn-strip, #dn-db .dbt, #dn-db .pc, #dn-lab-a, #dn-lab-b, #dn-unk, #dn-lab-u, #dn-note, #dn-date, #dn-card, #dn-stamp, #dn-anc, #dn-tree .mid, #dn-tree .gen, #dn-tree .guide {{ opacity: 0; }}
     .grave {{ position: absolute; inset: 0; }}
     .slab {{ position: absolute; left: 660px; top: 190px; width: 600px; height: 520px; background: linear-gradient(180deg, #8A8780, #5E5B56);
@@ -517,30 +515,26 @@ def dna(sid, dur, q):
     .bars i {{ display: block; height: 100%; }}
     .db {{ position: absolute; inset: 0; }}
     .dbt {{ position: absolute; left: 0; right: 0; top: 316px; text-align: center; font-size: 40px; color: rgba(233,229,221,.85); }}
-    .pc {{ position: absolute; width: 130px; height: 80px; background: #2F3236; border: 3px solid rgba(233,229,221,.25); padding: 12px 14px; }}
-    .pc i {{ display: block; height: 9px; margin-bottom: 11px; background: rgba(233,229,221,.3); }}
-    .pc i:nth-child(2) {{ width: 70%; }}
-    .pc i:nth-child(3) {{ width: 45%; }}
+    .pc {{ position: absolute; width: 100px; height: 124px; }}
+    .pc svg {{ display: block; }}
     .pc.hit {{ z-index: 3; }}
     .tree {{ position: absolute; left: 0; top: 0; overflow: visible; }}
     .guide {{ stroke: rgba(233,229,221,.12); stroke-width: 2; stroke-dasharray: 6 10; }}
     .gen {{ fill: rgba(233,229,221,.8); font-family: "Gothic A1"; font-size: 36px; }}
-    .tl {{ fill: none; stroke: #E9E5DD; stroke-width: 7; stroke-linecap: round; }}
+    .tl {{ fill: none; stroke: #E9E5DD; stroke-width: 4; stroke-linecap: round; }}
     .tl.bu {{ stroke: #F0A23B; }}
-    .mid {{ fill: #1C1E21; stroke: #E9E5DD; stroke-width: 5; }}
-    .anc {{ fill: #E9E5DD; }}
+    .mid {{ fill: #0E0F11; stroke: #E9E5DD; stroke-width: 4; }}
+    .anc2 {{ position: absolute; display: flex; gap: 24px; }}
     .nlab {{ position: absolute; width: 240px; text-align: center; font-size: 38px; color: #E9E5DD; }}
     .nlab.amber {{ width: 380px; color: #F0A23B; }}
-    .unk {{ position: absolute; width: 120px; height: 120px; border-radius: 50%; border: 5px dashed #F0A23B; color: #F0A23B;
-      font-size: 78px; display: flex; align-items: center; justify-content: center; background: #1C1E21; }}
+    .unk {{ position: absolute; width: 100px; height: 124px; color: #F0A23B; }}
+    .unk b {{ position: absolute; left: 0; right: 0; top: 30px; text-align: center; font-weight: 400; font-size: 64px; }}
     .note {{ position: absolute; right: 140px; top: 120px; font-size: 28px; color: rgba(233,229,221,.75); border: 2px solid rgba(233,229,221,.4); padding: 4px 14px 6px; }}
     .date {{ position: absolute; right: 140px; top: 190px; font-size: 96px; color: #E9E5DD; }}
     .card {{ position: absolute; left: 190px; right: 190px; top: 200px; height: 520px; background: #D9D5CC; color: #1E2125;
       display: flex; align-items: center; padding: 0 70px; gap: 50px; box-shadow: 0 40px 70px rgba(0,0,0,.5); }}
     .before {{ width: 360px; text-align: center; }}
-    .sil {{ position: relative; width: 220px; height: 260px; margin: 0 auto 24px; background: #B9B4AC; overflow: hidden; }}
-    .sil b {{ position: absolute; left: 70px; top: 36px; width: 80px; height: 96px; border-radius: 50%; background: #6D6A66; }}
-    .sil i {{ position: absolute; left: 30px; top: 150px; width: 160px; height: 160px; border-radius: 80px 80px 0 0; background: #4F4840; }}
+    .sil {{ width: 220px; height: 260px; margin: 0 auto 24px; }}
     .before s {{ font-size: 36px; text-decoration-thickness: 4px; text-decoration-color: #F0A23B; }}
     .arrow {{ font-size: 110px; color: #F0A23B; }}
     .after b {{ display: block; font-weight: 400; font-size: 138px; line-height: 1.05; }}
@@ -562,7 +556,7 @@ def dna(sid, dur, q):
         f'tl.to("#dn-strip", {{ y: -20, scale: 0.85, duration: 0.5, ease: "power2.inOut" }}, {q[1] + 0.8});',
         f'tl.fromTo("#dn-db .dbt", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.3 }}, {q[1] + 0.9});',
         f'tl.fromTo("#dn-db .pc", {{ opacity: 0, scale: 0.6 }}, {{ opacity: 1, scale: 1, duration: 0.25, stagger: {{ each: 0.012, from: "random", seed: 3 }} }}, {q[1] + 0.9});',
-        f'tl.to("#dn-db .pc.hit", {{ borderColor: "#F0A23B", backgroundColor: "#3A3329", duration: 0.2 }}, {q[1] + 2.0});',
+        f'tl.to("#dn-db .pc.hit svg *", {{ stroke: "#F0A23B", duration: 0.2 }}, {q[1] + 2.0});',
         f'tl.to("#dn-db .pc:not(.hit)", {{ opacity: 0, duration: 0.4 }}, {q[2] - 0.6});',
         f'tl.to(["#dn-strip", "#dn-db .dbt"], {{ opacity: 0, duration: 0.3 }}, {q[2] - 0.6});',
         f'tl.to("#dn-hitA", {{ x: {dxa}, y: {dya}, duration: 0.6, ease: "power2.inOut" }}, {q[2] - 0.5});',
@@ -591,7 +585,7 @@ def dna(sid, dur, q):
         # 4. date, then the '?' opens into the name card
         f'tl.fromTo("#dn-date", {{ opacity: 0, x: 30 }}, {{ opacity: 1, x: 0, duration: 0.5, ease: "power3.out" }}, {q[3]});',
         f'tl.to("#dn-unk", {{ scale: 1.25, duration: 0.15, yoyo: true, repeat: 1 }}, {q[3] + 0.6});',
-        f'tl.to(["#dn-tree", "#dn-hitA", "#dn-hitB", "#dn-lab-a", "#dn-lab-b", "#dn-lab-u", "#dn-unk", "#dn-date", "#dn-note"], {{ opacity: 0, duration: 0.35 }}, {q[4] - 0.35});',
+        f'tl.to(["#dn-tree", "#dn-anc", "#dn-hitA", "#dn-hitB", "#dn-lab-a", "#dn-lab-b", "#dn-lab-u", "#dn-unk", "#dn-date", "#dn-note"], {{ opacity: 0, duration: 0.35 }}, {q[4] - 0.35});',
         f'tl.fromTo("#dn-card", {{ opacity: 0, scale: 0.9, transformOrigin: "{U[0] - 190}px {U[1] - 200}px" }}, {{ opacity: 1, scale: 1, duration: 0.5, ease: "power3.out" }}, {q[4] - 0.1});',
         f'tl.fromTo("#dn-card .after b", {{ opacity: 0, x: 30 }}, {{ opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }}, {q[4] + 0.3});',
         f'tl.fromTo("#dn-card .after em", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.4 }}, {q[4] + 0.7});',

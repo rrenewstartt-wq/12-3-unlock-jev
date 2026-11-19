@@ -56,3 +56,34 @@ def scene3d(sid, dur, module, factory, opts, overlay="", tweens="", css=""):
     render(0);
     window.__timelines["{sid}"] = tl;"""
     return wrap(sid, dur, css, markup, script, module=True)
+
+
+def cam_shots(shots, end, push=0.06):
+    """Camera keys for a 3D scene cut into shots.
+
+    shots: [(t, pos, look, fov), ...] — each shot starts with a hard cut at t (the first at 0) and slowly
+    pushes `push` of the way toward its look point until the next shot. Returns a JS array literal.
+    """
+    keys = []
+    for i, (t, pos, look, fov) in enumerate(shots):
+        t_end = shots[i + 1][0] - 0.02 if i + 1 < len(shots) else end
+        p2 = [round(p + (l - p) * push, 3) for p, l in zip(pos, look)]
+        cut = ", cut: true" if i else ""
+        keys.append(f"{{ t: {round(t, 2)}, pos: {list(pos)}, look: {list(look)}, fov: {fov}{cut} }}")
+        keys.append(f"{{ t: {round(t_end, 2)}, pos: {p2}, look: {list(look)}, fov: {fov}, ease: \"linear\" }}")
+    return "[\n      " + ",\n      ".join(keys) + "\n    ]"
+
+
+BOARD = "radial-gradient(ellipse at 50% 42%, #1D1F22 0%, #0E0F11 78%)"  # diagram scenes: near-black board
+
+
+def person_card(w, h, color="#E9E5DD", sw=3, dashed=False, fill="#0E0F11", cls="pcard"):
+    """Outline person card (the diagram scenes' one icon for a person). Inline SVG, w x h px."""
+    dash = ' stroke-dasharray="10 8"' if dashed else ""
+    r = round(w * 0.16, 1)
+    return (f'<svg class="{cls}" width="{w}" height="{h}" viewBox="0 0 {w} {h}">'
+            f'<rect x="{sw / 2}" y="{sw / 2}" width="{w - sw}" height="{h - sw}" rx="6" fill="{fill}" stroke="{color}" stroke-width="{sw}"{dash}/>'
+            f'<circle cx="{w / 2}" cy="{round(h * 0.37, 1)}" r="{r}" fill="none" stroke="{color}" stroke-width="{sw}"/>'
+            f'<path d="M {round(w * 0.2, 1)} {round(h * 0.84, 1)} Q {round(w * 0.2, 1)} {round(h * 0.58, 1)} {w / 2} {round(h * 0.58, 1)} '
+            f'Q {round(w * 0.8, 1)} {round(h * 0.58, 1)} {round(w * 0.8, 1)} {round(h * 0.84, 1)}" fill="none" stroke="{color}" stroke-width="{sw}" stroke-linecap="round"/>'
+            f'</svg>')

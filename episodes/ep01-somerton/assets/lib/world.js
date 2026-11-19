@@ -155,14 +155,16 @@ export const ease = {
 
 export const clamp01 = (x) => Math.max(0, Math.min(1, x));
 
-// keys: [{t, pos:[x,y,z], look:[x,y,z], fov?}] sorted by t. Eased hold-and-move.
+// keys: [{t, pos:[x,y,z], look:[x,y,z], fov?, cut?}] sorted by t. Eased hold-and-move;
+// a key with cut: true is a hard cut — the camera jumps to it at its t instead of travelling there.
 export function cameraAt(keys, t) {
   if (t <= keys[0].t) return keys[0];
   for (let i = 0; i < keys.length - 1; i++) {
     const a = keys[i];
     const b = keys[i + 1];
+    if (t < b.t && b.cut) return a;
     if (t <= b.t) {
-      const k = ease.sine(clamp01((t - a.t) / (b.t - a.t)));
+      const k = (b.ease === "linear" ? (x) => x : ease.sine)(clamp01((t - a.t) / (b.t - a.t)));
       const mix = (u, v) => u.map((x, j) => x + (v[j] - x) * k);
       return {
         pos: mix(a.pos, b.pos),

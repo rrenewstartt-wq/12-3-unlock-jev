@@ -126,6 +126,7 @@ export function createBeach(stage, opts) {
     light.position.set(x, 6.0, -3.2);
     light.target.position.set(x + 0.6, 0, 0.5);
     if (i === 1) {
+      light.target.position.set(0.2, 0.4, -2.4); // the lamp nearest the man lights him
       light.castShadow = true;
       light.shadow.mapSize.set(1024, 1024);
       light.shadow.bias = -0.0005;

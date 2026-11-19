@@ -42,11 +42,11 @@ def captions_comp():
     return f"""<template>
   <style>
     #root {{ position: absolute; inset: 0; pointer-events: none; }}
-    .cap {{ position: absolute; left: 0; right: 0; bottom: 92px; text-align: center; }}
+    .cap {{ position: absolute; left: 0; right: 0; bottom: 74px; text-align: center; }}
     .cap span {{
       display: inline-block; font-family: "Gothic A1", sans-serif; font-weight: 500;
-      font-size: 46px; line-height: 1.25; letter-spacing: -0.01em; color: #F3F0EA;
-      background: rgba(10, 11, 13, 0.62); padding: 10px 26px 12px; border-radius: 4px;
+      font-size: 40px; line-height: 1.25; letter-spacing: -0.01em; color: #F6F3EE; padding: 6px 18px 8px;
+      text-shadow: 0 0 3px rgba(0,0,0,.95), 0 2px 10px rgba(0,0,0,.85), 0 0 22px rgba(0,0,0,.55);
     }}
   </style>
   <div id="root" data-composition-id="captions" data-width="1920" data-height="1080">
@@ -67,14 +67,32 @@ PEAK = {"whoosh-cinematic": 2.5, "whoosh": 0.16, "whoosh-short": 0.16, "impact-b
 
 
 def sfx_tags():
-    tags = []
+    tags, lanes = [], {}  # lane -> end time (Studio lanes only; the render mixes everything)
     events = S.sfx_events(DATA) if hasattr(S, "sfx_events") else []
     for n, (f, hit, vol) in enumerate(sorted(events, key=lambda e: e[1])):
         start = round(max(0.0, hit - PEAK[f]), 2)
+        dur = round(min(DUR[f], TOTAL - start), 2)
+        lane = next(l for l in [3, 5, 6, 7, 8, 9] if lanes.get(l, -1) <= start)
+        lanes[lane] = start + dur
         tags.append(
             f'      <audio id="sfx-{n}" class="clip" src="assets/sfx/{f}.mp3" data-start="{start}" '
-            f'data-duration="{round(min(DUR[f], TOTAL - start), 2)}" data-track-index="3" data-volume="{vol}"></audio>'
+            f'data-duration="{dur}" data-track-index="{lane}" data-volume="{vol}"></audio>'
         )
+    return "\n".join(tags)
+
+
+def voice_tags():
+    """One <audio> per narrated caption, when data/script.json was timed to an imported voice."""
+    if not DATA.get("voice"):
+        return ""
+    durs = json.loads((ROOT / "data" / "voice.json").read_text(encoding="utf-8"))["durations"]
+    tags = []
+    for sc in DATA["scenes"]:
+        for c in sc["captions"]:
+            f = ROOT / "assets" / "voice" / f'{c["id"]}.wav'
+            if f.exists() and c["id"] in durs:
+                tags.append(f'      <audio id="vo-{c["id"]}" class="clip" src="assets/voice/{c["id"]}.wav" data-start="{c["start"]}" '
+                            f'data-duration="{durs[c["id"]]}" data-track-index="4" data-volume="1"></audio>')
     return "\n".join(tags)
 
 
@@ -112,6 +130,7 @@ def index(durs):
 {hosts}
       <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="{TOTAL}" data-track-index="2" data-track-kind="captions" data-width="1920" data-height="1080" style="z-index:60"></div>
 {sfx_tags()}
+{voice_tags()}
       <div id="grain-wrap" data-layout-ignore style="position:absolute;inset:0;overflow:hidden;z-index:50;pointer-events:none"><div id="grain"></div></div>
       <div id="vignette" data-layout-ignore></div>
     </div>
