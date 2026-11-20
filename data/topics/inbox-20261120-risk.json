@@ -1,0 +1,182 @@
+{
+  "_meta": {
+    "reviewer": "risk-reviewer",
+    "date": "2026-11-20",
+    "note": "법률 자문 아님. 웹 확인은 검색 결과 요약 수준이며, 이 세션에서 해외 언론 사이트 직접 열람(WebFetch)이 네트워크 설정으로 막혀 원문 대조는 못 함. 한국 유튜브 기존 영상 수는 검색 도구가 유튜브를 색인하지 않아 확인 못 함(covered.json 중복은 6건 모두 없음). 각 편 게시 직전 '진행 중 절차 없음'·수사 상태를 다시 확인할 것.",
+    "needs_human": [
+      "diego-fernandez-lima-coghlan-1984",
+      "bernarda-vera-chile-1973",
+      "camilo-torres-remains-1966",
+      "rubens-paiva-1971"
+    ]
+  },
+  "reviews": [
+    {
+      "slug": "diego-fernandez-lima-coghlan-1984",
+      "risk": 4,
+      "decision": "사람 판단 필요 (진행 시 조건부)",
+      "needs_human": true,
+      "human_question": "유골이 나온 곳이 판결 없이 수사를 받는 생존 인물(집 소유주 가족의 아들)의 집 마당이다. 실명을 빼도 '그 집'을 재연하면 그 사람을 지목하는 효과가 남는다. 수사가 결론 날 때까지 보류할지, '한 주택'으로 일반화해 지금 진행할지.",
+      "risk_notes": "지목: 집 소유주 가족의 아들(피해자의 옛 동급생)은 2025-10 은닉 혐의로 면소(sobreseimiento) → 2025-11 항소법원이 면소를 무효로 하고 살인·은닉으로 다시 수사하라고 함. 2026-08-05 날짜로 '다시 면소' 기사(Sitio Andino)가 있으나 날짜가 잘못 붙었을 수 있어 현재 상태 미확정 — 어느 쪽이든 판결 없는 생존인이 수사 대상이다. 실명 금지는 물론, 유골이 '그 집 마당'에서 나왔다는 사실 자체가 지목 효과를 낸다 → 집 외관·주소·가족 구성 재연 금지, '한 주택의 마당'으로 일반화. 피해자 형이 방송에서 '그 집에 살인자가 있다'고 한 발언은 인용하지 않는다. 살인죄 공소시효(15년) 만료는 사실로 서술 가능. 사생활: 어머니·형은 언론에 공개 활동했지만 '유족'으로만. 2025-08 한 증인의 성적 비방 발언은 다루지 않는다(피해자 조롱). 미성년자: 피해자 16세 — 사망자이고 가족이 이름·사진을 공개했으나 학교·동급생 관계는 '같은 학교를 다녔다' 이상 쓰지 않는다. 유명인: 고(故) 구스타보 세라티는 사건과 무관 — '세라티 집' 프레임은 고인과 그 유족을 클릭 미끼로 끌어들이므로 제목·썸네일에 이름 금지, 본문에서 '유명 가수가 한때 살던 옆집' 정도. 묘사: 흉기 흔적 보도는 감정서 미확인 — 상처·유골 상태 묘사 금지, 유골 실사 금지. 저작물: 2026 단행본(Planeta) 구성·문장 차용 금지, 넷플릭스 등 영상물은 확인 못 함. 한국 유튜브: 검색 도구로 유튜브를 확인할 수 없어 미확인, covered.json 중복 없음. 플랫폼: 묘사만 지키면 일반 수준.",
+      "must_avoid": [
+        "집 소유주 가족(특히 수사 대상인 아들)의 실명·얼굴·직업, 집 외관·주소 재연",
+        "'범인은 그 집 사람' 암시, 형의 지목 발언 인용",
+        "증인의 피해자 성적 비방 발언",
+        "제목·썸네일에 '세라티' 이름",
+        "상처·유골 상태 묘사, 실사 사진",
+        "수사 상태(면소/재수사)를 확인 없이 단정"
+      ],
+      "safe_phrasing": [
+        "'2025년 5월, 부에노스아이레스의 한 주택 마당 공사 중 사람 뼈가 나왔습니다.'",
+        "'아르헨티나 법의인류학팀은 DNA로 이 유골이 1984년 사라진 디에고라고 확인했습니다.'",
+        "'살인죄는 공소시효가 지나 처벌할 수 없습니다. 누가 그를 그곳에 묻었는지는 아직 법원이 판단하지 않았습니다.'",
+        "'가족은 41년 만에 그를 돌려받았습니다.'"
+      ],
+      "risk_sources": [
+        "https://www.canal26.com/policiales/2025/10/27/caso-del-crimen-de-diego-fernandez-lima-cristian-graf-fue-sobreseido/",
+        "https://www.canal26.com/policiales/2025/11/29/reabren-la-causa-por-el-crimen-de-diego-fernandez-lima-cristian-graf-otra-vez-investigado-por-homicidio-y-encubrimiento/",
+        "https://www.sitioandino.com.ar/policiales/fin-una-causa-historica-la-justicia-sobreseyo-cristian-graf-el-crimen-que-fernandez-lima-n5710826",
+        "https://www.cadena3.com/noticia/ahora-pais/en-esa-casa-esta-el-asesino-duro-descargo-del-hermano-de-diego-fernandez-lima_479635"
+      ]
+    },
+    {
+      "slug": "natalee-holloway-aruba-2005",
+      "risk": 3,
+      "decision": "조건부 진행",
+      "needs_human": false,
+      "human_question": null,
+      "risk_notes": "지목: 조란 판 데어 슬롯은 2010년 페루 살인으로 유죄(복역 중)이고, 2023년 미국 연방법원에서 홀러웨이 어머니 상대 갈취·전신사기 유죄를 인정(20년)하는 협상 과정에서 홀러웨이 살해를 자백했다. 홀러웨이 살해로는 기소·판결 없음 → '자백했다'·'유죄 협상에서 털어놓았다'까지, '살인범으로 확정' 금지. 자백 내용(시신 처리 등)은 그의 진술일 뿐이며 일부 보도는 아루바 당국이 진술 일부를 의심했다고 전함 — '그의 진술에 따르면'. 2005년 함께 체포됐던 형제 2명은 기소된 적 없음 → 이름·얼굴 금지. 재판: 2026년 3~4월 어머니가 네덜란드에 살인 혐의 형사 고소, 아루바 검찰이 기록을 네덜란드로 넘김 — 기소 결정 전 단계(판결 전 재판은 아님). 네덜란드 검찰이 기소하면 hard_exclude '재판 진행 중' → 게시 직전 확인, 기소 시 보류. 유족: 어머니는 2017년 Oxygen 다큐 시리즈를 무모하다며 소송한 적 있음 — 확인 안 된 유골·시신 위치 주장을 재연하면 같은 문제 → 다루지 않는다. 저작물: 넷플릭스 'Taken: Natalee Holloway'(2026-11-04, 3부작, 28개국 1위) 공개 직후 — FBI 함정수사 영상·인터뷰 화면 사용 금지, 다큐의 구성·인터뷰 흐름을 따르지 않고 법무부 발표·법정 기록으로 장면을 짠다. Lifetime 영화(2009, 2011)도 있음. 묘사: 자백에 '성적 접근을 거부하자 폭행' 내용 — 폭행 방법·도구 묘사 금지, 성적 요소 선정 금지. 판 데어 슬롯의 2025-12 교도소 자해 시도 보도 — 방법 언급 금지, 다룬다면 자살예방상담전화 109 안내. 페루 피해자는 '다른 여성'으로. 미성년자 아님(18세). 한국 유튜브: 검색 도구로 확인 못 함 — 넷플릭스 1위 직후라 국내 채널이 몰릴 가능성이 커 novelty 2 유지가 맞다. 플랫폼: 일반 수준.",
+      "must_avoid": [
+        "'살인범으로 확정'·'살인죄 유죄' 표현(살해 혐의 기소·판결 없음)",
+        "2005년 함께 체포된 형제 2명의 실명·얼굴",
+        "넷플릭스 다큐의 영상·인터뷰·FBI 함정수사 화면, 다큐 구성 모방",
+        "확인 안 된 유골·시신 위치 주장 재연",
+        "폭행 방법·도구, 성적 요소의 선정적 묘사",
+        "자해 시도 방법"
+      ],
+      "safe_phrasing": [
+        "'그는 2023년 미국 법정에서 갈취 혐의 유죄를 인정하면서, 그날 밤 나탈리를 숨지게 했다고 털어놓았습니다.'",
+        "'그러나 그는 나탈리의 죽음으로는 어떤 나라에서도 재판을 받은 적이 없습니다.'",
+        "'시신은 지금도 찾지 못했습니다. 바다에 버렸다는 건 그의 말입니다.'",
+        "'2026년, 어머니는 네덜란드에 그를 고소했습니다. 기소 여부는 아직 정해지지 않았습니다.'"
+      ],
+      "risk_sources": [
+        "https://nltimes.nl/2026/04/03/aruba-hands-nathalee-holloway-disappearance-case-dutch-authorities",
+        "https://www.bes-reporter.com/news/aruba/87171/natalee-holloways-mother-files-criminal-complaint-in-the-netherlands-against-joran-van-der-sloot",
+        "https://www.dutchnews.nl/2023/10/a-plea-deal-and-a-confession-end-the-natalee-holloway-case",
+        "https://www.courthousenews.com/natalee-holloways-mom-sues-oxygen-network-for-35-million/",
+        "https://nltimes.nl/2026/08/21/dutch-murder-convict-joran-van-der-sloot-says-threatened-peru-prison"
+      ]
+    },
+    {
+      "slug": "marcos-panissa-parana-1989",
+      "risk": 2,
+      "decision": "조건부 진행",
+      "needs_human": false,
+      "human_question": null,
+      "risk_notes": "지목: 판결 경과가 복잡하다 — 1991년 유죄(20년 6개월) → 1992년 다시 재판(9년) → 1995년 세 번째 재판 불출석·도주 → 2008년 배심 유죄(21년 6개월 또는 19년 6개월, 출처마다 다름). 2008년 판결이 확정(trânsito em julgado)됐는지 미확인이고, 2026-04 체포 뒤 변호인이 '체포의 적법성을 검토하고 형의 재심(revisão)을 구하겠다'고 밝힘. 판결 뒤의 절차라 hard_exclude(판결 전 재판)에는 걸리지 않지만, 확정 여부를 확인하기 전에는 '유죄 판결을 받았다'까지만(형량 숫자 단정 금지). 실명은 판결받은 본인만. 파라과이에서 쓴 가짜 이름은 새 가족이 같은 성을 쓸 수 있으므로 화면·자막에 쓰지 않는다 → '가짜 이름'으로. 새 가족: 파라과이 경찰은 가족이 과거를 몰랐을 것이라 함 — 무고한 사인, 자녀(미성년 여부 미상)·배우자 신원·사진·사는 마을 금지. 피해자 유족 실명 금지, 피해자 이름은 판결·보도 범위에서 최소한으로. 묘사: 국내외 기사 제목이 '72회 자상'을 앞세움 — 제목·썸네일에 숫자 금지, 본문도 범행 재연 없이 '잔혹하게 살해' 수준. 여성 살해·가정폭력 사건이므로 피해자 탓 서사 금지. 한국 유튜브: 확인 못 함(브라질 지역 뉴스라 적을 것으로 추정). 플랫폼: 묘사만 지키면 일반 수준.",
+      "must_avoid": [
+        "형량·확정 여부 단정(출처 엇갈림, 변호인 재심 추진)",
+        "파라과이 가짜 이름, 새 가족(배우자·자녀)의 신원·사진·마을",
+        "피해자 유족 실명",
+        "제목·썸네일의 '72회' 숫자, 범행 재연",
+        "피해자 탓·치정극 식 서사"
+      ],
+      "safe_phrasing": [
+        "'그는 전처를 살해한 혐의로 유죄 판결을 받았지만, 한 번도 형을 살지 않았습니다.'",
+        "'그는 다른 이름으로 국경을 넘었습니다.'",
+        "'파라과이 경찰은 그의 새 가족이 과거를 몰랐던 것으로 보인다고 밝혔습니다.'",
+        "'변호인은 형을 다시 따져 보겠다고 했습니다.'"
+      ],
+      "risk_sources": [
+        "https://www.lanacion.com.py/pais/2026/04/16/senad-captura-a-profugo-brasileno-tras-mas-de-30-anos-de-busqueda/",
+        "https://www.correio24horas.com.br/brasil/homem-que-matou-ex-esposa-com-72-facadas-e-preso-no-exterior-30-anos-apos-crime-0426",
+        "https://www.portaltela.com/noticias/geral/2026/04/19/condenado-por-matar-ex-mulher-brasileiro-que-fugiu-ao-paraguai-revela-segredo/"
+      ]
+    },
+    {
+      "slug": "bernarda-vera-chile-1973",
+      "risk": 5,
+      "decision": "보류 권고 (사람 판단 필요)",
+      "needs_human": true,
+      "human_question": "이야기의 중심이 살아 있는 고령의 사인(私人) 본인이고, 이름 자체가 사건명이라 익명화가 안 된다. 칠레 국가법무위원회(CDE)가 본인·가족에 대한 고소와 연금 반환을 검토 중이고, 정당의 부정수급 고소도 걸려 있다. '왜 52년간 연락이 없었나'를 건드리면 판결 없는 생존인의 동기를 추측하는 구조가 된다 — 절차가 정리될 때까지 보류할지, 아니면 '국가 기록이 어떻게 틀렸나'로만 좁혀 진행할지.",
+      "risk_notes": "지목·생존인: 본인은 범죄 혐의로 기소된 적 없는 생존 고령 사인이지만 사실상 이야기의 주인공이자 의문의 대상. 2025-10 정당(PNL)·변호사가 '국가 급부 부정 수급' 혐의로 당시 법무장관·인권 프로그램 책임자 등을 고소(진행 상태 미확인), 2026-07 DNA 확인 직후 법무부가 감사(sumario)를 열고 CDE에 자료를 넘김 — CDE가 본인 상대 고소·가족 연금 반환을 검토 중(결정 미확인). 본인·가족이 형사·민사 절차의 잠재 대상이므로 '두려움인가 속임수인가'류 동기 추측은 hard_exclude 1번에 근접. 사생활: 연금을 받아 온 딸 등 칠레 자녀 실명 금지, 아르헨티나 거주지(마을 이름 포함 여부도 사람 판단)·현재 모습 금지. 정치: 칠레에서 '실종자 명단이 부풀려졌다'는 주장과 '부정주의(negacionismo)' 반박이 맞붙은 여야 쟁점이 됐고, 실종자 가족 단체도 갈라짐 — 어느 쪽 서사로도 읽힌다. 레티그 보고서의 수천 명 피해를 상대화하는 콘텐츠로 소비될 위험(유튜브의 '잘 기록된 폭력 사건 부정' 금지 정책과도 인접). 1973년 체포 경위·체포 주체가 불명(날짜·장소 엇갈림)이라 '군에 체포됐다'도 단정하기 어렵다. 2012년 전 MIR 활동가 책의 '실종되지 않았다' 증언은 증언으로만. 회피 방법이 있긴 하다: 동기·가족 수급은 다루지 않고 '국가 기록이 어떻게 틀렸고 어떻게 바로잡혔나'만 — 그러나 그러면 떡밥(살아 있었다)의 핵심 질문을 피해야 해 영상이 약해진다. 한국 유튜브: 확인 못 함(국내 보도 거의 없을 것으로 추정). 플랫폼: 묘사 위험은 낮으나 정치·명예 위험이 높다.",
+      "must_avoid": [
+        "본인의 동기 추측('숨었다'·'속였다'·'사기')",
+        "자녀·가족 실명, 연금 수급 금액·수급자 특정",
+        "현재 모습·거주지 사진, 아르헨티나 주소",
+        "이 사례로 실종자 명단 전체나 군사정권 피해를 의심하게 만드는 서술",
+        "정치인·정당 공방 인용(어느 쪽이든)",
+        "1973년 체포 주체·경위 단정"
+      ],
+      "safe_phrasing": [
+        "'칠레 법원은 2026년 7월, DNA 검사로 아르헨티나에 사는 한 여성이 베르나르다 베라 본인이라고 확인했습니다.'",
+        "'국가 보고서는 52년 동안 그녀를 실종자로 기록하고 있었습니다.'",
+        "'그동안 왜 연락이 없었는지는 공식적으로 밝혀진 바가 없습니다.'"
+      ],
+      "risk_sources": [
+        "https://www.theclinic.cl/2026/07/27/desde-una-querella-hasta-restituir-los-dineros-de-la-pension-que-recibia-su-familia-los-escenarios-judiciales-que-podria-enfrentar-bernarda-vera/amp/",
+        "https://www.pauta.cl/actualidad/2026/07/29/ministerio-de-justicia-abre-sumario-por-caso-bernarda-vera-y-remite-antecedentes-al-cde.html",
+        "https://www.eldinamo.cl/politica/2025/10/03/pnl-y-udi-presentan-querella-y-denuncia-la-ofensiva-contra-el-ministro-cordero-por-caso-de-bernarda-vera/",
+        "https://www.theclinic.cl/2025/10/04/camila-vallejo-y-denuncias-contra-cordero-por-el-caso-bernarda-vera-aqui-hay-una-utilizacion-politica-irresponsable-mezquina-inhumana-negacionista/"
+      ]
+    },
+    {
+      "slug": "camilo-torres-remains-1966",
+      "risk": 3,
+      "decision": "조건부 진행 (사람 판단 필요)",
+      "needs_human": true,
+      "human_question": "주인공이 현재 활동 중인 무장단체 ELN(미국 지정 해외테러단체)의 상징 인물이고, 유해 발견을 ELN이 먼저 발표했으며, 대통령의 '예우' 발언으로 선거철 정쟁이 됐다. 유해 인도·안치를 다투는 소송(tutela)도 계류 중이다. 채널이 이 정치 소재를 감당할지, 소송 결과를 기다릴지.",
+      "risk_notes": "성격: 범죄 미제가 아니라 내전기 정치·종교 인물의 유해 신원 확인. 정치: 2026-01-23 ELN이 '시신을 찾았다'고 먼저 발표하고 국립대 안치를 요구, 페트로 대통령이 '예우' 언급 → 게릴라에게 예우하느냐는 비판, 선거해 정쟁. 플랫폼: 유튜브 폭력적 극단주의 정책 — 지정 단체 미화·선전물 금지. ELN 깃발·로고·선전 영상·구호 사용 금지, 토레스를 '영웅·순교자' 또는 '테러리스트'로 규정하지 않고 '사제였다가 게릴라에 합류해 첫 교전에서 숨졌다'는 사실 서술만. 교전 재연·시신 묘사 금지. 소송: 2026년 행정법원 tutela 2건(신원 확인·인도 절차 문제 / 국립대 예배당 납골당 허가 문제) 결과 미확인 → '예배당에 안치됐다'를 최종 결말처럼 말하지 않는다. 사실: 신원 확률(99% vs 99.99%)·인도일(15일 vs 17일) 엇갈림 → 공식 발표문 확인 전 수치 생략. '군이 시신을 숨겼다'는 보도는 있으나 1차 근거 미확인 → '매장 위치는 공개되지 않았다'. 유족: 동생은 생전 정치적 이용에 반대했다는 보도 — 가족을 어느 진영 편으로 그리지 않는다, 생존 친족 실명 금지. 1966년 교전 관련 군인 실명 금지(생존 여부 미상). 수색을 이끈 신부 등은 공개 발언 범위에서만. 한국 유튜브: 확인 못 함(거의 없을 것으로 추정) — 대신 한국 시청자에게 낯설다(audience 2).",
+      "must_avoid": [
+        "ELN 깃발·로고·선전 영상·구호",
+        "토레스를 영웅·순교자 또는 테러리스트로 규정하는 표현",
+        "'군이 시신을 숨겼다' 단정",
+        "계류 중인 소송을 무시하고 안치를 최종 결말로 서술",
+        "교전 재연·시신 묘사",
+        "생존 친족·당시 군인 실명, 대통령·정당 공방 인용"
+      ],
+      "safe_phrasing": [
+        "'그는 1966년 2월, 게릴라에 합류한 지 몇 달 만에 첫 교전에서 숨졌습니다.'",
+        "'그 뒤 60년 동안, 그가 어디에 묻혔는지는 공개되지 않았습니다.'",
+        "'2026년 2월, 콜롬비아 법의학연구소와 실종자수색단은 부카라망가 공동묘지의 유골이 그라고 발표했습니다.'",
+        "'유해를 어디에 둘지는 지금도 법정에서 다투고 있습니다.'"
+      ],
+      "risk_sources": [
+        "https://www.eluniversal.com.co/colombia/2026/01/23/el-eln-asegura-haber-hallado-los-restos-de-camilo-torres-el-cura-guerrillero/",
+        "https://www.minuto30.com/amp/petro-anuncia-honores-tras-anuncio-sobre-hallazgo-de-los-restos-de-camilo-torres-el-cura-guerrillero/1696103/",
+        "https://www.semana.com/nacion/articulo/la-tutela-que-cuestiona-el-proceso-de-identificacion-y-entrega-de-los-restos-del-cura-camilo-torres/202617/",
+        "https://www.bluradio.com/judicial/admiten-para-estudio-tutela-contra-el-osario-que-albergaria-restos-de-camilo-torres-en-la-nacional-rg10",
+        "https://www.elcolombiano.com/colombia/riesgos-de-entregar-los-restos-del-cura-camilo-torres-sin-identificar-BN33581752"
+      ]
+    },
+    {
+      "slug": "rubens-paiva-1971",
+      "risk": 3,
+      "decision": "조건부 진행 (사람 판단 필요)",
+      "needs_human": true,
+      "human_question": "2014년 기소된 군인들(일부 생존)에 대한 형사사건이 사면법 문제로 멈춘 채 연방대법원(STF) 심리가 계류 중이다. 형사절차가 살아 있다는 점이 hard_exclude '재판 진행 중'에 걸리는지 — 개인 범인이 아니라 '국가가 사망 원인을 인정한 과정'만 다루면 진행해도 되는지. 또 오스카 수상 영화와 겹치는 소재를 지금 다룰지.",
+      "risk_notes": "지목·재판: 2014년 연방검찰이 군인 5명을 살인·시신 은닉 등으로 기소(이름 표기 출처마다 다름, 일부 생존). 형사사건은 사면법 적용 문제로 멈췄고, STF가 2025-02 일반적 파급(repercussão geral)을 인정해 '시신 은닉 같은 계속범에 사면법이 적용되는가'를 심리 중 — 2026년 최종 판결은 확인 못 함. 판결 없는 생존 피고인 → 실명·얼굴·계급 금지, '기소된 군인들'로만. 형사절차가 계류 중이므로 기준 해석은 사람 판단. 정치: 브라질 군사독재·사면법은 지금도 진영 쟁점 — 군 전체를 일반화해 비난하거나 반대로 독재를 정당화하는 표현 금지, 국가진실위원회 결론은 '위원회는 ~라고 결론냈다'로. 저작물: 영화 '아임 스틸 히어'(2024, 오스카 국제장편상, 한국 2025-08-20 개봉)와 원작 회고록(아들 마르셀루 루벤스 파이바) — 스틸·예고편·포스터·음악 사용 금지, 영화 속 장면(가족 사진, 집 구조, 대사)을 재연하지 않는다. 장면은 1차 기록(두 장의 사망증명서, 진실위원회 보고서)으로 구성. 영화 리뷰·결말 해설 영상과 겹치기 쉬워 novelty는 3 이하. 유족: 자녀들은 공적 발언자 — 공개 발언 인용 범위에서만, 아내 유니스(2018 사망)의 투병은 다루지 않는다. 묘사: 고문으로 숨졌다는 국가 인정 — 고문 방법 묘사 금지(연령 제한 위험). 시신 처리에 관한 전직 군인 증언은 증언으로만. 결말: 시신 미발견·형사사건 계류 → 'N년 만에 풀린' 형식 금지, '끝까지 풀리지 않은' 형식. 한국 유튜브: 검색으로 확인 못 함(영화 개봉으로 리뷰 채널 다수가 다뤘을 가능성). 플랫폼: 고문 묘사만 피하면 일반 수준.",
+      "must_avoid": [
+        "기소된 군인들의 실명·얼굴·계급, '범인' 단정",
+        "영화 스틸·예고편·포스터·음악, 영화 장면 재연, 회고록 문장 인용",
+        "고문 방법 묘사",
+        "군 전체 일반화 비난 또는 독재 정당화",
+        "'N년 만에 풀린' 형식(시신 미발견, 형사사건 계류)",
+        "시신 처리 증언을 사실로 단정"
+      ],
+      "safe_phrasing": [
+        "'1971년 1월, 그는 집에서 군에 연행된 뒤 돌아오지 않았습니다.'",
+        "'1996년 가족이 받은 증명서에는 실종이라고만 적혀 있었습니다.'",
+        "'2025년 1월, 증명서는 브라질 국가가 일으킨 폭력적 죽음으로 고쳐졌습니다.'",
+        "'기소된 군인들에 대한 재판은 사면법 문제로 멈춰 있고, 시신은 끝내 찾지 못했습니다.'"
+      ],
+      "risk_sources": [
+        "https://www.opovo.com.br/noticias/politica/2025/02/21/amp/supremo-decide-que-vai-julgar-validade-da-lei-de-anistia.html",
+        "https://www.migalhas.com.br/quentes/425165/caso-rubens-paiva-stf-julga-lei-da-anistia-em-crimes-da-ditadura",
+        "https://www.cnnbrasil.com.br/politica/ainda-ativo-processo-sobre-morte-de-rubens-paiva-aguarda-resposta-da-pgr/",
+        "https://www.boxofficemojo.com/releasegroup/gr3898626821"
+      ]
+    }
+  ]
+}
