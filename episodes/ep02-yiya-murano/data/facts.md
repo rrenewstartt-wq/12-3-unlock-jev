@@ -2,7 +2,7 @@
 
 출처 원문 확인은 `data/topics/plans/yiya-murano-monserrat-1979-sources.md`(2026-11-20 source-verifier, curl 로 원문 열람)와
 `-archive.md`(당시 잡지 Gente 지면 재수록본)에 있다. 기호는 그 문서의 것을 쓴다:
-C1 = Clarín 2005-06-28(20주년 회고, 준1차) · C5 = C5N 2023 · I25 = Infobae 2025-11-13 · I06 = Infobae 2006(본인 라디오 발언) ·
+**W-es·W-en 원문(2026-11-20 이 세션에서 직접 열람, `action=raw`)** · C1 = Clarín 2005-06-28(20주년 회고, 준1차) · C5 = C5N 2023 · I25 = Infobae 2025-11-13 · I06 = Infobae 2006(본인 라디오 발언) ·
 W-es / W-en = 스페인어·영어 위키 · H = Buenos Aires Herald 2025 · G = La Gaceta 2023 · C5M = C5N 2026(Mirtha Legrand 특집) ·
 NF = Netflix 보도자료 · a24 = a24.com 2025-11-15 · G723 / G726 / G1042 = Gente 1979-05-31 / 1979-06-21(예심 결정문 재수록) / 1985-07-11.
 
@@ -13,16 +13,16 @@ NF = Netflix 보도자료 · a24 = a24.com 2025-11-15 · G723 / G726 / G1042 = G
 |---|---|---|---|
 | stairs | 1979년 3월 24일 토요일 | C1 "el 24 de marzo de 1979" · W-es · C5. 요일은 달력 계산 | ✅ |
 | stairs | 부에노스아이레스, 몬세라트 | C1 제목 "envenenadora de Monserrat", 사건 동네 | ✅ |
-| stairs | 아파트 건물 계단에서 쓰러짐 | C1 "desplomarse en la escalera de su edificio" · I06(본인) "en la escalera" | ✅ |
+| stairs | 아파트 건물 계단에서 쓰러짐 | C1 "desplomarse en la escalera de su edificio" · I06(본인) "en la escalera" · W-en "fell … on the stairs". W-es 는 "pasillo del edificio"(복도) | ✅ |
 | stairs | 병원으로 가는 구급차 안에서 숨짐 | W-es 계열 · I06 본인 발언 "la acompaño en la ambulancia … y ahí es cuando ella fallece" | ⚠️ (W-es 계열 + 본인 주장) |
-| stairs | 쓰러질 무렵 과자 꾸러미를 든 사촌이 찾아옴 | C1 "una prima que, paquete de masas caseras en mano, había llegado cuando Zulema agonizaba" · W-en "package … petit fours" · I06 "con las masas" | ✅ |
-| stairs·전체 | 피해자 셋째 = 무라노의 **사촌** | 원문 'prima'(C1, 본인 발언 I06), 영어 'cousin'. 기획안의 '육촌'(prima segunda)은 근거를 찾지 못해 쓰지 않음 | ✅ 'prima' / 촌수는 ⚠️ |
+| stairs | 쓰러질 무렵 과자 꾸러미를 든 그녀의 육촌(무라노)이 찾아옴 | C1 "una prima que, paquete de masas caseras en mano, había llegado cuando Zulema agonizaba" · W-en "package … petit fours" · I06 "con las masas" | ✅ |
+| stairs·전체 | 피해자 셋째 = 무라노의 **육촌** | W-es "su prima segunda"(= 육촌). C1·본인 발언 I06 은 'prima', W-en 'cousin' — 어긋나지 않음 | ⚠️ (촌수는 W-es 단일) |
 | certificate | 의사들의 판단은 심장마비, 진단서에도 그렇게 | C1 "Los médicos dictaminaron 'paro cardíaco'" · G723 "El certificado de defunción decía que la Venturini había muerto por paro cardíaco" | ✅ |
 | certificate | 부검은 하지 않았다 | 이후 판사가 시신 발굴·부검을 명령한 것(W-es, C1)으로 보아 당시 부검 없음 | ✅ (추론, 다수 서술 일치) |
 | calendar | 2월 11일 새벽 이웃 사망 | W-es "El sábado 10 de febrero … falleció el domingo a la madrugada" · C5·I25 "11 de febrero". C1·W-en 은 2/10 | ⚠️ 2/10~11 엇갈림 → 새벽(11일)으로 통일 |
 | calendar | 2월 22일 친구가 자기 집에서 발견 | W-es "El 22 de febrero los vecinos … denunciaron … encontraron el cadáver". 2/22 = 발견일 | ✅ (발견일. 사망일 자체는 미확정) |
 | calendar | 6주 사이 세 여자 | 2/10~11 → 3/24 = 41~42일. C5 "en poco más de un mes" | ✅ |
-| calendar | 셋 다 처음엔 심장마비로 처리 | 첫째·둘째: W-es "paro cardíaco no traumático", I25 · 셋째: C1 | ⚠️ (첫째·둘째는 W-es 계열 + I25) |
+| calendar | 셋 다 처음엔 심장 문제로 처리 | 첫째 W-es "paro cardíaco no traumático" · 둘째 W-es "infarto de miocardio no traumático"(심근경색) · 셋째 C1 "paro cardíaco", W-en "initially attributed to cardiac arrest" | ⚠️ (첫째·둘째는 W-es 계열 + I25) |
 | ledger | 모두 같은 사람에게 돈을 맡김 | C5 "les había prometido … por un supuesto plazo fijo" · C1 "A las dos, Yiya les debía plata" · I25 · H | ✅ |
 | ledger | 돈을 받고 약속어음을 써 줌 | C1 "pagaré" · H "IOUs" · G723 "documento firmado por Murano" | ✅ |
 | ledger | 숨졌을 때 빚은 아직 갚지 않은 채 | C1 "les debía plata" · C5 · I25 | ✅ |
@@ -37,22 +37,22 @@ NF = Netflix 보도자료 · a24 = a24.com 2025-11-15 · G723 / G726 / G1042 = G
 | profile | 그해 마흔여덟 살 | 1930-05-20 생 → 1979-02 기준 48세(계산) | ✅ |
 | profile | 주변 여자들의 돈을 맡고 있었다 | ledger 와 같음 | ✅ |
 | money | 정기예금, 이자를 붙여 돌려주겠다는 약속 | C5 "plazo fijo" · W-es | ✅ |
-| money | 사촌은 첫 투자금을 이자와 함께 받고 한 번 더 맡김 | W-es "Luego del éxito de su inversión, decidió realizar otra" · U19 "Como fue devuelto con intereses, decidió hacer otra inversión" | ⚠️ (W-es 계열. U19 는 W-es 문장을 옮긴 기사) |
+| money | 육촌은 첫 투자금을 이자와 함께 받고 한 번 더 맡김 | W-es "Luego del éxito de su inversión, decidió realizar otra" · U19 "Como fue devuelto con intereses, decidió hacer otra inversión" | ⚠️ (W-es 계열. U19 는 W-es 문장을 옮긴 기사) |
 | tearoom | 2월 10일 토요일 오후 이웃과 차를 마심 | W-es "ella recordó haber tomado el té con Yiya Murano esa misma tarde" · I25 "después de tomar el té con Yiya" | ⚠️ (2계열) |
 | tearoom | 그날 밤부터 몸이 좋지 않았고 다음 날 새벽 숨짐 | W-es · I25 "sintió dolores … después de tomar el té". 증상 묘사는 하지 않음 | ⚠️ |
 | first | 진단서 서명은 장례업체 의사, 사인 '외상 없는 심장마비', 그래서 부검 없음 | W-es "el médico de la cochería … 'paro cardíaco no traumático', fórmula que evitaba la autopsia" · I25 같은 내용 · H "assisted … obtaining official death certificates" | ⚠️ (언론 재구성, 2~3계열 일치) |
-| second | 2월 19일 월요일 경비원이 친구와 무라노가 함께 나가는 걸 봄 | G723(당시 지면) · W-en "seen … entering and leaving Lelia's apartment three days earlier" | ⚠️ (G723 단일 + W-en 비슷한 서술) |
-| second | 사흘 뒤 이웃 신고로 문을 열자 숨진 채 발견 | W-es "Al forzar la puerta encontraron el cadáver" · G723 "tres días después" | ✅ |
+| second | 사흘 전 무라노가 그 집을 드나드는 게 목격됨 | W-en "seen by neighbours and the doorman's wife entering and leaving Lelia's apartment three days earlier" · G723 은 2/19 경비원이 둘이 함께 나가는 걸 봤다고 씀(본 사람·장면이 조금 다름 → '누가'·'함께'는 자막에서 뺌) | ⚠️ |
+| second | 2월 22일 이웃 신고, 문을 열자 숨진 채 앉아 있었음 | W-es "El 22 de febrero los vecinos del edificio denunciaron … encontraron el cadáver sentado frente a la televisión" · W-en "found dead … on February 22" | ✅ (앉아 있던 자세는 W-es 단일 ⚠️) |
 | second | 곁에 차 한 잔과 과자 | I25 "había masitas, una taza de té" · W-es · W-en | ✅ |
 | second | 이번에도 진단서는 장례업체 의사 | W-es "También en este caso el médico de la funeraria extendió el certificado" · I25 | ⚠️ |
-| note | 장례 뒤 유족이 없어진 약속어음을 알아챔 | C1 "Las hijas de Zulema notaron que faltaba un pagaré" · H · 예심 결정문(G726) "advirtieron que faltaba del domicilio de su madre un documento que acreditaba la deuda" | ✅ (유족은 '유족'으로만) |
-| note | 빚을 증명하는 단 하나의 서류 | 결정문 "un documento que acreditaba la deuda" | ✅ ('단 하나'는 결정문의 단수 표현 기준) |
+| note | 장례 뒤 유족이 없어진 약속어음을 알아챔(W-es 는 복수 "unos pagarés", C1 은 단수) | C1 "Las hijas de Zulema notaron que faltaba un pagaré" · H · 예심 결정문(G726) "advirtieron que faltaba del domicilio de su madre un documento que acreditaba la deuda" | ✅ (유족은 '유족'으로만) |
+| note | 무라노에게 빚이 있다는 걸 증명하는 서류 | 결정문 "un documento que acreditaba la deuda contraída por la Murano" | ✅ ('단 하나'는 W-es 복수형 때문에 뺌) |
 | note | 만기 3월 27일, 숨지기 사흘 뒤 | G723 (만기 1979-03-27) | ⚠️ (당시 지면 단일) |
-| doorman | 경비원이 기억: 과자 꾸러미를 들고 온 무라노가 집에서 종이 한 장을 들고 나옴 | C1 "El encargado recordó a una prima que, paquete de masas caseras en mano, … había sacado del departamento un papel" · C5 · H | ✅ ('작은 병'은 위험 검토대로 쓰지 않음. 열쇠 이야기는 2계열 ⚠️ 라 뺌) |
+| doorman | 경비원이 기억: 과자 꾸러미를 들고 온 무라노가 집에서 서류를 들고 나옴(C1 "un papel", W-en "papers") | C1 "El encargado recordó a una prima que, paquete de masas caseras en mano, … había sacado del departamento un papel" · C5 · H | ✅ ('작은 병'은 위험 검토대로 쓰지 않음. 열쇠 이야기는 2계열 ⚠️ 라 뺌) |
 | exhume | 유족이 경찰에 고발 | G723 (6관할서 고발) · C1 | ✅ |
 | exhume | 판사가 세 사람 시신 발굴·부검 명령 | W-es · C1 · 결정문 요지(G726)에 세 사람 감정 결과 | ✅ |
-| autopsy | 사촌의 장기에서 청산가리 | 결정문(G726) "demostrado por el informe pericial … cianuro alcalino" · W-es · C1 · I25 | ✅ |
-| autopsy | 나머지 둘은 기록마다 엇갈림: 결정문 "직접 입증 못 함" / 20여 년 뒤 신문 "둘 다 나옴" | G726 결정문 "fue imposible acreditar directamente la presencia de ácido cianhídrico" · C1(2005) "en ambos cuerpos se encontró cianuro" | ✅ (엇갈린다는 사실 자체) |
+| autopsy | 육촌의 장기에서 청산가리 | 결정문(G726) "demostrado por el informe pericial … cianuro alcalino" · W-es · C1 · I25 | ✅ |
+| autopsy | 나머지 둘은 기록마다 엇갈림: 결정문 "직접 입증 못 함" / 20여 년 뒤 신문 "둘 다 나옴" | G726 결정문 "fue imposible acreditar directamente la presencia de ácido cianhídrico" · C1(2005) "en ambos cuerpos se encontró cianuro" · W-es: 땅에 묻힌 두 시신은 부패 중 생기는 물질 때문에 판정 불가 · W-en: 두 시신 모두 징후, 변호인이 시료를 다툼 | ✅ (엇갈린다는 사실 자체) |
 | arrest | 1979-04-27 금요일, 멕시코 거리 집에서 체포 | C1 "El 27 de abril de 1979 la Policía fue detener a la señora de Murano a su casa de la calle México" · G723 · C5 · H. G1042 는 "05-24 구금"이라 엇갈림 | ✅ (C1·G723 일치) |
 | arrest | 한 달 뒤 신문들이 '몬세라트의 독살자' | 보도 시작 1979-05-23(Gago 2017 논문: Clarín·Crónica). 별칭 C1 제목 | ✅ |
 | court82 | 당시 수도엔 구두 공판이 없었고 서면 절차 | C1 "Entonces en la Capital Federal no había juicio oral" | ✅ (→ 3D 는 법정이 아니라 판사 책상) |
@@ -71,10 +71,10 @@ NF = Netflix 보도자료 · a24 = a24.com 2025-11-15 · G723 / G726 / G1042 = G
 | tv | 공개적으로는 끝까지 부인 | C5 "nunca reconoció los hechos públicamente" · I25 · I06 | ✅ |
 | tv | 2014년 4월, 여든셋 | C5·I25 "26 de abril de 2014 … a los 83 años" · G · U25 | ✅ (사망 기록 미열람. 06-23 은 틀림) |
 | unknowns | 판결문 원문 공개된 곳 못 찾음 | 우리 조사 결과(SAIJ·CSJN·당시 신문, sources.md 0절) | ✅ |
-| ending | 그 집에서 사라진 종이 한 장이 사건을 열었다 | note·exhume 근거(어음 → 고발 → 발굴) | ✅ |
+| ending | 그 집에서 사라진 약속어음이 사건을 열었다 | note·exhume 근거(어음 → 고발 → 발굴) | ✅ |
 
 ## 일부러 쓰지 않은 것
-- 피해자·유족·아들 실명 — 자막·도식은 이웃·친구·사촌·유족으로만. 원문 인용에 남은 이름은 sources.md 에만.
+- 피해자·유족·아들 실명 — 자막·도식은 이웃·친구·육촌·유족으로만. 원문 인용에 남은 이름은 sources.md 에만.
 - 발굴 날짜·묻힌 기간(원문에서 확인 못 함 — 대본에서 뺌).
 - 독의 입수·넣는 방법·분량·증상, '작은 병(frasco)', 공범 이야기(C5N 기사), 아들의 주장·책·묘지 이야기.
 - 석방 사유(감형·2×1법·메넴 사면 — 출처끼리 엇갈림), TV 출연 연도(1998 확인, 과자 장면이 그 해인지 ⚠️).
