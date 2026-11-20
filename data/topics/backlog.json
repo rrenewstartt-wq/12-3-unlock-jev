@@ -1137,35 +1137,113 @@
    "scores": {
     "hook": 5,
     "resolution": 3,
-    "sources": 4,
+    "sources": 5,
     "visual": 5,
     "novelty": 5,
     "audience": 4,
-    "risk": 4
+    "risk": 3
    },
-   "risk_notes": "지목: 집 소유주 가족의 아들(피해자의 옛 동급생)은 2025-10 은닉 혐의로 면소(sobreseimiento) → 2025-11 항소법원이 면소를 무효로 하고 살인·은닉으로 다시 수사하라고 함. 2026-08-05 날짜로 '다시 면소' 기사(Sitio Andino)가 있으나 날짜가 잘못 붙었을 수 있어 현재 상태 미확정 — 어느 쪽이든 판결 없는 생존인이 수사 대상이다. 실명 금지는 물론, 유골이 '그 집 마당'에서 나왔다는 사실 자체가 지목 효과를 낸다 → 집 외관·주소·가족 구성 재연 금지, '한 주택의 마당'으로 일반화. 피해자 형이 방송에서 '그 집에 살인자가 있다'고 한 발언은 인용하지 않는다. 살인죄 공소시효(15년) 만료는 사실로 서술 가능. 사생활: 어머니·형은 언론에 공개 활동했지만 '유족'으로만. 2025-08 한 증인의 성적 비방 발언은 다루지 않는다(피해자 조롱). 미성년자: 피해자 16세 — 사망자이고 가족이 이름·사진을 공개했으나 학교·동급생 관계는 '같은 학교를 다녔다' 이상 쓰지 않는다. 유명인: 고(故) 구스타보 세라티는 사건과 무관 — '세라티 집' 프레임은 고인과 그 유족을 클릭 미끼로 끌어들이므로 제목·썸네일에 이름 금지, 본문에서 '유명 가수가 한때 살던 옆집' 정도. 묘사: 흉기 흔적 보도는 감정서 미확인 — 상처·유골 상태 묘사 금지, 유골 실사 금지. 저작물: 2026 단행본(Planeta) 구성·문장 차용 금지, 넷플릭스 등 영상물은 확인 못 함. 한국 유튜브: 검색 도구로 유튜브를 확인할 수 없어 미확인, covered.json 중복 없음. 플랫폼: 묘사만 지키면 일반 수준.",
+   "risk_notes": "살인죄는 공소시효가 지나 처벌 불가. 집 소유주 가족의 아들(피해자의 옛 동급생)이 '은닉(encubrimiento)' 혐의로만 다뤄지고 판결 없음 → 실명·범인 암시 금지, '집 소유주'로만. 2025년 8월 한 증인이 방송에서 피해자에 대한 성적 비방을 해 논란 — 피해자 조롱이 되므로 다루지 않는다. 피해자는 당시 미성년(16세)이나 사망자이고 가족이 공개적으로 활동. 검증 추가: 2025-11 항소법원이 집 소유주 가족 아들의 면소를 뒤집어 수사가 다시 열렸고, 2026-05 검찰이 재발굴까지 했다 — '진행 중 수사'다. 그는 기소·판결된 적 없으므로 실명·범인 암시 금지 유지. scout 메모의 '은닉 혐의로만'은 2025-10 시점 기준이며 이후 살인 포함 재수사 보도가 있음.",
    "sources": [
+    "https://www.fiscales.gob.ar/fiscalias/identificaron-al-nn-asesinado-y-enterrado-en-un-chalet-de-coghlan-es-un-adolescente-de-16-anos-desaparecido-en-1984/",
+    "https://www.fiscales.gob.ar/fiscalias/piden-indagar-por-encubrimiento-al-excompanero-de-diego-fernandez-lima-en-cuya-casa-de-coghlan-hallaron-sus-restos/",
+    "https://www.fiscales.gob.ar/fiscalias/crimen-de-diego-fernandez-en-coghlan-la-fiscalia-apelo-el-sobreseimiento-del-excompanero-imputado-por-encubrimiento/",
+    "https://www.fiscales.gob.ar/fiscalias/crimen-en-coghlan-un-peritaje-con-georradar-recomendo-nuevas-excavaciones-en-la-vivienda-investigada-por-el-homicidio-de-diego-fernandez/",
+    "https://www.c5n.com/sociedad/sorpresivo-giro-la-causa-el-crimen-diego-fernandez-revocan-el-sobreseimiento-y-volveran-investigar-cristian-graf-n222386/amp",
+    "https://www.c5n.com/sociedad/crimen-coghlan-inspeccion-casa-cristian-graf-28-mayo-2026",
     "https://www.lanacion.com.ar/seguridad/misterio-en-coghlan-el-albanil-que-hallo-los-restos-de-diego-fernandez-lima-rompio-el-silencio-y-hoy-nid12082025/",
-    "https://www.canal26.com/policiales/2025/11/20/crimen-en-coghlan-la-familia-de-diego-fernandez-lima-recibio-sus-restos-a-41-anos-de-su-desaparicion/",
+    "https://www.lanacion.com.ar/seguridad/un-reloj-calculadora-y-la-corbata-del-colegio-las-pistas-que-abrieron-los-ojos-de-la-familia-de-la-nid07082025/",
+    "https://buenosairesherald.com/society/body-found-near-ceratis-house-revives-41-year-cold-case-of-missing-buenos-aires-boy",
+    "https://www.24horas.cl/internacional/noticias/su-mama-nunca-desconecto-el-telefono-fijo-y-lo-esperaba-todo-el-dia-la-historia-del-joven-enterrado-cerca-de-casa-cerati",
     "https://www.diariodecuyo.com.ar/argentina/declaro-cristian-graf-el-dueno-de-la-casa-de-coghlan-donde-aparecio-enterrado-diego-fernandez-lima-1787145.html",
     "https://www.hola.com/us/celebrities/20250811849605/body-found-near-gustavo-ceratis-former-home-teenager-missing-since-1984/",
-    "https://www.perfil.com/noticias/policia/crimen-en-coghlan-recomendaron-excavar-de-nuevo-el-patio-donde-hallaron-el-cuerpo-de-diego-fernandez-lima-a41.phtml"
+    "https://www.planetadelibros.com/libro-crimen-y-misterio-en-coghlan/448244",
+    "https://www.canal26.com/policiales/2025/11/20/crimen-en-coghlan-la-familia-de-diego-fernandez-lima-recibio-sus-restos-a-41-anos-de-su-desaparicion/",
+    "https://www.perfil.com/noticias/policia/crimen-en-coghlan-recomendaron-excavar-de-nuevo-el-patio-donde-hallaron-el-cuerpo-de-diego-fernandez-lima-a41.phtml",
+    "https://www.continental.com.ar/2025-11-29/muerte-de-fernandez-lima-anularon-el-sobreseimiento-a-cristian-graf-148148/",
+    "https://www.infobae.com/sociedad/policiales/2026/05/28/crimen-de-diego-fernandez-lima-que-hallaron-en-las-nuevas-excavaciones-en-la-casa-de-cristian-graf/",
+    "https://www.eldestapeweb.com/sociedad/revelo-pericia-nuevos-huesos-hallados-casa-cristian-graf-2026730133240",
+    "https://www.excelsior.com.mx/espectaculos/antigua-casa-gustavo-cerati-y-misterio-restos-oseos-que-relacion-tiene-con-canciones"
    ],
    "open_questions": [
-    "실종 정확한 날짜(1984년 7월로 알려짐)와 주소 — 판사·검찰 발표 원문 미확인",
-    "EAAF 공식 발표문 원문 미확인(언론 인용만)",
-    "사인(흉기 흔적 보도) 공식 감정서 미확인",
-    "은닉 혐의 재판 진행 상태"
+    "EAAF·검찰 감정서 원문(사인: '흉기 상처·절단 시도' 는 A24·Semana 보도로만) ⚠️",
+    "2025-11 항소법원(Sala IV) 결정의 정확한 범위: '은닉·살인으로 재수사'(C5N·NoticiasNQN) vs '심문·면소 무효, 원점'(Cadena3) — 결정문 미확인",
+    "어머니 이름 표기가 매체마다 다름(Irma/Bernabella/'Pochi') — 영상에서 가족 실명은 쓰지 않으므로 영향 없음",
+    "실종 당일 동선(Monroe y Naón 모퉁이에서 마지막 목격)은 언론 재구성만 ⚠️",
+    "'2026-08 재면소'는 확인되지 않음: El Ancasti(n597537·n597751)·Sitio Andino(n5710826)의 '2026-07~08' 날짜는 사이트 머리글(열람 시점) 날짜이고 기사 번호 순서상 2025-10 면소·항소 기사. 같은 Sitio Andino 의 더 뒤 번호(n5712964)가 2025-11 '면소 취소' 기사. 2026년의 두 번째 면소 보도는 찾지 못함",
+    "2026-06~11 사이 수사 진전(피의자 재심문·기소 여부) 보도 못 찾음 — 최근 확인분은 2026-05 증인 소환·재발굴, 2026-07 뼈 감정",
+    "2026-05 재발굴에서 나온 뼈: 검찰 감정 결과 '사람 뼈 아님(닭 뼈로 보임)'(El Destape 2026-07-30·Perfil 제목) ⚠️ — C5N '추가 유골 없음'과 같은 결론",
+    "주소 표기: MPF '정원은 Av. Congreso 3742 주택, 인부는 이웃 집 담장 공사' vs 일부 보도 '3742 공사장' — EAAF '매장지는 전부 이웃 땅, 공사장 쪽 뼈는 2차 교란' 인용(Infobae 2025-08-21) ⚠️ 도식 전에 확정 필요"
    ],
    "notes": [
     "buzz: 2025-08-07 엑스쿠르시오니스타스 클럽 SNS 추모글, 2025-08-11~12 증인 TV 발언이 'redes sociales'에서 '가짜 증인' 논란(BioBioChile 2025-08-12, https://www.biobiochile.cl/noticias/sociedad/historia/2025/08/12/quiso-violarme-surge-dura-acusacion-contra-joven-cuyos-restos-estaban-en-casa-donde-vivio-cerati-diego-fernandez.shtml)",
     "buzz: 칠레·우루과이·스페인 언론까지 확산(24horas.cl, montevideo.com.uy, eldebate.com 2025-08-11), 2026년 단행본 'Crimen y misterio en Coghlan'(Planeta) 출간",
     "buzz: Reddit(r/argentina) 직접 확인은 접속 차단으로 못 함",
-    "2026-11-20 후보: 위험 4(3→4): 집 소유주 아들 2025-10 면소→2025-11 항소심이 무효·살인·은닉 재수사(2026-08 재면소 보도는 날짜 미확인). 그 집 재연 자체가 지목 효과, 세라티 이름 금지. [사람 판단 필요]"
+    "2026-11-20 후보: 위험 4(3→4): 집 소유주 아들 2025-10 면소→2025-11 항소심이 무효·살인·은닉 재수사(2026-08 재면소 보도는 날짜 미확인). 그 집 재연 자체가 지목 효과, 세라티 이름 금지. [사람 판단 필요]",
+    "2026-11-20 검증됨: MPF 보도자료로 2025-08 신원 확인 확인(EAAF·어머니 DNA). N=41(신원 확인 기준, 발견 기준 40). 2025-11-28 항소법원 면소 취소→수사 중, '2026-08 재면소'는 미확인(날짜 오독). 원문 미열람(WebFetch 차단)"
    ],
-   "total": 23.9,
-   "status": "후보",
-   "added": "2026-11-20"
+   "total": 26.6,
+   "status": "검증됨",
+   "added": "2026-11-20",
+   "verification": {
+    "verdict": "검증됨",
+    "summary": "연방검찰(MPF, fiscales.gob.ar) 보도자료 색인으로 핵심 사실이 확인된다: 2025-05-20 부에노스아이레스 코글란 Av. Congreso 3742 주택 정원에서 인부들이 담장 공사 중 유골을 발견, 어머니 혈액 DNA 대조로 1984년 7월 26일 실종된 16세 Diego Fernández Lima 로 확인(2025-08-06 공개), EAAF 가 발굴·감정. 이웃 집(3748)은 Gustavo Cerati 가 2001~2003년 세 들어 살던 곳으로 사건과 무관. 다만 모든 페이지는 WebFetch DNS 차단으로 원문을 열지 못했고 검색 색인 요약으로만 확인 — 업로드 전 원문 열람 필요.",
+    "ending": "공식 신원 확인(검찰·EAAF, 2025-08) + 검찰이 '살해 후 매장'으로 수사. 사법 경과: 집 소유주 가족의 아들(옛 동급생) 은닉 혐의 심문(2025-10-17) → 1심 면소(2025-10-27, '살인 공소시효 만료라 은닉도 처벌 불가') → 형사항소법원 4부가 2025-11-28 면소·심문을 무효로 하고 살인 가담(형법 45·46조) 가능성까지 다시 수사하라고 결정 → 2026-05 검찰이 증인 2명 소환, 지하 레이더 이상 신호로 재발굴 → 2026-07 감정 '사람 뼈 아님'. 2026-11 현재 기소·판결 없음, 수사 진행 중. '2026-08 재면소'는 사이트 날짜 오독으로 보이며 확인되지 않음. 영상 단정 가능: '41년 만에 신원이 확인됐다', '검찰은 살해된 뒤 묻혔다고 본다', '법원은 수사를 다시 열었다'. 단정 금지: 범인, 사망 경위, 피의자 실명.",
+    "safe_title_number": 41,
+    "gap_note": "실종 1984-07-26 → DNA 확인 공개 2025-08-06 = 41년 0개월. 유골 발견(2025-05-20) 기준이면 40년 9개월이라 '41년 만에 발견'은 틀림 — '41년 만에 이름을 찾았다'(신원 확인 기준)로 쓸 것.",
+    "clues": [
+     "실종: 1984-07-26, 16세, 학교 가는 길(Monroe y Naón 모퉁이 마지막 목격 ⚠️), 경찰은 '가출'로 처리 ⚠️",
+     "발견: 2025-05-20, Av. Congreso 3742 정원, 이웃 집 경계 담장 공사 인부(MPF)",
+     "유골 조각 151개 + 개인 물건: 넥타이(교복), 카시오 계산기 시계(1982년 제조 → 사망 시점 1982~1990 추정), 옷 조각, 열쇠고리, 동전 ⚠️(Canal12·La Nación)",
+     "초기 감정은 20~22세로 추정했다가 틀림 → 시계·넥타이를 본 조카가 가족에게 알림 → 어머니(당시 87세) 혈액 DNA 일치",
+     "EAAF: 흉기 상처·절단 시도·은닉 흔적 ⚠️(A24, Semana 인용)",
+     "엑스쿠르시오니스타스 클럽 유소년 선수(클럽 공식 SNS, 2025-08)",
+     "가족: 어머니가 아들 전화를 기다리며 집 유선전화를 41년간 해지하지 않음(형 인터뷰, 24horas.cl 등 여러 매체) ⚠️ 가족 진술",
+     "아버지는 아들을 찾다 사망(형 인터뷰) ⚠️",
+     "2025-11-20 무렵 유해 인도·장례(Cadena3·Minutouno 제목) ⚠️",
+     "2026-05 지하 레이더(Gendarmería) 이상 신호 → Gendarmería·EAAF·시경 살인과가 4시간 재발굴(Infobae 2026-05-28) → 나온 뼈는 감정 결과 동물 뼈(2026-07) ⚠️",
+     "2026-05-12 검찰이 피의자의 스카우트 시절 친구 2명 증인 소환(Infobae)",
+     "판사 명령: 정원 60일간 변경 금지(Radio Buenos Aires) ⚠️"
+    ],
+    "misconceptions": [
+     "'세라티의 집에서 발견' — 틀림. 발견지는 세라티가 세 살던 집 옆 주택(Congreso 3742) 정원. 초기 보도·SNS 다수가 혼동",
+     "세라티 거주 연도 2001~2003 vs 2002~2003 혼재",
+     "'41년 만에 발견' — 발견은 40년 10개월, 41년은 신원 확인 기준",
+     "피의자 성 Graf/Graff 혼용",
+     "2025-08 방송에 나온 증인의 피해자 비방 발언 — 근거 없는 주장, SNS에서 '배우' 의혹, 다루지 않음",
+     "'2026년 8월 다시 면소' — 확인 안 됨. 2025-10 면소 기사가 2026 날짜 머리글로 색인된 것"
+    ],
+    "source_types": {
+     "fiscales.gob.ar (4건)": "1차(아르헨티나 연방검찰 MPF 보도자료) — 원문 미열람 — WebFetch 가 모든 외부 호스트에서 DNS 차단, 검색 색인 요약으로만 확인",
+     "c5n.com (2건)": "주요 언론(항소법원 면소 취소, 2026-05 재발굴) — 원문 미열람 — WebFetch 가 모든 외부 호스트에서 DNS 차단, 검색 색인 요약으로만 확인",
+     "lanacion.com.ar (2건)": "주요 언론 — WebFetch DNS 차단(열기 시도함), 검색 요약만",
+     "buenosairesherald.com": "주요 언론(영어) — 검색 결과만",
+     "24horas.cl": "주요 언론(칠레, 유선전화 일화) — 검색 결과만",
+     "diariodecuyo.com.ar": "지역 언론(2025-10-17 심문) — 검색 결과만",
+     "hola.com": "2차(연예 매체) — 검색 결과만",
+     "planetadelibros.com": "출판사 도서 정보(2026-04-01 출간, Virginia Messi) — 검색 결과만",
+     "canal26.com 2025-11-20": "scout 출처 — 이 URL 자체는 검색에서 다시 확인 못 함(같은 날 유해 인도 기사는 Cadena3·Crónica 제목으로 확인)",
+     "perfil.com …a41": "scout 출처 — 이 URL 자체는 확인 못 함(재발굴 명령 Perfil 기사는 다른 URL로 존재)",
+     "추가(범위 변경 후)": "주요 언론·팩트체크 — 검색 결과만, 원문 미열람"
+    },
+    "blocked": [
+     "WebFetch 전면 DNS 차단(lanacion.com.ar, justice.gov, lanacion.com.py, acento.com.do 시도 — 모두 ENOTFOUND)",
+     "Reddit(r/argentina) — scout 보고대로 차단, 재시도 안 함"
+    ],
+    "buzz_check": [
+     "확인: 엑스쿠르시오니스타스 클럽 SNS 추모(Los Andes 2025-08-07, Cadena3·Diario Uno 보도)",
+     "확인: BioBioChile 2025-08-12 'Quiso violarme' 기사 존재(URL 일치). 단 'SNS 에서 가짜 증인 논란'은 BioBio 가 아니라 Montevideo Portal('dudoso testimonio', SNS 사용자들이 증인을 '배우'라고 의심)에서 확인 — 출처 귀속 고침",
+     "확인: 24horas.cl('엄마는 유선전화를 끊지 않았다'), montevideo.com.uy, eldebate.com 2025-08-11 보도",
+     "확인: 단행본 'Crimen y misterio en Coghlan'(Virginia Messi, Planeta, 2026-04-01, 192쪽)",
+     "추가: 영어권 Buenos Aires Herald, Hola US, 멕시코 Récord 보도 — 국제 확산",
+     "스페인어권 커뮤니티 근거(언론 경유): Excélsior(멕시코) — 세라티 노래 가사('El cuerpo del delito', 'Entre caníbales' 등)를 사건과 엮는 팬 이론이 SNS 에서 바이럴(근거 없는 연결로 소개). Montevideo Portal — 방송 증인을 SNS 사용자들이 '배우'라고 의심. Para Ti — 세라티 누나의 SNS 글('Finalmente se supo'). Infobae 2025-08-13 라이브 블로그 운영",
+     "부족: X 해시태그·트렌드 순위·조회 수를 수치로 보도한 기사는 못 찾음. Reddit(r/argentina)은 차단으로 직접 확인 못 함",
+     "지속성: 1주기(2026-05-20) Infobae·MDZ·Radio Buenos Aires 기사, 2026-05~07 재발굴 보도 — 1년 넘게 아르헨티나 전국지에서 이어짐"
+    ],
+    "score_changes": {
+     "sources": "4→5"
+    }
+   }
   },
   {
    "slug": "natalee-holloway-aruba-2005",
@@ -1210,29 +1288,86 @@
     "audience": 4,
     "risk": 3
    },
-   "risk_notes": "지목: 조란 판 데어 슬롯은 2010년 페루 살인으로 유죄(복역 중)이고, 2023년 미국 연방법원에서 홀러웨이 어머니 상대 갈취·전신사기 유죄를 인정(20년)하는 협상 과정에서 홀러웨이 살해를 자백했다. 홀러웨이 살해로는 기소·판결 없음 → '자백했다'·'유죄 협상에서 털어놓았다'까지, '살인범으로 확정' 금지. 자백 내용(시신 처리 등)은 그의 진술일 뿐이며 일부 보도는 아루바 당국이 진술 일부를 의심했다고 전함 — '그의 진술에 따르면'. 2005년 함께 체포됐던 형제 2명은 기소된 적 없음 → 이름·얼굴 금지. 재판: 2026년 3~4월 어머니가 네덜란드에 살인 혐의 형사 고소, 아루바 검찰이 기록을 네덜란드로 넘김 — 기소 결정 전 단계(판결 전 재판은 아님). 네덜란드 검찰이 기소하면 hard_exclude '재판 진행 중' → 게시 직전 확인, 기소 시 보류. 유족: 어머니는 2017년 Oxygen 다큐 시리즈를 무모하다며 소송한 적 있음 — 확인 안 된 유골·시신 위치 주장을 재연하면 같은 문제 → 다루지 않는다. 저작물: 넷플릭스 'Taken: Natalee Holloway'(2026-11-04, 3부작, 28개국 1위) 공개 직후 — FBI 함정수사 영상·인터뷰 화면 사용 금지, 다큐의 구성·인터뷰 흐름을 따르지 않고 법무부 발표·법정 기록으로 장면을 짠다. Lifetime 영화(2009, 2011)도 있음. 묘사: 자백에 '성적 접근을 거부하자 폭행' 내용 — 폭행 방법·도구 묘사 금지, 성적 요소 선정 금지. 판 데어 슬롯의 2025-12 교도소 자해 시도 보도 — 방법 언급 금지, 다룬다면 자살예방상담전화 109 안내. 페루 피해자는 '다른 여성'으로. 미성년자 아님(18세). 한국 유튜브: 검색 도구로 확인 못 함 — 넷플릭스 1위 직후라 국내 채널이 몰릴 가능성이 커 novelty 2 유지가 맞다. 플랫폼: 일반 수준.",
+   "risk_notes": "자백자는 페루에서 다른 살인 유죄로 수감 중. 홀러웨이 건은 미국에서 '갈취' 유죄 인정 + 협상 진술(자백)이며 살인 기소·판결은 없음 → '자백했다'까지만. 초기 함께 체포됐던 다른 두 남성은 기소된 적 없음 → 이름 쓰지 않는다. 2026년 4월 어머니가 네덜란드에 형사 고소 — 진행 중 절차. 검증 추가: 결말은 '자백(미국 연방법원 협상 절차 속 진술)'뿐, 살인 기소·판결 없음. 아루바는 공소시효 만료, 네덜란드 검찰이 2026-04부터 기록 검토 중 — 기소되면 재판 진행 중 사건이 된다. hard_exclude('확정 판결 없이 생존한 특정인을 범인으로 지목')에 걸리는지 risk-reviewer 판단 필요.",
    "sources": [
+    "https://www.justice.gov/usao-ndal/pr/joran-van-der-sloot-pleads-guilty-and-sentenced-extortion-and-wire-fraud",
+    "https://archives.fbi.gov/archives/birmingham/press-releases/2010/bh063010.htm",
+    "https://www.justice.gov/archive/usao/aln/News/June%202010/JUNE%2030,%202010%20JORAN%20INDICTED.htm",
+    "https://www.pbs.org/newshour/nation/suspect-admits-he-murdered-natalee-holloway-in-2005-pleads-guilty-to-extorting-her-mom",
+    "https://nltimes.nl/2026/04/03/aruba-hands-nathalee-holloway-disappearance-case-dutch-authorities",
     "https://www.netflix.com/tudum/articles/natalee-holloway-documentary-release-date-news",
     "https://www.thenationalnews.com/arts-culture/film-tv/2026/11/06/taken-natalee-holloway-netflix-true-crime-review-joran/",
     "https://www.ozap.com/actu/netflix-numero-1-dans-28-pays-un-nouveau-true-crime-glacant-sempare-de-la-tete-du-top-10-mondial/657897",
+    "https://www.purewow.com/entertainment/netflix-taken-natalee-holloway",
     "https://www.elsol.com.ar/series-y-peliculas/desaparecio-durante-su-viaje-de-egresados-en-aruba-el-true-crime-numero-1-en-netflix/",
-    "https://www.womanandhome.com/life/news-entertainment/natalee-holloway-suspects-joran-van-der-sloot-now/"
+    "https://www.womanandhome.com/life/news-entertainment/natalee-holloway-suspects-joran-van-der-sloot-now/",
+    "https://www.a24.com/trends/esta-netflix-apenas-tiene-3-episodios-y-es-la-serie-corta-que-todos-estan-comentando-n1613633"
    ],
    "open_questions": [
-    "2023년 10월 미국 법무부(앨라배마 북부지검) 발표문 원문 미확인",
-    "자백 내용(시신을 바다에 버렸다는 진술)의 1차 문서 확인 필요",
-    "네덜란드 고소의 현재 상태",
-    "한국 유튜브 기존 다룬 횟수(novelty 2 로 낮게 잡음)"
+    "2023-10-03 진술(proffer) 녹취 전문 — 언론은 '부분 녹취'만 인용 ⚠️",
+    "네덜란드 검찰(암스테르담) 검토 결과 — 2026-04 아루바가 기록 이관, 2026-11 현재 기소 결정 보도 없음",
+    "어머니 고소 시점: 2026-03-16(ANP) vs 2026-04 보도 엇갈림",
+    "한국 유튜브 기존 다룬 횟수(novelty 2 유지, 직접 확인 못 함)"
    ],
    "notes": [
     "buzz: 2026-11-04 넷플릭스 'Taken: Natalee Holloway' 공개, 하루 만에 1위(PureWow), 2026-11-09 기준 28개국 1위(ozap.com)",
     "buzz: 아르헨티나 El Sol 'el true crime número 1 en Netflix' (2026-11) — 중남미 독자 반응",
     "buzz: Reddit 직접 확인은 접속 차단으로 못 함",
-    "2026-11-20 후보: 위험 3(유지): 살해는 자백뿐(기소·판결 없음), 2026 네덜란드 형사 고소 진행 — 기소되면 보류. 넷플릭스 다큐(2026-11-04) 영상·구성 사용 금지. 조건부 진행"
+    "2026-11-20 후보: 위험 3(유지): 살해는 자백뿐(기소·판결 없음), 2026 네덜란드 형사 고소 진행 — 기소되면 보류. 넷플릭스 다큐(2026-11-04) 영상·구성 사용 금지. 조건부 진행",
+    "2026-11-20 보류: DOJ·FBI 색인 확인: 갈취 유죄·20년, 2023 자백. 결말이 자백만(살인 기소·판결 없음), 네덜란드 검찰 검토 중. N=18"
    ],
    "total": 22.6,
-   "status": "후보",
-   "added": "2026-11-20"
+   "status": "보류",
+   "added": "2026-11-20",
+   "verification": {
+    "verdict": "보류",
+    "summary": "사실관계는 1차 자료 색인으로 확인됨: 2005-05-30 새벽 아루바 오라녜스타트 Carlos'n Charlie's 를 나선 뒤 실종(당시 18세, 졸업여행). 2010년 6월 미 앨라배마 북부 연방대배심이 '유골 위치를 알려주겠다'며 어머니에게서 돈을 받은 혐의로 기소(FBI 버밍엄 2010-06-30). 2023-10-18 같은 법원(Anna M. Manasco 판사)에서 갈취·전신사기 유죄 인정, 징역 20년(페루 28년형과 병과 동시 집행). 협상 조건으로 2023-10-03 진술에서 해변에서 살해하고 바다에 버렸다고 자백. 그러나 살인으로는 기소·판결된 적 없고 시신도 없다 — 결말이 '자백만'이라 보류.",
+    "ending": "자백만(미국 연방 갈취 사건 협상 절차 속 진술, 거짓말탐지기 동반 보도) + 갈취·전신사기 유죄 확정. 판사는 양형에 자백을 고려했다고 밝힘. 살인 기소·판결 없음, 아루바 공소시효 만료, 네덜란드 검찰 검토 중. 영상 단정 가능: '그는 2023년 법정 절차에서 살해를 자백했다', '갈취로 징역 20년'. 단정 금지: 살해 방법의 세부(부분 녹취 인용뿐), '유죄 판결을 받은 살인범'.",
+    "safe_title_number": 18,
+    "gap_note": "실종 2005-05-30 → 자백 2023-10-03(진술)/10-18(법정) = 18년 4개월. '18년 만의 자백'은 안전. 사건 시점 기준 '20년'(PureWow 'haunted America for 20 years')은 2025~26 기준 경과 햇수라 결말 간격으로 쓰면 틀림.",
+    "clues": [
+     "2005-05-30 오전 1:30경 Carlos'n Charlie's(오라녜스타트)에서 세 남성과 함께 나감 — 다른 두 명은 기소된 적 없음, 이름 쓰지 않는다",
+     "초기 진술: 캘리포니아 등대·아라시 해변 쪽으로 갔다가 호텔에 데려다줬다고 함(이후 진술 여러 번 바뀜)",
+     "2005-06-09 체포 → 2005-09-03 석방, 2007-11 재체포 → 2007-12-18 아루바 검찰 불기소 종결",
+     "2010년 FBI 함정: 유골 위치를 알려준다며 25만 달러 요구 → 2만 5천 달러 + 확인용 100달러 = 25,100달러 수령, 준 정보는 본인 말로 '쓸모없는' 거짓(DOJ·FBI)",
+     "2010-05-30(실종 정확히 5년 뒤) 페루 리마에서 다른 여성 살해 → 페루에서 28년형",
+     "2023-06 미국 송환, 2023-10-18 유죄 인정·20년 선고(Manasco 판사)",
+     "자백 내용(부분 녹취 보도): 해변에서 다툰 뒤 발로 차고 콘크리트 블록으로 가격, 무릎 깊이 물에 들어가 바다로 밀어 보냄 ⚠️ 잔혹 묘사 수위 주의",
+     "판사: '유해는 결코 회수되지 않을 것'",
+     "2026-04 아루바 검찰이 기록을 네덜란드로 이관, 어머니 형사 고소(ANP 2026-03-16 보도) ⚠️",
+     "2026-11-04 넷플릭스 3부작 'Taken: Natalee Holloway'(Story Syndicate, 2010 FBI 작전 미공개 영상 포함)"
+    ],
+    "misconceptions": [
+     "'살인죄로 유죄 판결' — 틀림. 유죄는 갈취·전신사기뿐",
+     "NL Times 일부 기사 '10년형' — 오기, DOJ 는 20년",
+     "'2023년에 사건 해결' — 시신 없음, 살인 재판 없음",
+     "갈취 금액을 '25만 달러 받았다'고 쓰는 요약 — 요구액 25만, 실제 수령 25,100달러"
+    ],
+    "source_types": {
+     "justice.gov NDAL 2023-10-18": "1차(연방검찰 보도자료) — WebFetch DNS 차단(열기 시도함), 검색 색인 요약만",
+     "archives.fbi.gov 2010-06-30, justice.gov archive 2010": "1차(FBI·연방검찰 2010 기소 발표) — 검색 색인 요약만",
+     "pbs.org (AP)": "주요 언론 — 검색 요약만",
+     "nltimes.nl 2026-04-03": "주요 언론(네덜란드) — 검색 결과만",
+     "netflix.com/tudum": "1차(넷플릭스 공식, 다큐 공개) — 검색 결과만",
+     "thenationalnews.com, ozap.com, purewow.com, elsol.com.ar, womanandhome.com": "2차·리뷰·연예 — 검색 결과만",
+     "추가(범위 변경 후)": "주요 언론·팩트체크 — 검색 결과만, 원문 미열람"
+    },
+    "blocked": [
+     "justice.gov(WebFetch DNS 차단)",
+     "Reddit — scout 보고대로 차단"
+    ],
+    "buzz_check": [
+     "확인: 넷플릭스 'Taken: Natalee Holloway' 2026-11-04 공개(Netflix Tudum, TV Insider, What's on Netflix)",
+     "확인: PureWow '넷플릭스 1위 true crime 다큐' 제목",
+     "부분 확인: ozap '28개국 1위' — 기사 URL·제목으로만 확인, 같은 기사 단편에 '프랑스에서는 5위'. '2026-11-09 기준' 날짜는 확인 못 함 ⚠️",
+     "추가: TheWrap '영어 TV 차트 1위, 1,290만 뷰'(2차 집계) ⚠️",
+     "확인: El Sol(아르헨티나) 기사 존재, 제목에 'true crime número 1' — 본문 순위 근거는 못 봄",
+     "스페인어권: 스페인어 제목 'Desaparecida: Natalee Holloway'. A24(아르헨티나) trends 섹션 '3화짜리, 모두가 이야기하는 짧은 시리즈'·'넷플릭스에서 충격' 기사, Mundiario(스페인) 2026-11-17 리뷰(멕시코 실종자 어머니들과 연결), El Sol(아르헨티나) — 스페인어 언론의 '화제' 기사는 있음",
+     "부족: TikTok 에서 보이는 건 Netflix 공식 계정(@netflixlat) 홍보 영상뿐, 사용자 반응·트렌드 수치 기사 없음. Reddit 차단",
+     "주의: 화제의 동력은 넷플릭스 공개(2026-11-04)이며 사건 자체의 스페인어권 커뮤니티 화제성은 확인되지 않음"
+    ],
+    "score_changes": "변경 없음"
+   }
   },
   {
    "slug": "marcos-panissa-parana-1989",
@@ -1329,37 +1464,105 @@
    ],
    "scores": {
     "hook": 5,
-    "resolution": 4,
-    "sources": 4,
+    "resolution": 5,
+    "sources": 5,
     "visual": 3,
     "novelty": 5,
     "audience": 3,
-    "risk": 5
+    "risk": 4
    },
-   "risk_notes": "지목·생존인: 본인은 범죄 혐의로 기소된 적 없는 생존 고령 사인이지만 사실상 이야기의 주인공이자 의문의 대상. 2025-10 정당(PNL)·변호사가 '국가 급부 부정 수급' 혐의로 당시 법무장관·인권 프로그램 책임자 등을 고소(진행 상태 미확인), 2026-07 DNA 확인 직후 법무부가 감사(sumario)를 열고 CDE에 자료를 넘김 — CDE가 본인 상대 고소·가족 연금 반환을 검토 중(결정 미확인). 본인·가족이 형사·민사 절차의 잠재 대상이므로 '두려움인가 속임수인가'류 동기 추측은 hard_exclude 1번에 근접. 사생활: 연금을 받아 온 딸 등 칠레 자녀 실명 금지, 아르헨티나 거주지(마을 이름 포함 여부도 사람 판단)·현재 모습 금지. 정치: 칠레에서 '실종자 명단이 부풀려졌다'는 주장과 '부정주의(negacionismo)' 반박이 맞붙은 여야 쟁점이 됐고, 실종자 가족 단체도 갈라짐 — 어느 쪽 서사로도 읽힌다. 레티그 보고서의 수천 명 피해를 상대화하는 콘텐츠로 소비될 위험(유튜브의 '잘 기록된 폭력 사건 부정' 금지 정책과도 인접). 1973년 체포 경위·체포 주체가 불명(날짜·장소 엇갈림)이라 '군에 체포됐다'도 단정하기 어렵다. 2012년 전 MIR 활동가 책의 '실종되지 않았다' 증언은 증언으로만. 회피 방법이 있긴 하다: 동기·가족 수급은 다루지 않고 '국가 기록이 어떻게 틀렸고 어떻게 바로잡혔나'만 — 그러나 그러면 떡밥(살아 있었다)의 핵심 질문을 피해야 해 영상이 약해진다. 한국 유튜브: 확인 못 함(국내 보도 거의 없을 것으로 추정). 플랫폼: 묘사 위험은 낮으나 정치·명예 위험이 높다.",
+   "risk_notes": "본인은 생존한 고령의 사인(私人)이고 범죄 혐의자가 아님 → 현재 모습·주소·신상 공개 금지. 가족이 국가 배상을 받은 점, 실종자 가족 단체가 둘로 갈린 점은 정치적으로 민감 — '사기'로 단정하지 않는다. 1973년 체포 경위 자체가 불명. 칠레 자녀 실명 금지. 검증 추가: 2026-07 이후 국가 배상금 환수·사기 여부 검토(CDE), 정부 담당자 책임 공방, 전 장관 기소 요구까지 진행 중 — 정치 쟁점이 매우 뜨겁다. 본인·가족이 형사 절차 대상이 될 가능성이 보도됨 → '사기' 단정 금지 유지, 생존 사인의 현재 모습·거주지·자녀 이름 금지.",
    "sources": [
+    "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/147134",
+    "https://www.minjusticia.gob.cl/ministerio-de-justicia-y-dd-hh-informa-sobre-antecedentes-de-connacional-que-figura-en-registro-de-detenidos-desaparecidos/",
+    "https://www.minrel.gob.cl/sala-de-prensa/comunicado-de-prensa-03-10-2025",
+    "https://memoriaviva.com/detenidos-desaparecidos/vera-contardo-bernarda-rosalba/",
+    "https://www.chilevision.cl/noticias/nacional/pericia-genetica-de-adn-confirma-que-bernarda-vera-esta-viva/",
+    "https://www.emol.com/noticias/Nacional/2025/09/29/1179100/bernarda-vera-detenida-desaparecida-argentina.html",
+    "https://www.emol.com/noticias/Nacional/2026/07/27/1206795/bernarda-vera-viva-poder-judicial.html",
+    "https://www.theclinic.cl/2025/09/29/el-inedito-caso-de-bernarda-vera-la-militante-del-mir-que-figura-como-detenida-y-ejecutada-desde-1973-pero-que-residiria-en-argentina/",
+    "https://www.ex-ante.cl/el-libro-del-exmirista-que-relato-en-2012-que-bernarda-vera-alias-anita-no-desaparecio-en-octubre-de-1973/",
     "https://www.24horas.cl/actualidad/nacional/adn-confirma-mujer-hallada-argentina-bernarda-vera",
     "https://www.t13.cl/noticia/nacional/pruebas-adn-concluyen-bernarda-vera-se-encontraba-argentina-27-7-2026",
-    "https://www.theclinic.cl/2025/09/29/el-inedito-caso-de-bernarda-vera-la-militante-del-mir-que-figura-como-detenida-y-ejecutada-desde-1973-pero-que-residiria-en-argentina/",
-    "https://www.latercera.com/nacional/noticia/como-fue-que-bernarda-vera-estuvo-51-anos-como-detenida-desaparecida/",
     "https://www.biobiochile.cl/noticias/nacional/chile/2026/09/11/miedo-o-engano-las-aristas-que-deja-el-hallazgo-de-bernarda-vera-medio-siglo-despues.shtml",
-    "https://www.lacapitalmdp.com/la-historia-de-la-militante-dada-por-desaparecida-en-chile-que-fue-hallada-52-anos-despues-en-miramar/"
+    "https://www.opovo.com.br/agencia/bbc/2026/08/01/a-chilena-declarada-desaparecida-na-era-pinochet-e-encontrada-viva-5-decadas-depois.html",
+    "https://www.latercera.com/nacional/noticia/como-fue-que-bernarda-vera-estuvo-51-anos-como-detenida-desaparecida/",
+    "https://www.lacapitalmdp.com/la-historia-de-la-militante-dada-por-desaparecida-en-chile-que-fue-hallada-52-anos-despues-en-miramar/",
+    "https://www.fastcheck.cl/2025/10/06/imagen-hija-de-bernarda-vera-junto-a-jose-antonio-kast-falso/"
    ],
    "open_questions": [
-    "체포일(1973-10-10 트라푼 vs 10-22 산티아고)과 체포 주체",
-    "왜 52년간 연락이 없었는지 — 본인 진술 공개 여부",
-    "칠레 법원(알바로 메사 판사) 발표문 원문 미확인",
-    "2012년 전 MIR 활동가 책에 이미 생존 언급이 있었다는 보도(ex-ante) 확인"
+    "레티그 보고서 원문(국가기록) 미열람: 체포 1973-10-10 트라푼(오소르노 북쪽)은 Ex-Ante 의 보고서 인용으로만 ⚠️; '10-22 산티아고' 설의 출처는 찾지 못함",
+    "'처형됐다'(Museo de la Memoria '톨텐 다리 총살' 기재 보도) vs 레티그 '체포 후 실종' — 공식 분류 표현 확인 필요 ⚠️",
+    "스웨덴 국적 취득 연도 1980 vs 1984, 거주 1978(CHV) — 외교부 공보 원문 미열람",
+    "본인 진술(왜 연락하지 않았는지) 공개 여부 — 법원은 사건(114.129-J)을 '엄격 비공개'로 둠",
+    "후속 절차: 법무부 행정감사(sumario)·국가방위위원회(CDE) 검토·전 장관 고소 요구 등 — 결과 미확인",
+    "2012년 전 MIR 활동가 책의 생존 언급(Ex-Ante) 원문 미확인"
    ],
    "notes": [
     "buzz: 2025-09-29 칠레비시온 탐사보도 후 칠레·아르헨티나 언론 동시 확산(The Clinic, Emol 2025-09-29, T13 2025-10-02 '아르헨 언론 보도')",
     "buzz: 2026-07-27 DNA 확인 발표, 2026-07-28~29 상원의원 발언·실종자 가족 단체 분열 보도(BioBioChile), 2026-09-11 '두려움인가 속임수인가' 분석 기사",
     "buzz: Reddit(r/chile) 직접 확인은 접속 차단으로 못 함",
-    "2026-11-20 후보: 위험 5(4→5): 생존 사인 본인이 주인공, CDE가 본인·가족 고소·연금 반환 검토, 정당 부정수급 고소, 칠레 정쟁. 동기 추측 불가피 — 보류 권고. [사람 판단 필요]"
+    "2026-11-20 후보: 위험 5(4→5): 생존 사인 본인이 주인공, CDE가 본인·가족 고소·연금 반환 검토, 정당 부정수급 고소, 칠레 정쟁. 동기 추측 불가피 — 보류 권고. [사람 판단 필요]",
+    "2026-11-20 검증됨: pjud.cl 2026-07-27 SML DNA 99.9999% 확인. N=52(53은 연도차). 체포 경위·'처형' 표현은 ⚠️. CDE·행정감사 진행 중 — 사기 단정 금지"
    ],
-   "total": 20.6,
-   "status": "후보",
-   "added": "2026-11-20"
+   "total": 24.5,
+   "status": "검증됨",
+   "added": "2026-11-20",
+   "verification": {
+    "verdict": "검증됨",
+    "summary": "칠레 사법부 공보(pjud.cl, 2026-07-27)로 결말이 1차 확인된다: 인권 사건 전담 판사(ministro en visita) Álvaro Mesa Latorre 가 가족에게 법의학청(SML) DNA 감정(13-SCL-ADN-412-26) 결과를 통보 — 아르헨티나에서 찾은 여성이 Bernarda Rosalba Vera Contardo 일 확률 99.9999% 초과. 법무부(2025-05 판사에게 새 자료 전달)·외교부(2025-10-03, 스웨덴이 '베르나르다 베라'라는 사람에게 난민으로 국적을 줬다고 확인) 공보도 색인으로 확인. 모두 원문 미열람(WebFetch 차단).",
+    "ending": "공식 신원 확인(칠레 법원·SML DNA, 2026-07-27): 국가 진상보고서에 '체포 후 실종자'로 올라 있던 사람이 살아 있었다. 영상 단정 가능: '52년 동안 국가 기록상 실종자였던 여성이 살아 있다고 법원이 DNA로 확인했다'. 단정 금지: 왜 숨었는지·사기 여부(수사·검토 중), 1973년 체포 사실 자체(Ex-Ante 가 인용한 2012년 책·생존자 증언은 '체포되지 않고 아르헨티나로 도피'라고 함).",
+    "safe_title_number": 52,
+    "gap_note": "레티그 기재 체포일 1973-10-10 → DNA 확인 2026-07-27 = 52년 9개월 → '52년'이 안전. years.gap 53 은 연도 차이, ADN40 '53년 만에 재등장'은 틀림. 보도 시점(2025-09) 기준이면 51년 11개월(La Tercera '51년간').",
+    "clues": [
+     "레티그 보고서(1991) 실종자 명단: 1973-10-10 트라푼에서 군에 체포 ⚠️(Ex-Ante 인용), 푸에르토 푸이 학교 교사, MIR 활동가, 가명 '아니타'",
+     "1973-09-12 네우툼 경찰 초소 습격 혐의자로 지목됐다는 보도 ⚠️",
+     "대안 증언: 체포되지 않고 1973-12 아르헨티나로 도피, 스웨덴 MIR 관계자 도움으로 스웨덴행(CHV) ⚠️",
+     "스웨덴: 난민으로 국적 취득(외교부 공보; 연도 1980/1984 엇갈림)",
+     "2024 플랜 나시오날 데 부스케다(실종자 수색 계획)·인권 프로그램이 단서 확보 → 2025-05 판사에게 전달(법무부)",
+     "2025-09-28(일) CHV 탐사보도: 부에노스아이레스주 미라마르의 79세 여성, 아들이 카메라 밖에서 '어머니가 베르나르다 베라'라고 확인",
+     "아르헨티나 신분증엔 1949년생, 칠레 기록은 1946년생 ⚠️",
+     "2026-07-27 SML DNA 99.9999%(사법부)",
+     "가족은 실종자 유족으로 국가 배상·연금을 받아옴 → 환수 논쟁(El Mostrador·Emol 2026-07)",
+     "정부 대응 공방: PDI 전 인권 책임자가 '수색 계획이 1년 반 동안 알고도 알리지 않았다'고 주장 후 사임(Los Andes) ⚠️"
+    ],
+    "misconceptions": [
+     "'52년간 처형된 사람' — 레티그 분류는 '체포 후 실종'. '처형'은 일부 기념 기록·보도 표현 ⚠️",
+     "'53년 만에'(ADN40) — 만 52년 9개월",
+     "'2025년에 DNA로 확인' — 2025-09 는 방송 보도, DNA 확인은 2026-07-27",
+     "'정부가 사기라고 결론' — 결론 없음, CDE 검토·행정감사 진행 중"
+    ],
+    "source_types": {
+     "pjud.cl/…/147134": "1차(칠레 사법부 공보, 2026-07-27) — 원문 미열람 — WebFetch 가 모든 외부 호스트에서 DNS 차단, 검색 색인 요약으로만 확인",
+     "minjusticia.gob.cl": "1차(법무·인권부 공보, 2025-09) — 원문 미열람 — WebFetch 가 모든 외부 호스트에서 DNS 차단, 검색 색인 요약으로만 확인",
+     "minrel.gob.cl 2025-10-03": "1차(외교부 공보) — 원문 미열람 — WebFetch 가 모든 외부 호스트에서 DNS 차단, 검색 색인 요약으로만 확인",
+     "memoriaviva.com": "2차(인권단체 실종자 DB) — 검색 결과만",
+     "chilevision.cl": "주요 언론(최초 보도 매체) — 검색 결과만",
+     "emol.com, theclinic.cl, ex-ante.cl, 24horas.cl, t13.cl, biobiochile.cl, latercera.com": "주요 언론(칠레) — 검색 결과만",
+     "opovo.com.br (BBC Brasil 재게재)": "주요 언론(포르투갈어) — 검색 결과만",
+     "lacapitalmdp.com": "scout 출처(아르헨티나 지역지) — 이 URL 은 검색에서 재확인 못 함",
+     "추가(범위 변경 후)": "주요 언론·팩트체크 — 검색 결과만, 원문 미열람"
+    },
+    "blocked": [
+     "WebFetch 전면 DNS 차단",
+     "Reddit(r/chile) — scout 보고대로 차단"
+    ],
+    "buzz_check": [
+     "확인: Emol 2025-09-29(URL 날짜), The Clinic 2025-09-29, T13 2025-10-02 '아르헨티나 언론 보도' — scout 기재와 일치. CHV 방송 자체는 2025-09-28(일) ⚠️",
+     "확인: 2026-07-27 DNA 발표 당일 Emol·El Mostrador·Meganoticias·T13, 2026-07-29 BioBio '실종자 가족 단체 분열' 기사",
+     "확인: BioBio 2026-09-11 '두려움인가 속임수인가' 기사(URL 일치)",
+     "부분: '상원의원 발언'은 확인 못 함 — 대신 UDI 하원의원들의 배상금 환수 요구(El Mostrador 2026-07-27), 법무장관·전 장관 공방(CNN Chile) 확인",
+     "추가: BBC Mundo/BBC Brasil(2026-08-01), 멕시코 Excélsior·ADN40, 콜롬비아 El Colombiano — 국제 확산",
+     "스페인어권 커뮤니티 근거(가장 강함): 2025-10-06 Fast Check·Cooperativa 팩트체크 — 'Kast 후보 옆 여성이 베라의 딸'이라는 사진이 SNS 에서 2,000회 넘게 공유됐으나 거짓(당사자가 X 에 해명). 대선 국면과 겹쳐 SNS 정치 논쟁이 됨(El Ciudadano 'Pure Fascism' 발언 보도)",
+     "아르헨티나 A24 '칠레를 뒤흔든 미라마르 발견', Infobae 2025-10-22·2026-08-02 — 칠레·아르헨티나 양국 확산",
+     "부족: X 트렌드 순위·Reddit 수치 근거 없음(Reddit 차단)",
+     "위험 메모: 허위 사진 유포 전례가 있어 가족 관련 이미지·신원 노출은 더 엄격히 금지"
+    ],
+    "score_changes": {
+     "sources": "4→5",
+     "resolution": "4→5"
+    }
+   }
   },
   {
    "slug": "camilo-torres-remains-1966",
@@ -1396,35 +1599,93 @@
    "scores": {
     "hook": 4,
     "resolution": 4,
-    "sources": 4,
+    "sources": 5,
     "visual": 4,
     "novelty": 5,
     "audience": 2,
     "risk": 3
    },
-   "risk_notes": "성격: 범죄 미제가 아니라 내전기 정치·종교 인물의 유해 신원 확인. 정치: 2026-01-23 ELN이 '시신을 찾았다'고 먼저 발표하고 국립대 안치를 요구, 페트로 대통령이 '예우' 언급 → 게릴라에게 예우하느냐는 비판, 선거해 정쟁. 플랫폼: 유튜브 폭력적 극단주의 정책 — 지정 단체 미화·선전물 금지. ELN 깃발·로고·선전 영상·구호 사용 금지, 토레스를 '영웅·순교자' 또는 '테러리스트'로 규정하지 않고 '사제였다가 게릴라에 합류해 첫 교전에서 숨졌다'는 사실 서술만. 교전 재연·시신 묘사 금지. 소송: 2026년 행정법원 tutela 2건(신원 확인·인도 절차 문제 / 국립대 예배당 납골당 허가 문제) 결과 미확인 → '예배당에 안치됐다'를 최종 결말처럼 말하지 않는다. 사실: 신원 확률(99% vs 99.99%)·인도일(15일 vs 17일) 엇갈림 → 공식 발표문 확인 전 수치 생략. '군이 시신을 숨겼다'는 보도는 있으나 1차 근거 미확인 → '매장 위치는 공개되지 않았다'. 유족: 동생은 생전 정치적 이용에 반대했다는 보도 — 가족을 어느 진영 편으로 그리지 않는다, 생존 친족 실명 금지. 1966년 교전 관련 군인 실명 금지(생존 여부 미상). 수색을 이끈 신부 등은 공개 발언 범위에서만. 한국 유튜브: 확인 못 함(거의 없을 것으로 추정) — 대신 한국 시청자에게 낯설다(audience 2).",
+   "risk_notes": "범죄 사건이 아니라 내전·정치 상징 인물. 좌우 진영 논쟁(ELN 상징)에 휘말리지 않게 '시신 행방 미스터리'로 한정. 시신을 누가 어떻게 묻었는지 출처 없음 → 군이 숨겼다고 단정 금지. 신원 확인 확률 수치(99% vs 99.99%)가 언론마다 다름, 인도 절차를 다투는 소송 존재. 검증 추가: 유해는 시립묘지 '군 납골당'의 표시 없는 칸에서 나왔다(AP·UBPD) — 장소 사실은 쓸 수 있으나 '군이 숨겼다'는 단정은 여전히 금지. 2016년 검찰 발굴이 '그가 아니었다'로 끝난 전례가 있어 확인 과정 서술은 기관 발표 표현대로.",
    "sources": [
+    "https://www.medicinalegal.gov.co/inicio/-/asset_publisher/t0LBQNMxVOxe/content/medicina-legal-presenta-los-resultados-geneticos-en-la-busqueda-e-identificacion-del-padre-camilo-torres-restrepo",
+    "https://unidadbusqueda.gov.co/actualidad/camilo-torres-restrepo-entrega-digna-febrero-2026/",
+    "https://unidadbusqueda.gov.co/actualidad/camilo-torres-restrepo-relato-equipo-investigador-febrero-2026/",
+    "https://unidadbusqueda.gov.co/wp-content/uploads/2026/02/camilo-torres-restrepo-linea-tiempo-investigacion-2026.pdf",
     "https://www.bluradio.com/nacion/medicina-legal-confirma-la-identificacion-de-los-restos-del-padre-guerrillero-camilo-torres-rg10",
     "https://www.eluniversal.com.co/colombia/2026/02/24/restos-de-camilo-torres-99-de-coincidencia-genetica-asegura-medicina-legal/",
     "https://www.vanguardia.com/colombia/2026/02/16/como-la-ciencia-hallo-el-cuerpo-perdido-del-cura-camilo-torres-en-un-cementerio-de-bucaramanga/",
     "https://www.rtvcnoticias.com/justicia/paz-y-derechos-humanos/camilo-torres-restos-identificados-ubpd",
     "https://www.semana.com/nacion/articulo/la-tutela-que-cuestiona-el-proceso-de-identificacion-y-entrega-de-los-restos-del-cura-camilo-torres/202617/",
-    "https://www.brasildefato.com.br/2026/02/16/restos-mortais-de-camilo-torres-sao-entregues-na-colombia-apos-60-anos-do-assassinato-do-padre-guerrilheiro/"
+    "https://www.elcolombiano.com/colombia/restos-no-son-del-cura-camilo-torres-fiscalia-DC4037041",
+    "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/02/17/a-60-year-mystery-ends-as-colombian-officials-identify-the-remains-of-guerrilla-priest-camilo-torres",
+    "https://www.thestar.com.my/news/world/2026/02/17/colombia-identifies-remains-of-rebel-group-priest-killed-in-1966",
+    "https://www.brasildefato.com.br/2026/02/16/restos-mortais-de-camilo-torres-sao-entregues-na-colombia-apos-60-anos-do-assassinato-do-padre-guerrilheiro/",
+    "https://www.infobae.com/colombia/2026/01/24/petro-anuncia-honras-para-los-presuntos-restos-del-sacerdote-camilo-torres/"
    ],
    "open_questions": [
-    "시신이 언제·누구에 의해 부카라망가로 옮겨졌는지",
-    "법의학연구소 공식 보도자료 원문(확률 수치)",
-    "인도일 2월 15일 vs 17일",
-    "후속 소송 결과"
+    "확률 수치: UBPD '12억 3천만 배' vs Medicina Legal '8억 4,400만' vs 언론 '99%/99.99%' — 영상에서는 '유전자 일치'까지만",
+    "인도일: UBPD 2026-02-15(사망 60주기) vs Semana 02-17",
+    "묘지 이름: 부카라망가 시립묘지 군 납골당(AP) vs 'Campohermoso'(UBPD 요약·Blu) — 같은 곳인지 지도 확인 필요",
+    "어머니 유해 아바나 발굴 2016 vs 2017 ⚠️, 모계 DNA 가 최종 확인에 쓰였는지(UBPD 는 아버지 프로필 일치로 설명)",
+    "누가 언제 그 칸에 안치했는지 공식 설명 없음(AP: '정부가 위치를 비밀로 해 왔다')",
+    "보고타 행정법원 55부 tutela(인도 절차 다툼) 결과, 국립대 예배당(Cristo Maestro) 안장 완료 여부"
    ],
    "notes": [
     "buzz: 2026-02-15~24 콜롬비아 전국지·AP·로이터·France24·BBC Mundo·브라질 Brasil de Fato·포르투갈 RR 까지 보도(사망 60주기와 겹침) — 새 진전 뉴스",
     "buzz: SNS 반응을 수치로 보여주는 기사는 못 찾음",
-    "2026-11-20 후보: 위험 3(유지): ELN(미 지정 테러단체) 상징 인물·ELN이 발견 먼저 발표·선거철 정쟁, 유해 안치 다투는 tutela 2건 계류. ELN 상징물 금지. [사람 판단 필요]"
+    "2026-11-20 후보: 위험 3(유지): ELN(미 지정 테러단체) 상징 인물·ELN이 발견 먼저 발표·선거철 정쟁, 유해 안치 다투는 tutela 2건 계류. ELN 상징물 금지. [사람 판단 필요]",
+    "2026-11-20 검증됨: Medicina Legal·UBPD 공식 발표 색인 확인. N=60(사망·인도 모두 2월 15일). 확률 수치는 기관마다 달라 쓰지 않음. tutela 결과 미확인"
    ],
-   "total": 22.1,
-   "status": "후보",
-   "added": "2026-11-20"
+   "total": 23.3,
+   "status": "검증됨",
+   "added": "2026-11-20",
+   "verification": {
+    "verdict": "검증됨",
+    "summary": "콜롬비아 법의학연구소(Medicina Legal)와 실종자수색단(UBPD) 공식 페이지 색인으로 확인: 1966-02-15 산탄데르 파티오 세멘토 교전에서 숨진 카밀로 토레스 레스트레포의 시신은 위치가 공개되지 않았고, UBPD 가 2019년 하비에르 히랄도 신부의 요청으로 수색 → 2024-06-19 부카라망가 묘지 군 납골당의 표시 없는 칸에서 유해 수습 → 뼈의 PCR 억제물질로 초기 실패 → 2026-01 아버지 칼릭스토 토레스 프로필과 유전자 일치 → 2026-02-15(사망 60주기) 비공개 인도, 02-16 발표. AP·로이터·BBC Mundo·France24·포르투갈어권 보도 일치. 원문은 미열람(WebFetch 차단).",
+    "ending": "공식 신원 확인(Medicina Legal 유전자 결과 + UBPD 인도, 2026-02). 범죄 판결 사건이 아니라 '시신 행방' 미스터리의 해결. 영상 단정 가능: '60년 만에 유해가 확인돼 인도됐다', '군 납골당의 표시 없는 칸에서 나왔다'. 단정 금지: 누가 숨겼는지, 확률 수치의 특정값.",
+    "safe_title_number": 60,
+    "gap_note": "사망 1966-02-15 → 인도 2026-02-15 / 발표 02-16 = 정확히 60년. 유전자 일치 시점(2026-01) 기준이면 59년 11개월이므로 '60년 만에 돌아왔다/인도됐다'로 쓸 것.",
+    "clues": [
+     "1966-02-15 파티오 세멘토(산탄데르) 첫 교전에서 사망, 37세(AP)",
+     "1965년 말 ELN 합류(AP)",
+     "2016-01 부카라망가 묘지 검찰 발굴 → '그의 유해가 아니다'(El Colombiano, 검찰) — 첫 실패",
+     "어머니(쿠바 아바나에 묻힘) 유해 발굴·뼈 조각 반입, 머리카락에서 미토콘드리아 DNA ⚠️",
+     "2019 히랄도 신부가 UBPD 에 수색 요청",
+     "2024-06-19 UBPD 수습(시립묘지 군 납골당 표시 없는 칸)",
+     "Medicina Legal 초기 분석: 뼈 속 억제물질로 DNA 증폭 실패 → 미국 텍사스 실험실에서 DNA 많은 시료 선별 ⚠️(Expreso) → 2026-01 아버지와 일치",
+     "2026-02-15 비공개·인도주의·비사법 인도, 화장 금지 조건 보도",
+     "가족 의견 갈림: 동생은 비공개 무덤, 어머니는 '사회의 것'(히랄도 신부 진술, Semana) ⚠️",
+     "국립대 Cristo Maestro 예배당 안장 계획 + 이를 다투는 tutela(보고타 행정법원 55부 수리)"
+    ],
+    "misconceptions": [
+     "'2016년에 이미 찾았다' — 2016 발굴은 다른 사람으로 판명",
+     "'99%' 단일 수치 — 기관마다 수치 다름, '99%'는 언론 요약",
+     "'군이 숨겼다고 공식 확인' — 장소(군 납골당)만 확인, 경위는 공식 발표 없음",
+     "'콜롬비아 국립대에 묻혔다' — 계획·소송 보도는 있으나 완료 여부 미확인"
+    ],
+    "source_types": {
+     "medicinalegal.gov.co": "1차(국립 법의학연구소 발표) — 원문 미열람 — WebFetch 가 모든 외부 호스트에서 DNS 차단, 검색 색인 요약으로만 확인",
+     "unidadbusqueda.gov.co (기사 2건 + 타임라인 PDF)": "1차(실종자수색단 UBPD) — 원문 미열람 — WebFetch 가 모든 외부 호스트에서 DNS 차단, 검색 색인 요약으로만 확인",
+     "bluradio.com, eluniversal.com.co, vanguardia.com, rtvcnoticias.com, semana.com, elcolombiano.com": "주요 언론(콜롬비아) — 검색 결과만",
+     "ny1.com (AP), thestar.com.my (Reuters)": "통신사 기사 재게재 — 검색 결과만",
+     "brasildefato.com.br": "주요 언론(브라질) — 검색 결과만",
+     "추가(범위 변경 후)": "주요 언론·팩트체크 — 검색 결과만, 원문 미열람"
+    },
+    "blocked": [
+     "WebFetch 전면 DNS 차단"
+    ],
+    "buzz_check": [
+     "확인: AP(NY1·Crux 재게재 2026-02-17), Reuters(The Star·Cyprus Mail 2026-02-16/17), France24·BBC Mundo(Acento 재게재), Brasil de Fato 2026-02-16, 포르투갈 RR 2026-02-17 — scout 기재와 일치",
+     "추가: 미국 오하이오주립대 Mershon Center '보고타 인도 현장 참관' 글, 콜롬비아 대통령실·국립대 60주기 기사",
+     "SNS 반응 수치 근거는 없음(scout 와 같음)",
+     "스페인어권: 2026-01-24 페트로 대통령이 X 에 '예우를 갖춰 안치하겠다'고 올림 → 법의학 확인 전 발표라 학계·정치권 반응(Infobae 2026-01-24, Vallenatos Unoa) — X 발 논쟁 근거 있음",
+     "La República(페루) 2026-01-24, La Arena(아르헨티나) — 콜롬비아 밖 스페인어권 보도",
+     "부족: 해시태그·트렌드 수치, 포럼·Reddit 반응 근거 없음. 화제의 성격이 '미스터리 커뮤니티'보다 정치·종교 논쟁"
+    ],
+    "score_changes": {
+     "sources": "4→5"
+    }
+   }
   },
   {
    "slug": "rubens-paiva-1971",
