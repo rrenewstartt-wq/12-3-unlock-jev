@@ -1,0 +1,665 @@
+{
+ "_meta": {
+  "verifier": "source-verifier",
+  "date": "2026-11-20",
+  "round": "2차 발굴(scout2) 5건 검증 — 스페인어권 인터넷 커뮤니티 화제 사건",
+  "note": "safe_title_number 는 사건일→해결일 '만으로 채운 햇수'(가장 엄격). years.gap 은 연도 차이(해결 없으면 2026 까지 경과). ⚠️ = 2차·단일 출처. 이번 검증도 WebFetch 가 막혀(www.biobiochile.cl ENOTFOUND 확인 후 도구 안내대로 추가 시도 중단) 어떤 페이지도 원문을 열지 못했다 — 모든 사실은 WebSearch 색인 요약을 여러 출처끼리 맞춰 확인. '1차'는 출처의 종류이지 열람 여부가 아니다. 기획 전 1차 원문 열람 필요.",
+  "blocked": [
+   "WebFetch: www.biobiochile.cl ENOTFOUND(이번 실행, 허용 도메인 밖) — 도구 안내대로 다른 호스트 추가 시도 중단",
+   "WebFetch: 이전 실행·scout 보고 — justice.gov, acento.com.do, lanacion.com.py, lanacion.com.ar, www.eltiempo.com, www.interior.gob.es 모두 ENOTFOUND",
+   "Bash curl: 외부 차단(이전 보고) — 이번엔 시도 안 함",
+   "Reddit·X·TikTok: 차단/직접 확인 불가 — 시도 안 함, 커뮤니티 반응은 언론 보도로만"
+  ],
+  "scores_touched": "resolution, sources, (사실이 틀린 경우) hook 만. risk·risk_notes·visual·novelty·audience 는 건드리지 않음 — risk 는 risk-reviewer(inbox-20261120-risk2.json) 담당"
+ },
+ "candidates": [
+  {
+   "slug": "yiya-murano-monserrat-1979",
+   "name": "야야 무라노 — 몬세라트의 독살자, 찻잔과 과자 (1979, 아르헨티나 부에노스아이레스)",
+   "aliases": [
+    "Yiya Murano",
+    "María de las Mercedes Bernardina Bolla Aponte de Murano",
+    "La envenenadora de Monserrat"
+   ],
+   "keys": [
+    "yiya murano",
+    "야야 무라노",
+    "envenenadora de monserrat",
+    "몬세라트 독살"
+   ],
+   "region": "아르헨티나",
+   "years": {
+    "event": 1979,
+    "resolved": 1985,
+    "gap": 6
+   },
+   "logline": "1979년 2~3월 부에노스아이레스 몬세라트에서 돈을 빌려준 친구 둘과 사촌이 잇따라 숨졌고, 청산가리를 넣은 차·과자(masas)로 독살한 혐의를 받은 야야 무라노는 1982년 1심 무죄를 받았다가 1985년 항소심에서 종신형이 확정됐다.",
+   "hook": "무죄에서 종신형으로 — 친구들에게 차와 과자를 대접한 여자",
+   "focus_object": "찻상 위의 과자 상자(masas finas)",
+   "scenes_hint": [
+    "몬세라트 아파트 찻상",
+    "돈을 빌려준 세 여성의 동선",
+    "1979-04-27 체포",
+    "1982 무죄 판결 법정",
+    "1985 항소심 뒤집힘",
+    "가족이 밝힌 '다른 이름으로 묻힌 무덤'(2025)"
+   ],
+   "scores": {
+    "hook": 3,
+    "resolution": 5,
+    "sources": 4,
+    "visual": 5,
+    "novelty": 5,
+    "audience": 3,
+    "risk": 2
+   },
+   "buzz": {
+    "level": 4,
+    "summary": "2025-11-13 Flow 드라마 'Yiya' 공개 뒤 A24가 '스트리밍에서 열풍, 반응이 SNS로 빠르게 번졌다'고 보도. 2026-03 지상파 eltrece 방영."
+   },
+   "risk_notes": "판결 확정(1985 종신형), 본인 2014년 사망 → 지목 위험 낮음. 아들(Martín Murano)은 생존·공개 발언자이나 '드라마는 허구'라며 거부 → 아들 사생활·발언은 인용 최소화, 실명 쓰지 않고 '아들'로. 피해자 유족은 '유족'으로. 독극물 제조·투여 방법은 구체적으로 묘사하지 않는다(청산가리라는 사실까지만). 2025 드라마(Flow)의 장면·대사·구성 차용 금지. 1979년 사건과 판결 사이 6년이라 '10년 이상' 기준에는 못 미침.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yiya_Murano",
+    "https://www.infobae.com/sociedad/2025/11/13/la-salvaje-vida-de-yiya-murano-la-mujer-que-enveneno-a-tres-amigas-y-se-rio-de-su-condena-en-la-mesa-de-mirtha/",
+    "https://www.canal26.com/policiales/2025/11/15/que-paso-con-yiya-murano-tras-su-muerte-su-familia-revelo-por-que-fue-sepultada-bajo-otra-identidad/",
+    "https://buenosairesherald.com/society/crime/they-sat-down-for-tea-and-pastries-yiya-murano-served-them-cyanide-instead",
+    "https://www.cadena3.com/noticia/espectaculos/martin-murano-sobre-la-serie-de-yiya-es-una-ficcion-no-refleja-la-realidad_487314",
+    "https://www.c5n.com/sociedad/los-escalofriantes-secretos-yiya-murano-sus-amantes-la-politica-y-el-complice-que-le-dio-el-veneno-n119253",
+    "https://www.airedesantafe.com.ar/sociedad/quien-fue-yiya-murano-la-historia-la-envenenadora-que-mato-tres-mujeres-no-devolverles-el-dinero-prestado-n614472",
+    "https://www.diariouno.com.ar/sociedad/yiya-murano-la-envenenadora-monserrat-y-una-tumba-anonima-la-chacarita-n1498678",
+    "https://www.a24.com/trends/yiya-murano-causa-furor-el-streaming-el-estreno-una-nueva-serie-apenas-5-episodios-n1498195",
+    "https://www.cadena3.com/noticia/plataformas/la-serie-sobre-yiya-murano-llega-a-un-canal-de-aire-como-verla_525830",
+    "https://senalnews.com/es/digital/yiya-de-kuarzo-e-idealismo-contenidos-llega-a-flow-en-argentina",
+    "https://about.netflix.com/es/news/yiya-murano-muerte-a-la-hora-del-te-estrena-el-23-de-abril",
+    "https://www.losandes.com.ar/espectaculos/netflix-confirmo-la-fecha-estreno-del-documental-yiya-murano-muerte-la-hora-del-te-n5987888",
+    "https://www.infobae.com/2006/04/12/248977-la-crudeza-yiya-murano-solo-dos-personas-he-matado/",
+    "https://www.heavenofhorror.com/reviews/yiya-murano-death-at-tea-time-netflix-documentary/",
+    "https://otroscines.com/post/critica-de-yiya-murano-muerte-a-la-hora-del-te-documental-de-alejandro-hartmann-netflix",
+    "https://www.t13.cl/noticia/tendencias/bbc/argentina-uruguay-pronuncian-letras-y-ll-distinto-del-resto-de-america-latina"
+   ],
+   "open_questions": [
+    "항소심 판결일: 1985-05-16(C5N — Cámara Nacional de Apelaciones en lo Criminal y Correccional 3부가 1심 무죄를 뒤집고 형법 80조 2항(독살 가중 살인) 종신형) vs 1985-06-28(Aire de Santa Fe). 판결문 미확인 — 영상에는 '1985년' 까지만 ⚠️",
+    "석방 사유: 1995년 석방은 C5N·Infobae 일치. 근거는 '감형+2×1법'(Infobae) vs '감형+메넴 대통령 사면'(C5N) 엇갈림, 석방일 1995-11-20 은 단일 출처 ⚠️. 영어 위키 '16년 복역'은 틀린 것으로 보임(Infobae '총 13년')",
+    "1차 무죄: 1982-06-15(판사 Ángel Mercado, 증거 부족) vs 1982-07 — 단일 출처씩 ⚠️",
+    "두 번째 피해자 사망일 1979-02-19 vs 02-22(영어 위키) ⚠️",
+    "판결문·경찰 보고서 원문 미확인(1차 자료 직접 열람 없음)",
+    "아들이 '피해자가 더 있다'고 한 주장(Aire de Santa Fe·Cadena3) — 확인 안 된 주장, 쓰지 않음"
+   ],
+   "notes": [
+    "buzz: 2025-11-15 A24 'Yiya Murano causa furor en el streaming' — 드라마 반응이 SNS·디지털 매체로 빠르게 번졌다고 보도 (https://www.a24.com/trends/yiya-murano-causa-furor-el-streaming-el-estreno-una-nueva-serie-apenas-5-episodios-n1498195)",
+    "buzz: 2025-11-11~15 Infobae·Canal26 연속 기획, 2025-11-15 '다른 신원으로 묻혔다' 가족 증언 기사가 재확산(Canal26), 2026-03 eltrece 지상파 방영(Cadena3)",
+    "buzz: X·TikTok 원문 수치는 직접 확인 못 함(언론 인용만)"
+   ],
+   "verification": {
+    "verdict": "검증됨",
+    "summary": "핵심 사실이 아르헨티나 주요 언론 여러 곳(Infobae, C5N, Diario Uno, Canal26, Aire de Santa Fe, Buenos Aires Herald)에서 서로 맞는다: 1979-02~03 부에노스아이레스 몬세라트에서 돈을 빌려준 여성 셋(이웃·친구·육촌)이 잇따라 숨졌고 셋째의 부검에서 청산가리(cianuro alcalino)가 검출, 1979-04-27 체포, 1982 1심 무죄(증거 부족), 1985 항소심 3부가 뒤집어 종신형, 1995 석방(총 약 13년 수감), 2014-04-26 벨그라노의 요양원에서 83세로 사망. 판결은 공식·확정이고 본인은 사망. 다만 판결문 원문은 못 봤고 모두 검색 색인 요약.",
+    "ending": "확정 판결(1985, 종신형) → 1995 감형으로 석방 → 2014 사망. 영상 단정 가능: '법원은 1985년 독살 3건으로 종신형을 선고했다', '1심은 무죄였다'. 단정 금지: 석방의 법적 근거(사면 vs 2×1 엇갈림), 추가 피해자, 정확한 판결일.",
+    "safe_title_number": 6,
+    "gap_note": "사건 1979-02 → 항소심 1985-05/06 = 6년. '10년 이상' 기준 미달 — 'N년 만에' 형 제목은 성립 안 함. 1심 무죄→항소 종신형 반전이 떡밥. 사건→사망(2014)은 35년이나 '해결'이 아님.",
+    "clues": [
+     "피해자 1: 이웃, 1979-02-10 사망 — 그날 오후 야야와 차를 마셨다고 의사에게 말함(Diario Uno·Canal26) ⚠️ 언론 재구성",
+     "피해자 2: 친구, 1979-02-19 또는 02-22 Av. Belgrano 아파트에서 발견 ⚠️",
+     "피해자 3: 육촌(prima segunda), 1979-03-24 Hipólito Yrigoyen 거리 건물 계단에서 쓰러져 사망, 부검에서 청산가리(Aire de Santa Fe·C5N)",
+     "동기: 피해자들에게 빌린 돈(투자 명목)을 갚지 않으려 함 — 판결이 인정한 범위는 원문 미확인 ⚠️",
+     "1979-04-27 calle México 에서 체포",
+     "1982 1심 무죄 → 1985 항소심 종신형(형법 80조 2항 독살)",
+     "1995 석방, 1990년대 TV 토크쇼(Mirtha Legrand 프로그램 등) 출연으로 유명인화(Infobae 2025-11-13 제목·Netflix 다큐 소개)",
+     "2014-04-26 사망(C5N·Diario Uno·영어 위키 일치), 다른 이름으로 묻혔다는 가족 증언(Canal26·Diario Uno 2025-11, Chacarita 익명 묘)"
+    ],
+    "misconceptions": [
+     "사망일 2014-06-23(Canal26 2025-11-11) — 다른 출처 다수와 어긋남. 2014-04-26 이 맞는 쪽",
+     "'16년 복역 후 석방'(영어 위키) — Infobae '총 13년', 1979~1982·1985~1995 와 맞음",
+     "'메넴이 사면해서 나왔다' — C5N 만. Infobae 는 감형+2×1법. 단정 금지",
+     "'A24 보도' — 영화사 A24 가 아니라 아르헨티나 방송·뉴스 사이트 a24.com"
+    ],
+    "source_types": {
+     "en.wikipedia.org/wiki/Yiya_Murano": "2차(위키) — 검색 결과만",
+     "infobae.com (2025-11-13, 2006-04-12)": "주요 언론 — 검색 결과만",
+     "c5n.com": "주요 언론(판결 5-16·3부·형법 80조 2항 인용) — 검색 결과만",
+     "canal26.com": "주요 언론(사망일 06-23 은 단독·틀린 듯) — 검색 결과만",
+     "diariouno.com.ar": "주요 언론(아들 인용 사망일·묘) — 검색 결과만",
+     "airedesantafe.com.ar": "지역 언론(판결 06-28) — 검색 결과만",
+     "buenosairesherald.com": "주요 언론(영어) — 검색 결과만",
+     "cadena3.com": "주요 언론(아들 발언, 2026-03-04 eltrece 방영) — 검색 결과만",
+     "a24.com/trends": "주요 언론(방송사 뉴스 사이트) — 검색 결과만",
+     "about.netflix.com": "1차(넷플릭스 보도자료, 다큐 공개일) — 검색 결과만",
+     "senalnews.com, losandes.com.ar": "업계지·주요 언론 — 검색 결과만",
+     "판결문": "찾지 못함(1차 사법 자료 없음)"
+    },
+    "blocked": [
+     "WebFetch: www.biobiochile.cl ENOTFOUND(이번 실행, 허용 도메인 밖) — 도구 안내대로 다른 호스트 추가 시도 중단",
+     "WebFetch: 이전 실행·scout 보고 — justice.gov, acento.com.do, lanacion.com.py, lanacion.com.ar, www.eltiempo.com, www.interior.gob.es 모두 ENOTFOUND",
+     "Bash curl: 외부 차단(이전 보고) — 이번엔 시도 안 함",
+     "Reddit·X·TikTok: 차단/직접 확인 불가 — 시도 안 함, 커뮤니티 반응은 언론 보도로만"
+    ],
+    "buzz_check": [
+     "확인: Flow 드라마 'Yiya'(5화, Kuarzo·Idealismo, 감독 Mariano Hueter) 2025-11-13 공개(Señal News 2025-10-22, La Gaceta, Otros Cines)",
+     "확인: a24.com 'Yiya Murano causa furor en el streaming' 기사 존재, '반응이 SNS·디지털 매체로 빠르게 번졌다'는 문장 확인. 수치 없음 — 단일 기사",
+     "확인: eltrece 지상파 방영 2026-03-04 21:15부터(Cadena3 2026-03-04)",
+     "추가(scout 누락): Netflix 다큐 'Yiya Murano: Muerte a la hora del té'(감독 Alejandro Hartmann, Haddock Films) 2026-04-17 BAFICI 상영, 2026-04-23 전 세계 공개(Netflix 보도자료·Los Andes) — 영어 제목 'Death at Tea Time'으로 영어권 리뷰(Heaven of Horror, Martin Cid)까지. 넷플릭스 순위 수치는 못 찾음",
+     "확인: 2025-11-11~15 Infobae·Canal26 연속 기사, 2025-11-15 '다른 신원으로 묻혔다' 기사(Canal26)",
+     "부족: X·TikTok 수치, 스트리밍 순위 보도는 못 찾음(Reddit·X 직접 확인 안 함)",
+     "참고: 넷플릭스 전 세계 공개 다큐가 있어 한국 시청자·유튜버 노출 가능성이 생김 → novelty(scout 5) 재검토 권장(점수는 사실 칸이 아니라 바꾸지 않음)"
+    ],
+    "score_changes": {},
+    "coordinator_checks": {
+     "status_note": "백로그 상태는 사용자가 '선정'으로 바꿈 — topics.py set 하지 않음, 검증 결과는 이 칸과 백로그 verification·메모로만",
+     "항소심 판결일": "1985년 확실(Infobae·C5N·Aire de Santa Fe·Wikipedia). 날짜는 05-16(C5N: 3부가 1심을 뒤집고 형법 80조 2항 종신형) vs 06-28(Aire de Santa Fe) — 판결문 없음, 미확정. 05-16 판결 선고·06-28 다른 절차일 가능성은 추측. 영상: '1985년'",
+     "1심 무죄일": "1982 확실. 06-15(판사 Ángel Mercado, 살인·사기 증거 부족) vs '1982-07' — 각 단일 출처, 미확정. 영상: '1982년'",
+     "피해자 3명 순서·사망일": "① 이웃 1979-02-10(일부 02-11) → ② 친구 1979-02-19(다른 출처 02-22, Av. Belgrano 아파트에서 발견) → ③ 육촌 1979-03-24(Hipólito Yrigoyen 거리 건물 계단, 부검 청산가리). 순서는 일치, ①②의 날짜는 하루~사흘 엇갈림 ⚠️. 피해자 실명은 보도에 있으나 영상에선 '이웃·친구·육촌'으로",
+     "체포일": "1979-04-27, calle México(Aire de Santa Fe 등 요약 일치) — 2차 다수, 경찰 기록 미확인 ⚠️",
+     "1995 석방": "1995 석방·총 약 13년 수감은 Infobae·C5N 일치. 근거: '감형 + 2×1법(판결 전 2년 넘는 구금일을 두 배로 셈)'(Infobae) vs '감형 + 메넴 대통령 사면/indulto'(C5N), '1993 메넴 감형' 언급도 있음 — 미확정. 석방일 1995-11-20 은 단일 출처. 영상: '1995년 감형으로 풀려났다'까지",
+     "사망일": "2014-04-26(C5N·Diario Uno(아들 인용)·영어 위키, 83세, 벨그라노 요양원). 06-23 은 Canal26 단독 — 틀린 쪽으로 판단",
+     "넷플릭스 다큐": "존재 확인: 'Yiya Murano: Muerte a la hora del té'(영어 'Death at Tea Time'), 감독 Alejandro Hartmann, Haddock Films·Vanessa Ragone, 2026-04-17 BAFICI 상영, 2026-04-23 전 세계 공개(Netflix 보도자료 제목·Los Andes·Rotten Tomatoes 103~104분). 아들 Martín·당시 수사관 인터뷰, 재연 장면 많다는 평(Heaven of Horror 3/5, Otroscines 3/5, Clarín 호평). 한국어 공식 제목은 못 찾음. 2025 Flow 드라마 'Yiya'와 다른 작품",
+     "한글 표기": "'야야'는 틀림. 아르헨티나(리오플라타) 발음은 y 가 [ʒ](zheísmo, 대부분) 또는 [ʃ](sheísmo, 부에노스아이레스 젊은 층) → [ˈʒiʒa]/[ˈʃiʃa] — 실제 소리에 가깝게는 '지자' 또는 '시샤'. 국립국어원 스페인어 표기 규칙(표준 발음 기준, y+i → 이)대로면 '이야'. 권장: 본문 '이야 무라노'(규범) 또는 현지 발음 '시샤 무라노'로 하나를 정해 통일, 첫 등장 때 원어 'Yiya' 병기. 'Yiya'는 본명 Mercedes 의 애칭(별명)이라 표기 선택이 실명 표기와 충돌하지 않음. (발음 근거: 리오플라타 yeísmo rehilado — BBC/T13, Newcastle 대학 자료 요약; 국어원 규칙은 기억에 의존, 웹 확인 안 함 ⚠️)"
+    }
+   }
+  },
+  {
+   "slug": "chupacabras-puerto-rico-1995",
+   "name": "추파카브라 — 푸에르토리코 가축 피 흡혈 소동의 정체 (1975 모카 / 1995 카노바나스, 푸에르토리코)",
+   "aliases": [
+    "El Chupacabras",
+    "El Vampiro de Moca",
+    "Canóvanas"
+   ],
+   "keys": [
+    "chupacabras",
+    "chupacabra",
+    "추파카브라",
+    "vampiro de moca",
+    "모카의 흡혈귀",
+    "canóvanas",
+    "canovanas",
+    "카노바나스"
+   ],
+   "region": "푸에르토리코",
+   "years": {
+    "event": 1995,
+    "resolved": 2011,
+    "gap": 16
+   },
+   "logline": "1975년 푸에르토리코 모카에서 피가 빠진 가축 사체가 잇따르며 '모카의 흡혈귀' 소동이 났고, 20년 뒤 1995년 카노바나스의 한 목격담에서 '추파카브라'가 탄생해 중남미로 퍼졌는데, 이후 조사자들은 그 생김새가 같은 해 개봉한 SF 영화 속 괴물과 닮았고 미국·멕시코에서 잡힌 '추파카브라' 사체는 옴 걸린 개·코요테였다고 결론 냈다.",
+   "hook": "중남미를 공포에 떨게 한 흡혈 괴물 — 그 얼굴은 1995년 극장에 걸려 있었다",
+   "focus_object": "목격자가 그린 괴물 스케치",
+   "scenes_hint": [
+    "1975 모카의 가축 사체",
+    "1995 카노바나스 목격",
+    "염소 미끼 우리를 둔 시장의 수색",
+    "중남미·미국으로 번진 목격 지도",
+    "옴 걸린 개 사체 감정",
+    "영화 포스터와 스케치 비교 도식"
+   ],
+   "scores": {
+    "hook": 4,
+    "resolution": 2,
+    "sources": 3,
+    "visual": 4,
+    "novelty": 3,
+    "audience": 3,
+    "risk": 1
+   },
+   "buzz": {
+    "level": 4,
+    "summary": "2026-03-24 스페인어 대표 팟캐스트 Radio Ambulante(NPR) 'Un vampiro entre nosotros'(시즌15 25화)가 모카 흡혈귀를 다룸, 2025-08-20 스페인 팟캐스트 El Colegio Invisible '추파카브라 신화', 2026년 영어 팟캐스트 다수."
+   },
+   "risk_notes": "범죄 아님 → 지목 위험 없음. 1995년 목격자(마델린 톨렌티노)는 사인(私人) — 실명·얼굴 쓰지 않고 '한 주민'으로, 조롱하지 않는다('영화와 닮았다'는 연구자 주장으로만). 당시 시장의 정치적 이용은 사실 보도 수준까지만. 동물 사체 묘사 최소화. 결말은 공식 발표가 아니라 연구자 조사(벤저민 래드퍼드 등) → '밝혀졌다'가 아니라 '조사자들은 ~라고 본다'.",
+   "sources": [
+    "https://radioambulante.org/en?p=52638",
+    "https://www.iheart.com/podcast/1119-radio-ambulante-28457191/episode/un-vampiro-entre-nosotros-327864197/",
+    "https://poderato.com/shows/el-colegio-invisible/el-colegio-invisible-20-08-2025-h-bridos-imposibles-vikingos-tard-os-y-el-mito-del-chupacabras",
+    "https://skeptoid.com/episodes/815",
+    "https://wearemitu.com/wearemitu/culture/what-to-know-chupacabra-legend/",
+    "https://www.pressreader.com/uk/fortean-times/20201008/281530818471195",
+    "https://en.wikipedia.org/wiki/Tracking_the_Chupacabra",
+    "https://m.csmonitor.com/Science/2011/0322/El-Chupacabra-mystery-origins-traced-to-1995-sci-fi-film",
+    "https://www.livescience.com/13356-el-chupacabra-mystery-solved.html",
+    "https://www.nbcnews.com/id/wbna42215060",
+    "https://en.wikipedia.org/wiki/Elmendorf_Beast",
+    "https://www.primerahora.com/noticias/puerto-rico/notas/chemo-no-se-detiene/",
+    "https://radioambulante.org/en?p=52646",
+    "https://www.meganoticias.cl/nacional/489939-regreso-chupacabras-muerte-aves-san-fabian-nuble-vdsia-25-06-2025.html"
+   ],
+   "open_questions": [
+    "1차 자료 = 래드퍼드 원저(Tracking the Chupacabra, University of New Mexico Press, 2011-03) — 출간 연도·'영화 Species 연결' 결론은 CSMonitor·LiveScience·NBC(2011-03) 보도로 일치 확인, 책 원문은 미열람 ⚠️",
+    "목격자가 영화를 봤다고 인정한 인터뷰의 원문(래드퍼드 책·Pome 매거진 인터뷰 PDF) 미열람 ⚠️",
+    "1975 모카 소동 당시 신문 원문(El Vocero 등) 미확인 — 시작일 1975-02 / 03 / 03-07, 피해 동물 수(30여~90여) 출처마다 다름",
+    "'추파카브라 첫 공식 언급' 1995-03 vs 톨렌티노 목격 1995-08 둘째 주 — 서로 다른 기준점",
+    "텍사스 '추파카브라' 사체 감정: Elmendorf(2004, UC Davis '옴 걸린 코요테')·Cuero(2007-11, Texas State Univ. DNA '코요테') — 푸에르토리코 사건 자체의 감정이 아님. 감정서 원문 미확인 ⚠️"
+   ],
+   "notes": [
+    "buzz: 2026-03-24 Radio Ambulante 'Un vampiro entre nosotros' (https://radioambulante.org/en?p=52638) — 스페인어권 최대 서사 팟캐스트",
+    "buzz: 2025-08-20 El Colegio Invisible(스페인) 추파카브라 회차, 2026-09-09 Conspiracy Theories, 2026-03-31 Dust and Echoes 등 2026 영어 팟캐스트",
+    "buzz: wearemitu '30년이 지나도 설명 못 하는 목격담' — 날짜 미확인"
+   ],
+   "verification": {
+    "verdict": "보류",
+    "summary": "사건 뼈대는 여러 출처에서 맞는다: 1975년 3월 무렵 푸에르토리코 모카에서 가축 사체 소동('모카의 흡혈귀', 경찰은 들개 탓), 1995년 8월 카노바나스 주민 목격담에서 '추파카브라'의 모습이 정해짐, 1995-10-27 카노바나스 시장의 무장 수색(Primera Hora), 영화 Species 의 푸에르토리코 개봉은 1995-07-07 로 목격 한 달 전(CSMonitor·LiveScience 2011-03, 래드퍼드 조사). 그러나 '정체'는 공식 발표가 아니라 회의론 연구자 한 명의 책(2011)이 내린 해석이고, 옴 걸린 코요테·개 감정은 미국 텍사스의 다른 동물 사체 이야기다. 공식 결말이 없어 보류.",
+    "ending": "공식 결말 없음. 연구자 결론(래드퍼드 2011: 첫 목격 묘사는 영화 Species 의 외계 생명체와 닮았고 목격자는 그 영화를 봤다; 이후 목격은 그 묘사를 따라감) + 미국 사체 DNA 감정(코요테·개). 영상 단정 가능: '1995년 8월 한 주민의 목격담에서 이름과 얼굴이 생겼다', '한 조사자는 영화와 닮았다고 결론 냈다'. 단정 금지: '정체가 밝혀졌다', '목격자가 영화를 착각했다'(연구자 해석), 1975 피해 숫자.",
+    "safe_title_number": 16,
+    "gap_note": "톨렌티노 목격 1995-08 → 래드퍼드 책 2011-03 = 15년 7개월. 'N년 만에'로 쓰면 '15년'이 안전하나, 해결이 아니라 연구자 해석이라 'N년 만에 풀렸다'는 제목은 쓰지 말 것. 1975 모카 기준이면 36년.",
+    "clues": [
+     "1975-03 모카: 소·염소·닭 등 수십 마리, 두개골의 구멍·긁힌 상처 보도 ⚠️, 언론이 'El Vampiro de Moca'로 명명, 경찰은 들개 탓(2차 자료)",
+     "1995-08 카노바나스: 한 주민이 창밖에서 생물을 봤다는 증언 → 스케치가 추파카브라의 표준 모습이 됨(래드퍼드)",
+     "영화 Species: 푸에르토리코 개봉 1995-07-07, 목격 한 달 전(CSMonitor 2011-03-22)",
+     "1995-10-27 시장 José 'Chemo' Soto 가 무장 인원과 수색, 새끼 염소 미끼를 넣은 철창(Primera Hora 아카이브) ⚠️ 인원 200명은 단일 출처",
+     "확산: 멕시코·중남미·미국 남부 목격 → 래드퍼드는 대부분 1995 묘사에서 파생됐다고 봄",
+     "2004 텍사스 Elmendorf 사체: UC Davis DNA '옴 걸린 코요테'(위키 요약) ⚠️, 2007-11 Cuero 사체: Texas State Univ. DNA '코요테' ⚠️",
+     "목격자는 사인(私人) — 실명·얼굴 쓰지 않음(risk 담당과 같은 판단)"
+    ],
+    "misconceptions": [
+     "'추파카브라 정체가 과학적으로 밝혀졌다' — 공식 발표 없음. 연구자 해석 + 다른 지역 사체 감정",
+     "'옴 걸린 개가 푸에르토리코의 추파카브라였다' — DNA 감정은 텍사스 사체(2004·2007). 푸에르토리코 1995 사체의 감정은 못 찾음",
+     "'Radio Ambulante(NPR)' — 현재 목록은 'My Cultura Radio Ambulante and iHeartPodcasts' 배급. NPR 표기는 과거 배급 기준 ⚠️",
+     "'2008 텍사스 DNA 연구' 류 연도 혼동 — 확인된 건 2004 Elmendorf, 2007 Cuero"
+    ],
+    "source_types": {
+     "radioambulante.org (p=52638, p=52646 번역본)": "주요 매체(스페인어 서사 팟캐스트, 2026-03-24) — 검색 결과만",
+     "iheart.com": "팟캐스트 목록 — 검색 결과만",
+     "poderato.com (El Colegio Invisible)": "팟캐스트 목록(2025-08-19/20) — 검색 결과만",
+     "skeptoid.com/episodes/815": "2차(회의론 팟캐스트) — 이번에 재확인 안 함",
+     "wearemitu.com": "2차(라틴계 대중 매체, 날짜 미확인) — 검색 결과만",
+     "pressreader Fortean Times 2020-10-08": "2차(잡지 'Chupacabra @ 25') — 검색 결과만",
+     "Tracking the Chupacabra(UNM Press 2011)": "1차(연구자 원저) — 원문 미열람, 출판 정보와 보도 요약만",
+     "csmonitor.com, livescience.com, nbcnews.com (2011-03)": "주요 언론(책 결론 보도) — 검색 결과만",
+     "en.wikipedia.org/wiki/Elmendorf_Beast": "2차(위키, DNA 감정 요약) — 검색 결과만",
+     "primerahora.com": "주요 언론(푸에르토리코, 시장 수색 아카이브) — 검색 결과만",
+     "meganoticias.cl 2025-06-25": "주요 언론(칠레, '추파카브라가 돌아왔나' — 현재 대중 반응 근거) — 검색 결과만"
+    },
+    "blocked": [
+     "WebFetch: www.biobiochile.cl ENOTFOUND(이번 실행, 허용 도메인 밖) — 도구 안내대로 다른 호스트 추가 시도 중단",
+     "WebFetch: 이전 실행·scout 보고 — justice.gov, acento.com.do, lanacion.com.py, lanacion.com.ar, www.eltiempo.com, www.interior.gob.es 모두 ENOTFOUND",
+     "Bash curl: 외부 차단(이전 보고) — 이번엔 시도 안 함",
+     "Reddit·X·TikTok: 차단/직접 확인 불가 — 시도 안 함, 커뮤니티 반응은 언론 보도로만"
+    ],
+    "buzz_check": [
+     "확인: Radio Ambulante 'Un vampiro entre nosotros' 2026-03-24 공개, 약 38분, 기자 Miguel Santiago Colón 이 모카 현지 취재(radioambulante.org·iHeart). 'NPR' 표기는 고침",
+     "확인: El Colegio Invisible(스페인 팟캐스트) 'Híbridos imposibles, vikingos tardíos y el mito del chupacabras' — 제목 날짜 2025-08-20, Poderato 목록 날짜 2025-08-19",
+     "추가: 2025-06-25 칠레 Meganoticias '¿Volvió el Chupacabras?' 닭 폐사 기사 — 스페인어권에서 '추파카브라'가 지금도 일상 밈·공포로 소비된다는 간접 근거",
+     "추가: Semana(콜롬비아) 'AI 가 추파카브라 모습 재현' 기사(2025) 존재 — 날짜 세부 미확인",
+     "미확인: 2026 영어 팟캐스트(Conspiracy Theories 2026-09-09 등)는 이번에 재확인 안 함. 1995→2025 '30주년' 푸에르토리코 언론 기획은 못 찾음",
+     "부족: SNS·포럼 수치 보도 없음(Reddit·X 직접 확인 안 함)"
+    ],
+    "score_changes": {
+     "resolution": "3→2 (공식 결말 없음, 연구자 해석·다른 지역 사체 감정뿐)"
+    }
+   }
+  },
+  {
+   "slug": "expediente-vallecas-1991",
+   "name": "바예카스 사건 — 스페인 경찰 보고서에 남은 '설명할 수 없는 일' (1991, 스페인 마드리드)",
+   "aliases": [
+    "Expediente Vallecas",
+    "Caso Vallecas",
+    "Estefanía Gutiérrez Lázaro",
+    "Verónica"
+   ],
+   "keys": [
+    "vallecas",
+    "바예카스",
+    "estefanía gutiérrez lázaro",
+    "estefania gutierrez lazaro",
+    "expediente vallecas"
+   ],
+   "region": "스페인",
+   "years": {
+    "event": 1991,
+    "resolved": null,
+    "gap": 35
+   },
+   "logline": "1991년 마드리드 바예카스의 18세 에스테파니아 구티에레스 라사로가 원인 불명 증상 끝에 병원에서 숨진 뒤 가족이 집 안의 이상 현상을 신고했고, 1992년 11월 출동한 경찰이 '설명할 수 없는 일'을 적은 보고서가 전설이 됐는데, 34년 뒤인 2025년 HBO Max 다큐가 진료 기록과 형제들의 증언으로 '위저보드 저주' 서사를 다시 짚었다.",
+   "hook": "스페인 경찰 보고서에 '설명할 수 없다'고 적힌 집 — 34년 뒤 가족이 입을 열었다",
+   "focus_object": "1992년 경찰 보고서 한 장",
+   "scenes_hint": [
+    "바예카스 아파트 거실",
+    "학교 위저보드 이야기(전설 버전)",
+    "그레고리오 마라뇬 병원",
+    "1992-11-27 새벽 출동한 경찰",
+    "보고서에 적힌 현상 목록",
+    "2025 다큐의 진료 기록·형제 증언"
+   ],
+   "scores": {
+    "hook": 3,
+    "resolution": 2,
+    "sources": 3,
+    "visual": 5,
+    "novelty": 3,
+    "audience": 3,
+    "risk": 2
+   },
+   "buzz": {
+    "level": 3,
+    "summary": "2025-11-07 HBO Max 다큐 'Expediente Vallecas' 공개 → '스페인에서 가장 유명한 폴터가이스트'로 Infobae·Espinof·Hipertextual 등 연속 보도, avpasion '맥스에서 휩쓴다'. 영화 '베로니카'(2017)로 이미 인터넷 단골. SNS 수치 근거는 못 찾음."
+   },
+   "risk_notes": "범죄·용의자 없음. 사망자는 성인(18세)이고 공식 사인은 '급사·의심사'로 보도됨 → 병명·사인 단정 금지. 가족(부모·형제)이 생존하고 다큐에서 의견이 갈림(한 형제는 평범한 설명, 한 자매는 실제였다고 주장) → 어느 쪽도 조롱하지 않고 '가족 안에서도 엇갈린다'로. 경찰 보고서 원문은 미확인 — 보도에 나온 현상을 사실처럼 재연하지 말고 '보고서에 적혔다고 전해진다'. 영화 'Verónica'·HBO 다큐 영상·구성 차용 금지. 한국 유튜브에서 '베로니카 실화'로 다뤄졌을 가능성 높음(검색 도구로 유튜브 확인 불가) → novelty 3.",
+   "sources": [
+    "https://www.infobae.com/espana/cultura/2025/10/02/cuando-se-estrena-expediente-vallecas-la-serie-en-torno-al-caso-de-poltergeist-mas-famoso-en-espana/",
+    "https://www.infobae.com/espana/cultura/2025/11/13/la-serie-de-hbo-max-que-explora-el-caso-de-poltergeist-mas-famoso-en-espana/",
+    "https://www.esdiario.com/nacional/251111/172006/expediente-vallecas-historia-unico-caso-portergeist-informe-policial-espana.html",
+    "https://hipertextual.com/cine-television/el-terrorifico-caso-real-en-el-que-se-basa-expediente-vallecas/",
+    "https://www.espinof.com/documentales/hoy-hbo-max-serie-que-va-alla-morbo-primer-caso-paranormal-espanol-historia-real-escalofriante",
+    "https://www.idealista.com/news/node/778193",
+    "https://www.elheraldo.hn/trending/el-aterrador-expediente-vallecas-la-historia-real-que-inspiro-la-pelicula-veronica-MBEH1168985",
+    "https://es.ara.cat/media/historia-terror_129_5563168.html",
+    "https://creepycatalog.com/the-real-case-behind-the-horror-film-veronica-still-divides-estefanias-family-and-one-brother-admits-what-he-did-during-the-police-visit/",
+    "https://indiehoy.com/series/asi-es-expediente-vallecas-la-terrorifica-serie-sobre-un-caso-paranormal-que-paralizo-a-espana/",
+    "https://www.avpasion.com/miniserie-caso-paranormal-mas-famoso-espana-arrasa-hbo-max/",
+    "https://www.tvmaze.com/shows/87965/expediente-vallecas"
+   ],
+   "open_questions": [
+    "사망일 미확정: 1991-08-14 밤(Esdiario 2025-11-11·El Heraldo·Idealista '8월') vs 1991-07-13 그레고리오 마라뇬 병원 입원 당일 밤 사망(Hipertextual) vs 07-14(일부 2차). 사망진단서·당시 보도 원문 없음 — 영상엔 '1991년 여름'까지만 ⚠️",
+    "나이: 17세(Ara, Indie Hoy) vs 18세(Hipertextual 등) — 생일 미확인 ⚠️",
+    "경찰 출동: 1992-11-27 새벽(Idealista·El Heraldo·창작 외 다수) vs 1991-11-27(Hipertextual) — 1992 쪽이 다수. 경찰 보고서 원문·서명 미확인, 작성자는 Inspector jefe José Pedro Negri 로 보도 ⚠️",
+    "부검 소견 '급사·의심사'(muerte súbita y sospechosa) — 보도 인용만, 원문 없음 ⚠️",
+    "형제의 '경찰 방문 때 몰래 돌을 던졌다' 고백: creepycatalog 가 2018-09 인터뷰와 HBO 다큐 재고백을 인용 — 스페인어 1차 보도(El Mundo 2017/2018 인터뷰) 원문 못 찾음 ⚠️",
+    "한국 유튜브 '베로니카 실화' 기존 영상 여부(검색 도구로 확인 불가)"
+   ],
+   "notes": [
+    "buzz: 2025-11-07 HBO Max 공개, 2025-11-11 Esdiario '경찰 보고서가 있는 스페인 유일의 폴터가이스트', 2025-11-13 Infobae, avpasion '맥스에서 휩쓰는 미니시리즈'",
+    "buzz: '형제가 경찰 방문 때 한 일을 인정' 해외 기사(creepycatalog)로 영어권까지 재확산 — 날짜 미확인",
+    "buzz: X·TikTok 반응 수치 기사는 못 찾음"
+   ],
+   "verification": {
+    "verdict": "보류",
+    "summary": "확인된 것: 1991년 마드리드 바예카스에서 6남매 중 맏이인 Estefanía Gutiérrez Lázaro(17~18세)가 급사, 1992-11-27 새벽 가족 신고로 Inspector jefe José Pedro Negri 와 경찰 3명이 출동해 '이상한 일'을 적은 보고서가 남았다고 다수 매체가 전함, 영화 Verónica(2017, Paco Plaza)의 모티프, HBO Max 3부작 다큐 'Expediente Vallecas'(감독 Noemí Redondo, Buendía Estudios) 2025-11-07 공개. 그러나 사망일이 7월/8월로 갈리고, 경찰 보고서 원문을 본 출처가 없으며, 2025 다큐는 '해결'이 아니다. 형제들은 2017~2018년 이미 언론에 '가족성 뇌전증과 집단 암시'라고 말했고, 한 형제는 경찰 방문 때 어머니 부탁으로 몰래 돌을 던졌다고 고백했다(creepycatalog 인용, 다큐에서 재확인 ⚠️). 공식 결말·1차 자료 열람 없음 → 보류.",
+    "ending": "공식 결말 없음(범죄 아님, 수사 대상 아님). 영상 단정 가능: '경찰이 출동해 보고서를 남겼다고 전해진다', '형제 일부는 평범한 설명을 내놓았고 한 자매는 실제였다고 말한다'. 단정 금지: 사인(병명), 사망일, 보고서 문장 직접 인용, 초자연 현상.",
+    "safe_title_number": null,
+    "gap_note": "scout 의 resolved=2025(다큐 공개)는 해결 사건이 아니라 years.resolved 를 null 로 고침, gap 35 는 1991→2026 경과 연수. hook '34년 뒤 가족이 입을 열었다'는 틀림 — 형제들은 2017~2018년(26~27년 뒤)에 이미 언론 인터뷰로 반박했다. 다큐는 그 증언을 카메라 앞에서 반복한 것.",
+    "clues": [
+     "가족: 6남매, 맏이 사망(Ara) — 생존 가족 실명은 영상에서 쓰지 않음",
+     "전설 버전: 학교에서 위저보드(1990 또는 1991, 출처마다 다름) ⚠️",
+     "사망: 그레고리오 마라뇬 병원(Hipertextual·El Heraldo) — 날짜 엇갈림",
+     "1992-11-27 새벽 경찰 출동: 경감과 3명, 저절로 열린 옷장 문, 갈색 얼룩 등 보고(Idealista·Hipertextual·creepycatalog) ⚠️ 원문 없음",
+     "경감 본인은 회의적이었다고 말함('2만 가지 설명이 있을 수 있다' — creepycatalog 인용) ⚠️",
+     "형제들(2018-09 인터뷰 인용): 앨범이 쏟아져 옷장이 열렸다, 얼룩은 막내 이유식, 자칭 초심리학자들이 아이들에게 할 말을 가르쳤다 ⚠️",
+     "HBO 다큐 3화 구성: Miedo / Vértigo / Trauma, 경찰 도착 이야기는 2화(Vértigo) 소개문"
+    ],
+    "misconceptions": [
+     "'경찰이 초자연 현상을 공식 인정한 유일한 보고서' — 보고서는 '설명 못 한 일'을 적었다고 전해질 뿐, 원문 미공개·미확인. 작성 경감은 회의적",
+     "'34년 만에 가족이 처음 입을 열었다'(scout hook) — 형제 반박은 2017 El Mundo, 2018-09 인터뷰가 먼저",
+     "'1991-11 경찰 출동'(Hipertextual) — 다수는 1992-11-27",
+     "사망 원인 '위저보드 연기 흡입' — 전설. 형제들은 뇌전증이라고 말함"
+    ],
+    "source_types": {
+     "infobae.com/espana (2025-10-02, 2025-11-13)": "주요 언론 — 검색 결과만",
+     "esdiario.com 2025-11-11": "언론(사망일 08-14) — 검색 결과만",
+     "hipertextual.com": "IT·문화 매체(사망일 07-13, 출동 1991) — 검색 결과만",
+     "espinof.com": "영화 매체 — 검색 결과만",
+     "idealista.com/news": "부동산 포털 뉴스(출동 1992-11-27, 경감 이름) — 검색 결과만",
+     "elheraldo.hn": "온두라스 언론(재가공) — 검색 결과만",
+     "es.ara.cat": "주요 언론(카탈루냐, 다큐 리뷰) — 검색 결과만",
+     "creepycatalog.com": "2차(영어 공포 매체, 형제 고백 인용) — 검색 결과만",
+     "indiehoy.com, avpasion.com, tvmaze.com": "문화 매체·방송 정보 — 검색 결과만",
+     "경찰 보고서": "1차 — 찾지 못함"
+    },
+    "blocked": [
+     "WebFetch: www.biobiochile.cl ENOTFOUND(이번 실행, 허용 도메인 밖) — 도구 안내대로 다른 호스트 추가 시도 중단",
+     "WebFetch: 이전 실행·scout 보고 — justice.gov, acento.com.do, lanacion.com.py, lanacion.com.ar, www.eltiempo.com, www.interior.gob.es 모두 ENOTFOUND",
+     "Bash curl: 외부 차단(이전 보고) — 이번엔 시도 안 함",
+     "Reddit·X·TikTok: 차단/직접 확인 불가 — 시도 안 함, 커뮤니티 반응은 언론 보도로만"
+    ],
+    "buzz_check": [
+     "확인: HBO Max 'Expediente Vallecas' 2025-11-07 공개, 3부작(Indie Hoy, TVmaze, thetvdb)",
+     "확인: Esdiario 2025-11-11 '경찰 보고서가 있는 스페인 유일의 폴터가이스트' 기사, Infobae 2025-11-13, Infobae 2025-10-02 공개 예고 기사",
+     "확인: avpasion '맥스에서 휩쓰는 미니시리즈' 기사 존재 — 시청 수치 없음",
+     "확인: creepycatalog 기사(형제 고백, 영어권 재확산) 존재 — 날짜는 HBO 공개(2025-11) 이후로 보이나 정확한 날짜 미확인",
+     "부족: 스페인 HBO Max 순위·SNS 수치 보도 못 찾음(JustWatch 브라질 순위만, 의미 없음)",
+     "지속성: 영화 Verónica(2017) 이후 스페인어권 인터넷 단골 소재 — 오래된 화제, 2025 재점화"
+    ],
+    "score_changes": {
+     "hook": "4→3 ('34년 뒤 가족이 입을 열었다'는 사실과 다름 — 형제 반박은 2017~2018)",
+     "resolution": "3→2 (해결·공식 결론 없음, resolved 2025 → null)",
+     "sources": "4→3 (1차 자료 없음, 사망일·출동 연도부터 엇갈림, 오락·공포 매체 비중 큼)"
+    }
+   }
+  },
+  {
+   "slug": "matute-johns-concepcion-1999",
+   "name": "호르헤 마투테 존스 — 디스코텍에서 사라진 대학생 (1999, 칠레 비오비오)",
+   "aliases": [
+    "Caso Matute Johns",
+    "Jorge Matute Johns",
+    "La Cucaracha",
+    "Alguien tiene que saber"
+   ],
+   "keys": [
+    "matute johns",
+    "마투테",
+    "la cucaracha",
+    "라 쿠카라차",
+    "alguien tiene que saber"
+   ],
+   "region": "칠레",
+   "years": {
+    "event": 1999,
+    "resolved": 2015,
+    "gap": 16
+   },
+   "logline": "1999년 11월 칠레 비오비오의 디스코텍 '라 쿠카라차'에서 23세 임학과 대학생 호르헤 마투테 존스가 사라졌고 2004년 2월 산타 후아나 길가에서 유해가 발견됐으며, 2015년 사인이 동물 마취제 성분(펜토바르비탈) 중독으로 정정됐지만 지금까지 책임자는 밝혀지지 않았다.",
+   "hook": "디스코텍에서 사라진 대학생 — 16년 뒤 바뀐 사인은 '동물 마취제'였다",
+   "focus_object": "디스코텍 출입 팔찌·입장권(마지막 행적)",
+   "scenes_hint": [
+    "1999-11 라 쿠카라차 입구",
+    "실종 신고와 초기 수색",
+    "2004-02-10 산타 후아나 길 22.5km 지점",
+    "2015 사인 정정 감정서",
+    "2026 넷플릭스 드라마 공개와 가족의 반발"
+   ],
+   "scores": {
+    "hook": 4,
+    "resolution": 2,
+    "sources": 4,
+    "visual": 4,
+    "novelty": 5,
+    "audience": 3,
+    "risk": 3
+   },
+   "buzz": {
+    "level": 4,
+    "summary": "2026-04-15 넷플릭스 칠레 드라마 'Alguien tiene que saber'(8화) 공개 → 어머니의 공개 반발, 제작사 해명, 배우 반박이 2026-04 내내 이어짐. 2026-04-22 어머니가 '드라마 뒤 아들의 두개골 사진을 받았다'고 밝힘(BioBio) — 온라인 반응의 어두운 면."
+   },
+   "risk_notes": "책임자 없음(사법 판단 없음). 2016년 디스코텍 전 경비원과 그 동거인이 용의자로 구금됐다 풀려남 → 실명·얼굴·직업 금지, '범인' 암시 금지. 디스코텍 주인(고인)도 의혹 보도가 있었으나 판결 없음 → 언급 최소화. 가족(어머니·형)은 생존·공개 활동하나 넷플릭스 드라마에 강하게 반대 → 드라마 화면·구성 차용 금지, 유족의 뜻을 존중하는 서술. 유해 상태·두개골 사진 언급 금지. 수사 재개 여부가 바뀔 수 있음 → 게시 직전 확인.",
+   "sources": [
+    "https://www.t13.cl/noticia/actualidad/nacional/video-1999-2005-la-cronologia-del-caso-matute-en-cinco-notas-de-prensa-de-teletrece",
+    "https://www.biobiochile.cl/noticias/2015/09/09/rectifican-causa-de-muerte-de-jorge-matute-johns-joven-fallecio-por-intoxicacion-con-pentobarbital.shtml",
+    "https://www.theclinic.cl/2026/04/15/alguien-tiene-que-saber-serie-netflix-caso-matute-johns-claves/",
+    "https://www.biobiochile.cl/noticias/sociedad/debate/2026/04/22/maria-teresa-johns-a-raiz-de-la-serie-de-netflix-me-enviaron-una-foto-del-craneo-de-coke.shtml",
+    "https://about.netflix.com/es/news/alguien-tiene-que-saber-llega-a-netflix-el-15-de-abril",
+    "https://www.excelsior.com.mx/trending/el-enigma-matute/1752850",
+    "https://www.cooperativa.cl/noticias/site/artic/20150909/pags-amp/20150909103945.html",
+    "https://radio.uchile.cl/2015/09/21/sml-confirma-que-matute-johns-murio-por-accion-de-terceros/",
+    "https://www.emol.com/noticias/nacional/2004/02/13/138530/hallan-craneo-que-seria-de-jorge-matute-johns.html",
+    "https://www.latercera.com/nacional/noticia/cierran-investigacion-muerte-jorge-matute-johns-sin-responsables/466375/",
+    "https://www.radioagricultura.cl/noticias/nacional/se-cierra-la-investigacion-dictan-la-suspension-temporal-del-caso-matute-johns_20181231/",
+    "https://www.radioagricultura.cl/noticias/nacional/caso-matute-ministra-en-visita-reabre-investigacion-y-ordena-11-diligencias_20180511/",
+    "https://www.eldinamo.cl/pais/2018/12/12/caso-matute-corte-rechazo-peritajes-a-restos-oseos-pedidos-por-la-familia-y-cde/",
+    "https://www.cooperativa.cl/noticias/site/artic/20181204/pags-amp/20181204161608.html",
+    "https://www.t13.cl/noticia/nacional/caso-matute-johns-dejan-libertad-dos-sospechosos",
+    "https://www.meganoticias.cl/nacional/466650-llamado-familia-jorge-matute-johns-crimen-investigacion-brk-20-11-2024.html",
+    "https://www.latercera.com/culto/noticia/hay-un-talento-enorme-de-guionistas-y-directores-netflix-detalla-su-estrategia-en-chile-y-blinda-a-alguien-tiene-que-saber/",
+    "https://www.theclinic.cl/2026/04/29/alfredo-castro-y-criticas-de-madre-de-jorge-matute-a-serie-de-netflix-pense-que-la-familia-iba-a-tomar-esto-para-reabrir-el-caso/",
+    "https://www.filmvandaag.nl/nieuws/30528-spannende-nieuwe-misdaadserie-is-een-hit-op-netflix-verveelt-geen-moment"
+   ],
+   "open_questions": [
+    "사인 정정 날짜: 새 사망진단서 정정 2015-08-27(Cooperativa 2015-09-09) vs BioBio 보도 2015-09-09 — 정정 2015-08-27, 공개 2015-09 초로 정리 ⚠️ 진단서 원문 미확인",
+    "2018-12 가족·국가변호위원회(CDE)가 '펜토바르비탈 결론이 확정적이지 않다'고 이의(Cooperativa 2018-12-04) — 사인 자체에 사법 안에서도 이견 ⚠️",
+    "2019~2026-11 수사 재개 보도 못 찾음. 2026-04 넷플릭스 공개 뒤 주연 배우가 '가족이 이걸 계기로 재수사를 요구할 줄 알았다'(The Clinic 2026-04-29) — 재개 신청 보도는 없음. 게시 직전 다시 확인",
+    "유해 발견일: 2004-02-10(화) 오후(Emol 2004-02-13 '지난 화요일') vs 2004-02-12(일부) — 10일 쪽이 당시 보도. '22.5km 지점'은 확인 못 함 ⚠️",
+    "2016-07-27 구금된 2명(전 경비원·동거인)은 5일 안에 기소 없이 석방(T13) — 이후 처분 기록 미확인. 실명 쓰지 않음",
+    "사법 기록·판사 결정문 원문 미확인(사건번호 rol 41.966-1999 로 보도)"
+   ],
+   "notes": [
+    "buzz: 2026-04-15 넷플릭스 공개(The Clinic, CNN Chile), 2026-04-04 어머니가 홍보물에 아들 얼굴 사용을 비판(Meganoticias), 2026-04-24·29 제작사·배우와 유족 공방(The Clinic)",
+    "buzz: 2026-04-22 BioBio — 드라마 뒤 어머니가 두개골 사진을 받았다고 밝힘(온라인 반응)",
+    "buzz: 2026-05 elintransigente '넷플릭스를 흔드는 칠레 시리즈', 네덜란드 filmvandaag '넷플릭스 히트' — 국외 확산"
+   ],
+   "verification": {
+    "verdict": "검증됨",
+    "summary": "칠레 주요 언론 여러 곳(Cooperativa, BioBio, T13, La Tercera, Emol, Radio Agricultura, Radio UChile, The Clinic)이 서로 맞는다: 1999-11-20 새벽 탈카우아노의 디스코텍 La Cucaracha 에서 23세 대학생이 사라짐 → 2004-02-10 산 페드로 데 라 파스~산타 후아나를 잇는 Ruta de la Madera 옆에서 두개골·옷 발견 → 2014-01-24 재수사 판사가 유해 발굴 → 2015-01 법의학청(SML)이 뼈에서 바르비투르산계 검출 → 2015-08-27 사망진단서 사인이 '불명'에서 '펜토바르비탈 중독'으로 정정, 2015-09 SML 보완 보고서 '제3자가 개입한 폭력적 죽음' → 2016-07 2명 구금 후 석방 → 2018-03 수사 종료(기소 없음) → 2018-05-11 재개(11개 조치) → 2018-12-12 항소법원이 추가 감정 요청 기각 → 2018-12-31 담당 판사(ministra en visita) Carola Rivas 가 '일시 종결(sobreseimiento temporal)' 결정. 모두 검색 색인 요약이며 법원 결정문·SML 보고서 원문은 미열람.",
+    "ending": "공식: 사인 정정(SML·사망진단서 2015) + 사법 '일시 종결'(2018-12-31, 책임자 특정 못 함). '일시 종결'은 새 증거가 나오면 다시 열 수 있는 상태 — 'La Tercera 의 책임자 없이 종결'과 '열려 있음'은 둘 다 반쯤 맞다: 수사는 멈췄지만 영구 종결(sobreseimiento definitivo)은 아니다. 2019~2026-11 재개 보도 없음. 영상 단정 가능: '법의학청은 펜토바르비탈 중독으로 사인을 고쳤다', '법원은 2018년 책임자를 찾지 못한 채 수사를 일시 종결했다'. 단정 금지: 범인·구금됐던 사람·디스코텍 관계자 연루, 판사가 밝힌 '성범죄 목적 투약' 가설(2018-03, 판사 개인 확신 표현 — 판결 아님)",
+    "safe_title_number": 15,
+    "gap_note": "실종 1999-11-20 → 사인 정정 2015-08-27 = 15년 9개월. scout hook '16년 뒤 바뀐 사인'은 틀림 → '15년 만에'. years.gap 16 은 연도 차이. 유해 발견(2004)까지 4년 3개월, 일시 종결(2018-12)까지 19년 1개월.",
+    "clues": [
+     "1999-11-19 밤 입장 → 11-20 새벽 마지막 행적, 디스코텍 La Cucaracha(탈카우아노)",
+     "2004-02-10 Ruta de la Madera(산 페드로 데 라 파스–산타 후아나) 옆 두개골·옷(Emol 2004-02-13: 옷이 실종자 것과 일치)",
+     "2008-08 항소법원이 첫 번째 종결 확인(Cooperativa 2008-08-12) → 2009 가족 재개 청구 → 2014-01 판사 재개",
+     "2014-01-24 유해 발굴, 2014-03 SML 감정 시작, 스페인 법의학자 감정 참여(Cooperativa 2015-01-30)",
+     "2014 담당 판사가 사위가 증인이라 기피(Chilevisión) → 2014-07 새 판사 Carola Rivas",
+     "2015-08-27 사망진단서 정정, 2015-09-21 SML 보완 보고서(Radio UChile·The Clinic)",
+     "2016-07-15 '새 약물' 추가 검출 보도(BioBio) ⚠️, 2016-07-27 2명 구금·석방",
+     "2018-03-22 수사 종료(기소 없음), 2018-04-19 종결, 2018-05-11 재개, 2018-12-12 항소법원 추가 감정 기각, 2018-12-31 일시 종결",
+     "2024-11-20 25주기 가족 호소(Meganoticias)"
+    ],
+    "misconceptions": [
+     "'16년 만에 사인이 바뀌었다' — 15년 9개월",
+     "'사건이 완전히 종결됐다' — 일시 종결(재개 가능). 동시에 '수사 진행 중'도 틀림(2019 이후 재개 보도 없음)",
+     "'디스코텍은 콘셉시온' — 보도 대부분 탈카우아노(콘셉시온 광역권). 영상엔 '탈카우아노'",
+     "'판사가 범인을 밝혔다' — 판사는 '범인은 이미 사망한 사람 중에 있다는 개인적 확신'(El Desconcierto 2018-03)을 말했을 뿐 특정·기소 없음 → 쓰지 않음"
+    ],
+    "source_types": {
+     "t13.cl (연표·석방·재개)": "주요 언론(TV) — 검색 결과만",
+     "biobiochile.cl (2015-09-09 외)": "주요 언론 — WebFetch 시도 ENOTFOUND, 검색 결과만",
+     "cooperativa.cl (2015-09-09, 2018-12-04, 2008-08-12 외)": "주요 언론(진단서 정정일 08-27) — 검색 결과만",
+     "radio.uchile.cl 2015-09-21": "주요 언론(대학 방송, SML 보완 보고서) — 검색 결과만",
+     "emol.com 2004-02-13": "주요 언론(유해 발견 당시 보도) — 검색 결과만",
+     "latercera.com, radioagricultura.cl, eldinamo.cl": "주요 언론(2018 종결·재개·일시 종결) — 검색 결과만",
+     "theclinic.cl (2026-04-15/24/29)": "주요 언론(드라마 공방) — 검색 결과만",
+     "about.netflix.com": "1차(넷플릭스 보도자료, 공개일 04-15) — 검색 결과만",
+     "excelsior.com.mx": "주요 언론(멕시코, 요약 기사) — 검색 결과만",
+     "filmvandaag.nl": "외국 영화 매체('넷플릭스 히트') — 검색 결과만",
+     "법원 결정문·SML 보고서": "1차 — 원문 못 찾음(보도 인용만)"
+    },
+    "blocked": [
+     "WebFetch: www.biobiochile.cl ENOTFOUND(이번 실행, 허용 도메인 밖) — 도구 안내대로 다른 호스트 추가 시도 중단",
+     "WebFetch: 이전 실행·scout 보고 — justice.gov, acento.com.do, lanacion.com.py, lanacion.com.ar, www.eltiempo.com, www.interior.gob.es 모두 ENOTFOUND",
+     "Bash curl: 외부 차단(이전 보고) — 이번엔 시도 안 함",
+     "Reddit·X·TikTok: 차단/직접 확인 불가 — 시도 안 함, 커뮤니티 반응은 언론 보도로만"
+    ],
+    "buzz_check": [
+     "확인: 넷플릭스 'Alguien tiene que saber'(Fábula, 8화) 2026-04-15 공개(La Tercera Culto, The Clinic 2026-04-15, Netflix 보도자료 제목)",
+     "확인: 어머니의 공개 반발 — 2024-11 촬영 중단 요구(Meganoticias), 2025-07-25 제작자와의 만남 폭로(The Clinic), 2026-04-24 제작사 해명(The Clinic), 2026-04-29 주연 배우 반론(The Clinic)",
+     "확인: BioBio 2026-04-22 '드라마 뒤 아들 두개골 사진을 받았다' 기사 제목·URL 존재(본문은 WebFetch 차단) — 온라인 2차 가해 근거",
+     "확인: 네덜란드 filmvandaag '넷플릭스 히트' — 국외 확산. 'Netflix Top10 칠레 몇 위'는 수치 못 찾음",
+     "미확인: 2026-05 elintransigente 기사 — 이번에 재확인 안 함",
+     "부족: SNS·포럼 수치 직접 확인 안 함(Reddit·X)"
+    ],
+    "score_changes": {}
+   }
+  },
+  {
+   "slug": "belmez-faces-1971",
+   "name": "벨메스의 얼굴들 — 부엌 바닥에 떠오른 얼굴 (1971, 스페인 하엔 벨메스 데 라 모랄레다)",
+   "aliases": [
+    "Las caras de Bélmez",
+    "Bélmez Faces",
+    "El Pelao",
+    "María Gómez Cámara"
+   ],
+   "keys": [
+    "bélmez",
+    "belmez",
+    "벨메스",
+    "caras de bélmez",
+    "el pelao"
+   ],
+   "region": "스페인",
+   "years": {
+    "event": 1971,
+    "resolved": null,
+    "gap": 55
+   },
+   "logline": "1971년 8월 23일 하엔주 벨메스 데 라 모랄레다의 한 집 부엌 시멘트 바닥에 사람 얼굴 같은 얼룩이 나타났다는 신고 뒤 바닥을 뜯어 분석까지 했지만, 55년이 지난 지금도 '조작'과 '설명 불가' 사이에서 결론이 나지 않았다.",
+   "hook": "뜯어내도 다시 나타났다는 얼굴 — 55년째 스페인을 가르는 부엌 바닥",
+   "focus_object": "'엘 펠라오'라 불린 바닥의 얼굴",
+   "scenes_hint": [
+    "1971-08-23 부엌 바닥",
+    "시장의 훼손 금지 명령과 바닥 절단",
+    "1975 발렌시아 연구소 시료 분석",
+    "알루미늄 성분 검출 도식",
+    "관광지가 된 집"
+   ],
+   "scores": {
+    "hook": 4,
+    "resolution": 2,
+    "sources": 3,
+    "visual": 4,
+    "novelty": 3,
+    "audience": 3,
+    "risk": 1
+   },
+   "buzz": {
+    "level": 3,
+    "summary": "2026-06-03 El Debate '아직도 스페인을 가르는 하엔의 집', 2026-06-09 Que.es 기획, 2025년 유튜브 '54년 뒤 새 생물학 가설' 영상. SNS 수치 근거는 못 찾음."
+   },
+   "risk_notes": "범죄 아님. 집주인 마리아 고메스 카마라(2004 사망)와 가족 → '조작했다'고 단정하지 않는다(분석이 엇갈림). 회의론·초자연론 양쪽 모두 '주장'으로. 2025-12 프랑스 영매 보도자료 같은 홍보성 자료는 쓰지 않는다. 결말이 없는 '끝까지 풀리지 않은' 유형 → resolution 2.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/B%C3%A9lmez_Faces",
+    "https://www.eldebate.com/espana/andalucia/20260603/casa-jaen-sigue-dividiendo-espana-misterio-desafia-toda-explicacion_424242.html",
+    "https://www.que.es/2026/06/09/belmez-parapsicologia-caras-misterio/",
+    "https://escepticos.es/node/3793",
+    "https://www.anomalistik.de/images/pdf/zfa/zfa2018_03_304_mayer_ramiro-de-pano.pdf",
+    "https://www.escepticos.es/repositorio/elesceptico/articulos_pdf/ee_19/ee_19__y_belmez_volvio_a_ser_noticia.pdf",
+    "https://www.andalucia.org/blog/post/belmez-de-la-moraleda-y-sus-caras/",
+    "https://prensamercosur.org/2026/08/23/mas-de-50-anos-despues-las-caras-de-belmez-continuan-desafiando-todas-las-explicaciones/"
+   ],
+   "open_questions": [
+    "분석 보고서 1차 원문 미열람: (1) J. J. Alonso(발렌시아 공대 수문·자연환경연구소장) 팀 분석 — Psi Comunicación 1976 게재, scout 의 '1975 발렌시아 연구소'와 같은 것으로 보임 ⚠️, (2) CSIC 산하 세라믹·유리연구소(ICV) — 1990-09 Pilón 신부 팀이 채취한 두 얼굴 시료, (3) Ramiro de Pano 2015 보고서 → Mayer·Ramiro de Pano 2018(Zeitschrift für Anomalistik 18(3):304–319, DOI 10.23793/zfa.2018.304)가 요약. 결론이 '안료(납·크롬) 의심' vs '안료 아님' 으로 정반대 인용됨",
+    "회의론 측 'CSIC 보고서 3건이 비초자연 설명을 뒷받침'(escepticos.es) — 보고서 날짜·내용 미확인 ⚠️",
+    "얼굴 위치: 부엌 바닥(영어 위키 등) vs 거실 시멘트 바닥(El Debate) vs 화덕(Vice) — 도식 전에 확인 필요",
+    "주소 Calle Rodríguez Acosta 5 류 표기(Panamericana 'Rodríguez Aroca 5') — 표기 미확정 ⚠️",
+    "한국 유튜브 기존 영상 여부(확인 불가)"
+   ],
+   "notes": [
+    "buzz: 2026-06-03 El Debate '스페인을 아직도 가르는 미스터리' (https://www.eldebate.com/espana/andalucia/20260603/casa-jaen-sigue-dividiendo-espana-misterio-desafia-toda-explicacion_424242.html)",
+    "buzz: 2026-06-09 Que.es, 2025 유튜브 '54년 뒤' 영상 — 커뮤니티 반응 근거는 간접적(buzz 3)"
+   ],
+   "verification": {
+    "verdict": "보류",
+    "summary": "확인된 것: 1971-08-23 하엔주 벨메스 데 라 모랄레다의 María Gómez Cámara 가 집 시멘트 바닥에 얼굴이 생겼다고 말하며 시작(영어 위키·El Debate·Que.es 일치), 지역지 Diario JAÉN 이 처음 보도(El Debate 2026-06-03), 시장이 새 얼굴 파괴를 금지하고 바닥을 잘라 연구용으로 가져감(위키) ⚠️, 집은 'La Casa de las Caras'로 관광지화(하엔대 다크투어리즘 연구), 집주인은 2004-02 사망. 결론 없음: 분석이 1976(Alonso)·1990(ICV-CSIC)·2015(Ramiro de Pano)에 있었으나 원문을 못 봤고 '페인트 의심'과 '설명 불가'로 정반대 인용된다. 공식 결말이 없고 1차 자료를 직접 확인하지 못해 보류.",
+    "ending": "공식 결말 없음. 연구·회의론 양쪽 주장이 대립(초심리학 측 연구자 분석 vs 스페인 회의론자 협회의 조작 주장). 영상 단정 가능: '1971년 8월 23일부터 얼굴이 나타났다는 신고가 시작됐다', '바닥 시료 분석은 결론이 갈린다'. 단정 금지: 조작, 초자연, 특정 분석의 결론, 집주인·가족에 대한 사기 암시.",
+    "safe_title_number": 55,
+    "gap_note": "1971-08-23 → 2026-11-20 = 55년 2개월. 해결이 아니라 '경과' 숫자 — '55년째 풀리지 않은'은 성립, 'N년 만에 밝혀진'은 불가.",
+    "clues": [
+     "1971-08-23 시작, 지역지 Diario JAÉN 첫 보도(El Debate)",
+     "가족이 곡괭이로 얼굴을 지우고 새 시멘트를 깔았는데 다시 나타났다는 주장(위키 요약) ⚠️",
+     "시장이 파괴 금지, 바닥 절단·반출(위키) ⚠️",
+     "1970년대 초 독일 초심리학자 Hans Bender·스페인 연구자 Germán de Argumosa 조사 — 둘 다 공식 보고서 없음(위키)",
+     "분석: Alonso 1976(Psi Comunicación), ICV-CSIC 1990-09 시료, Ramiro de Pano 2015, Mayer 2018 요약 — 납·크롬(페인트 의심) 언급(위키) ⚠️",
+     "프랑코 정권은 질서 문란 사안으로 다뤘다(Mayer·Ramiro de Pano 2018 서두) ⚠️",
+     "집주인 2004-02 사망, 이후에도 얼굴 신고 계속(Que.es 등) ⚠️",
+     "관광: 'La Casa de las Caras', 2013 이후 방문 영향 연구(하엔대)"
+    ],
+    "misconceptions": [
+     "'1975 발렌시아 연구소 분석' — 확인되는 건 Alonso 팀 분석의 1976 게재. 1975 는 분석 시점일 수 있으나 미확인",
+     "'CSIC 가 조작이라고 결론' / 'CSIC 가 설명 불가라고 결론' — 둘 다 원문 없이 인용됨. ICV 시료는 1990년 것",
+     "벨메스를 코르도바주로 표기 — 틀림(코르도바의 Belmez 는 다른 마을), 하엔주 Bélmez de la Moraleda",
+     "'부엌 바닥' 단정 — 거실·화덕 표기도 있음"
+    ],
+    "source_types": {
+     "en.wikipedia.org/wiki/Bélmez_Faces": "2차(위키, '여러 문제' 경고 붙음) — 검색 결과만",
+     "eldebate.com 2026-06-03": "주요 언론 — 검색 결과만",
+     "que.es 2026-06-09": "언론 — 검색 결과만",
+     "escepticos.es/node/3793 + El Escéptico 19호 PDF": "2차(회의론자 협회) — 검색 결과만",
+     "anomalistik.de zfa2018_03_304": "1차에 가까움(연구자 논문: 재료 분석 요약, 독일어) — 원문 미열람",
+     "andalucia.org": "관광청 블로그 — 검색 결과만",
+     "prensamercosur.org 2026-08-23": "2차(55주년 기사) — 검색 결과만",
+     "Alonso 1976, ICV 1990 보고서": "1차 — 원문 못 찾음"
+    },
+    "blocked": [
+     "WebFetch: www.biobiochile.cl ENOTFOUND(이번 실행, 허용 도메인 밖) — 도구 안내대로 다른 호스트 추가 시도 중단",
+     "WebFetch: 이전 실행·scout 보고 — justice.gov, acento.com.do, lanacion.com.py, lanacion.com.ar, www.eltiempo.com, www.interior.gob.es 모두 ENOTFOUND",
+     "Bash curl: 외부 차단(이전 보고) — 이번엔 시도 안 함",
+     "Reddit·X·TikTok: 차단/직접 확인 불가 — 시도 안 함, 커뮤니티 반응은 언론 보도로만"
+    ],
+    "buzz_check": [
+     "확인: El Debate 2026-06-03 '아직도 스페인을 가르는 하엔의 집' 기사 존재(URL 일치)",
+     "확인: Que.es 2026-06-09 기획 존재(URL 일치)",
+     "추가: Prensa Mercosur 2026-08-23(55주년 당일) '50년이 넘어도 설명을 거부하는' 기사, 스페인 최대급 팟캐스트 The Wild Project 의 벨메스 회차 전사본(HappyScribe) 존재 — 회차 날짜 미확인",
+     "미확인: scout 의 '2025 유튜브 54년 뒤 새 생물학 가설' 영상 — 이번에 못 찾음",
+     "부족: SNS 수치·포럼 반응 직접 근거 없음 — buzz 는 '오래된 단골 소재 + 2026 기념 기사' 수준"
+    ],
+    "score_changes": {}
+   }
+  }
+ ]
+}
