@@ -10,7 +10,7 @@
 [2 소재]     기획·소재 발굴 팀: case-scout → source-verifier + risk-reviewer → data/topics/backlog.json   (/scout)
 [2.5 기획]   episode-planner → data/topics/plans/<slug>.md (관점·제목·7단계·장면 계획)                    (/plan)
 [2.7 사실]   1차 자료 조사 → episodes/<ep>/data/facts.md (자막별 근거, ✅/⚠️)
-[3 대본]     episodes/<ep>/data/script.txt (@장면 + 자막 한 줄씩, docs/script-formula.md 7단계)
+[3 대본]     episodes/<ep>/data/script.txt (@장면 + 자막 한 줄씩, docs/script-formula.md 7단계·두 시점 구조) → scripts/structure_check.py
 [4 장면]     scripts/new_episode.py → scenes.py(장면 함수), assets/lib/*.js(3D 세트) → build.py
 [5 검수]     npx hyperframes check + snapshot 리뷰 (docs/visual-style.md 도식 원칙)                      (/review)
 [6 음성]     scripts/voice.py pack → Colab notebooks/voxcpm2_voice.ipynb(내 목소리 복제) → voice.py import → 음성 길이로 재계산 (docs/voice.md, 나중 단계)
@@ -44,7 +44,8 @@
 ## 자주 쓰는 명령
 ```bash
 bash scripts/setup.sh                                   # 새 환경: 설치·자산 복원·재현 확인 (docs/SETUP.md). 이어서 할 일은 STATUS.md
-python3 scripts/benchmark.py @unlock_kr                 # 벤치마크 수집(봇 확인 시 --offline)
+python3 scripts/benchmark.py @unlock_kr --source supadata  # 벤치마크 수집 + 대본 시간표(yt-dlp 기본 경로는 봇 확인 시 --offline)
+python3 scripts/structure_check.py episodes/<ep>        # 대본 구조를 벤치마크 시간표와 비교(--variant solved|open)
 python3 scripts/topics.py list --top 10                 # 소재 후보 순위 (add / check / set / show)
 python3 scripts/new_episode.py ep02-<slug> "제목"        # 새 에피소드
 python3 scripts/voice.py pack episodes/<ep>              # 내레이션 줄 내보내기 → Colab → voice.py import

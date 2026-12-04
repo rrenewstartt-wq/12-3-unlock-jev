@@ -24,6 +24,8 @@ python3 scripts/new_episode.py ep0N-<slug> "<제목>"
 ```
 `data/script.txt` 를 7단계 공식으로 쓴다(장면 id 는 내용으로: beach, evidence, dna …). 제목은 제목 공식에서 고르되
 "풀린"은 실제로 풀렸을 때만. `python3 data/build_script.py` 로 길이를 보고 요청 길이(±10%)에 맞춘다.
+범인이 잡힌 사건은 `docs/script-formula.md` "두 시점 구조"(막힘 → 전환 → 가해자 쪽 되감기)로 쓰고,
+`python3 ../../scripts/structure_check.py . --variant solved`(미해결이면 `open`)로 장치 위치를 확인해 결과를 함께 보여준다.
 대본과 제목을 사용자에게 보여준다. 고칠 점을 받으면 반영하고, "진행"이면 다음으로.
 
 ## 4. 장면

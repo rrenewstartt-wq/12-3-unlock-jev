@@ -14,6 +14,7 @@ cd episodes/<ep> && python3 data/build_script.py && python3 build.py && npx hype
 오류 0. 경고는 하나씩 읽는다(첫 프레임에 숨김이 안 먹는 `tl.set` 은 CSS `opacity: 0` 으로, 읽기 시간 부족은 노출 연장).
 
 ## 2. 사실
+`python3 ../../scripts/structure_check.py episodes/<ep>` 로 대본 구조(첫 질문·막힘·전환·되감기·회수 위치)를 벤치마크 시간표와 비교한다.
 `data/facts.md` 와 `data/script.txt` 를 한 줄씩 대조한다. 근거 없는 자막, ⚠️ 인데 단정한 자막,
 화면에만 있는 사실(이름표·카드 글귀)도 확인한다. 원문에 없는 세부("연필로 썼다", "불붙은 담배")는 지운다.
 

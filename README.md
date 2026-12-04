@@ -14,7 +14,7 @@ CLAUDE.md                운영 지침 (파이프라인, 지킬 것)
 .claude/agents/          기획·소재 발굴 팀: case-scout, source-verifier, risk-reviewer, episode-planner
                          썸네일 팀: thumb-copywriter, thumb-copy-critic(문구) / thumb-director, thumb-builder, thumb-critic(이미지)
 docs/
-  benchmark-report.md    @unlock_kr 분석 (제목·대본·화면·썸네일)
+  benchmark-report.md    @unlock_kr 분석 (제목·대본 시간표·화면·썸네일, 6편 2026-12-04)
   script-formula.md      대본 7단계, 문장 규칙, 제목 공식
   visual-style.md        룩, 3D 재연 도구, 도식 원칙 7개, 썸네일, 소리
   thumbnail-formula.md   썸네일 팀 기준서: 벤치마크 원리 6개, spot/flood, 검수 기준
@@ -23,7 +23,8 @@ docs/
   voice.md               내 목소리 복제 내레이션(VoxCPM2) 흐름
   topic-criteria.md      소재 기준·점수·제외 기준·후보 형식
 scripts/
-  benchmark.py           yt-dlp 로 공개 메타데이터·자막 수집 → summary.json (원본은 raw/, 커밋 안 함)
+  benchmark.py           공개 메타데이터·자막 수집(yt-dlp 또는 --source supadata) → summary.json + 대본 시간표 (원본은 raw/, 커밋 안 함)
+  structure_check.py     에피소드 대본의 질문·막힘·전환·되감기·회수 위치를 벤치마크 시간표와 비교
   new_episode.py         ep01 엔진을 복사해 새 에피소드 뼈대 생성 (바로 build·check 통과)
   thumbnail.sh           썸네일 컨셉 페이지(c*.html) 촬영 → 보정 → 검수표
   thumb_grade.py         spot(어둠 속 앰버) / flood(앰버 속 다른 색) 보정, 그레인, 글자판
