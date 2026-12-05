@@ -1,0 +1,61 @@
+<template>
+  <style>
+
+    @font-face { font-family: "Gothic A1"; font-weight: 500; src: url("assets/fonts/GothicA1-Medium.ttf"); }
+    @font-face { font-family: "Black Han Sans"; font-weight: 400; src: url("assets/fonts/BlackHanSans-Regular.ttf"); }
+
+    #root { position: absolute; inset: 0; overflow: hidden; background: #1E2125; color: #E9E5DD; font-family: "Gothic A1", sans-serif; }
+    .disp { font-family: "Black Han Sans", sans-serif; font-weight: 400; }
+    .tag-re { position: absolute; left: 96px; top: 72px; font-size: 28px; letter-spacing: 0.08em; color: #E9E5DD; background: rgba(20,22,25,0.62);
+      border: 2px solid rgba(233,229,221,0.6); padding: 4px 14px 6px; }
+
+    .cewrap { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 42%, #1D1F22 0%, #0E0F11 78%); }
+    .route { position: absolute; left: 50%; top: 360px; width: 1600px; margin-left: -800px; display: flex; align-items: center; }
+    .r-a, .r-b { width: 240px; text-align: center; }
+    .r-a b, .r-b b { display: block; font-size: 54px; font-weight: 500; color: #F3F0EA; margin-top: 10px; }
+    .route svg { display: block; margin: 0 auto; width: 230px; height: 230px; }
+    .claim svg { width: auto; height: auto; }
+    .r-line { position: relative; flex: 1; height: 0; border-top: 7px dashed rgba(233,229,221,.6); margin: 0 10px 64px; }
+    .amb { position: absolute; left: 0; top: -31px; width: 56px; height: 56px; border-radius: 50%; background: #E9E5DD; }
+    .stop { position: absolute; left: 62%; top: -52px; width: 98px; height: 98px; margin-left: -49px; border-radius: 50%; border: 6px solid #F0A23B; }
+    .stop span { position: absolute; left: 50%; top: 104px; transform: translateX(-50%); white-space: nowrap; font-size: 52px; color: #F0A23B; font-family: "Black Han Sans"; }
+    .claim { position: absolute; left: 62%; top: -300px; margin-left: -100px; width: 200px; text-align: center; }
+    .claim svg { display: block; margin: 0 auto 8px; }
+    .claim em { font-style: normal; font-size: 40px; color: #F0A23B; }
+    .card { position: absolute; left: 160px; top: 140px; width: 980px; background: #D9D5CC; color: #1E2125; padding: 46px 58px 26px; box-shadow: 0 30px 60px rgba(0,0,0,.45); }
+    .head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 4px solid #1E2125; padding-bottom: 16px; margin-bottom: 10px; }
+    .head span { font-size: 62px; }
+    .head em { font-style: normal; font-size: 28px; padding: 2px 12px 4px; border: 2px solid rgba(30,33,37,.6); }
+    .row { display: flex; justify-content: space-between; align-items: center; padding: 22px 0; border-bottom: 2px solid rgba(30,33,37,.25); }
+    .row span { font-size: 34px; opacity: .75; }
+    .row b { font-weight: 500; font-size: 50px; padding: 0 14px 4px; }
+    .row i { display: block; width: 300px; height: 62px; border: 5px dashed #C4801F; }
+    .note { position: absolute; left: 1200px; top: 330px; width: 640px; padding: 34px 40px 30px; background: rgba(20,22,25,.92); border-left: 8px solid #F0A23B; }
+    .note small { display: block; font-size: 28px; color: #E9E5DD; opacity: .85; }
+    .note p { font-size: 60px; white-space: nowrap; line-height: 1.15; color: #F3F0EA; margin-top: 16px; }
+    .note em { display: block; font-style: normal; font-size: 30px; color: #E9E5DD; margin-top: 16px; }
+  </style>
+  <div id="root" data-composition-id="certificate" data-width="1920" data-height="1080">
+    <div id="ce-wrap" class="clip cewrap" data-start="0" data-duration="21.57"><div id="ce-route" class="route"><div class="r-a"><svg width="120" height="120" viewBox="0 0 120 120"><rect x="20" y="14" width="80" height="100" fill="none" stroke="#E9E5DD" stroke-width="4"/><rect x="36" y="28" width="14" height="14" fill="#E9E5DD" opacity=".55"/><rect x="70" y="28" width="14" height="14" fill="#E9E5DD" opacity=".55"/><rect x="36" y="52" width="14" height="14" fill="#E9E5DD" opacity=".55"/><rect x="70" y="52" width="14" height="14" fill="#E9E5DD" opacity=".55"/><rect x="36" y="76" width="14" height="14" fill="#E9E5DD" opacity=".55"/><rect x="70" y="76" width="14" height="14" fill="#E9E5DD" opacity=".55"/><rect x="52" y="92" width="16" height="22" fill="#E9E5DD"/></svg><b>아파트</b></div><div class="r-line"><div id="ce-amb" class="amb"></div><div id="ce-stop" class="stop"><span>가는 길에</span></div><div id="ce-claim" class="claim"><svg class="pcard" width="118" height="150" viewBox="0 0 118 150"><rect x="2.0" y="2.0" width="114" height="146" rx="6" fill="#0E0F11" stroke="#F0A23B" stroke-width="4" stroke-dasharray="10 8"/><circle cx="59.0" cy="55.5" r="18.9" fill="none" stroke="#F0A23B" stroke-width="4"/><path d="M 23.6 126.0 Q 23.6 87.0 59.0 87.0 Q 94.4 87.0 94.4 126.0" fill="none" stroke="#F0A23B" stroke-width="4" stroke-linecap="round"/></svg><em>본인 말</em></div></div><div class="r-b"><svg width="120" height="120" viewBox="0 0 120 120"><rect x="14" y="30" width="92" height="84" fill="none" stroke="#E9E5DD" stroke-width="4"/><rect x="52" y="44" width="16" height="44" fill="#E9E5DD"/><rect x="38" y="58" width="44" height="16" fill="#E9E5DD"/></svg><b>병원</b></div></div><div id="ce-card" class="card"><div class="head"><span class="disp">사망진단서</span><em>재현</em></div><div id="ce-r1" class="row"><span>사망일</span><b>1979년 3월 24일</b></div><div id="ce-r2" class="row"><span>고인</span><b>육촌 · 60대</b></div><div id="ce-r3" class="row"><span>사인</span><b>심장마비</b></div><div id="ce-r4" class="row"><span>부검</span><i></i></div></div><div id="ce-note" class="note"><small>한 기록에만 있는 장면</small><p class="disp">“부검이 필요한가요?”</p><em>구급차 안, 그 여자가 의사에게</em></div></div>
+    <div id="ce-re" class="clip tag-re" data-start="0.3" data-duration="21.27">재현</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#ce-wrap", { scale: 1 }, { scale: 1.05, duration: 21.57, ease: "none" }, 0);  // slow push, like the 3D shots
+    tl.fromTo("#ce-route", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.1);
+    tl.fromTo("#ce-amb", { x: 0 }, { x: 660, duration: 2.02, ease: "power1.inOut" }, 0.5);  // 60% of the 1100 px line
+    tl.fromTo("#ce-stop", { opacity: 0, scale: 1.6 }, { opacity: 1, scale: 1, duration: 0.4, ease: "power3.out" }, 2.92);
+    tl.fromTo("#ce-claim", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 5.7);
+    tl.to("#ce-route", { opacity: 0, y: -30, duration: 0.45, ease: "power2.in" }, 8.66);
+    tl.fromTo("#ce-card", { opacity: 0, y: 60, rotation: -2 }, { opacity: 1, y: 0, rotation: -1, duration: 0.7, ease: "power3.out" }, 9.06);
+    tl.fromTo("#ce-r1", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 9.46);
+    tl.fromTo("#ce-r2", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 9.76);
+    tl.fromTo("#ce-r3", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 10.06);
+    tl.fromTo("#ce-r3 b", { backgroundColor: "rgba(240,162,59,0)" }, { backgroundColor: "rgba(240,162,59,1)", duration: 0.35 }, 11.85);
+    tl.fromTo("#ce-r4", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 12.25);
+    tl.fromTo("#ce-note", { opacity: 0, x: 40 }, { opacity: 1, x: 0, duration: 0.5, ease: "power3.out" }, 14.6);
+    tl.fromTo("#ce-note p", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 17.84);
+    tl.fromTo("#ce-r4 i", { borderColor: "rgba(196,128,31,1)" }, { borderColor: "rgba(240,162,59,1)", scale: 1.06, duration: 0.4, ease: "power2.out" }, 18.439999999999998);
+    window.__timelines["certificate"] = tl;
+  </script>
+</template>

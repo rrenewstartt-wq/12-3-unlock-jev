@@ -1,0 +1,181 @@
+name: Mystery / cloud-first video build
+
+on:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Existing episode folder (epNN-slug)"
+        type: string
+        required: true
+        default: "ep01-somerton"
+      render_full:
+        description: "Render complete MP4 and thumbnails"
+        type: boolean
+        required: true
+        default: true
+      thumb_large:
+        description: "Large thumbnail text (optional)"
+        type: string
+        required: false
+        default: ""
+      thumb_small:
+        description: "Small thumbnail text (optional)"
+        type: string
+        required: false
+        default: ""
+      quality:
+        description: "Render quality"
+        type: choice
+        required: true
+        default: "standard"
+        options:
+          - "draft"
+          - "standard"
+          - "high"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mystery-cloud-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # 1) Unit tests + which episodes this change touches (scripts/changed_episodes.py).
+  #    PR: changed episodes (+ ep01 when shared code changed; none for docs-only).  Manual run: the chosen episode.
+  plan:
+    name: Unit tests and changed episodes
+    runs-on: ubuntu-22.04
+    timeout-minutes: 10
+    outputs:
+      episodes: ${{ steps.pick.outputs.episodes }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Python unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Pick episodes to check
+        id: pick
+        env:
+          EVENT: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          EPISODE: ${{ inputs.episode }}
+        run: |
+          if [ "$EVENT" = "workflow_dispatch" ]; then
+            printf 'episodes=%s\n' "$(python -c 'import json,sys; print(json.dumps([sys.argv[1]]))' "$EPISODE")" >> "$GITHUB_OUTPUT"
+          else
+            python scripts/changed_episodes.py --base "$BASE_SHA" --github-output
+          fi
+          cat "$GITHUB_OUTPUT"
+
+  # 2) Build + HyperFrames check, one job per episode (each shows its own ✓/✗ on the PR).
+  #    PR: an episode still in production (placeholder scenes, scaffold, unfilled facts) passes with a warning
+  #    and status check-passed-incomplete. Manual run before rendering: strict, it must be render-ready.
+  verify:
+    name: Check ${{ matrix.episode }}
+    needs: plan
+    if: needs.plan.outputs.episodes != '[]'
+    runs-on: ubuntu-22.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        episode: ${{ fromJSON(needs.plan.outputs.episodes) }}
+    env:
+      EPISODE: ${{ matrix.episode }}
+      INCOMPLETE_FLAG: ${{ github.event_name == 'pull_request' && '--allow-incomplete' || '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install cloud dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+      - name: Build and HyperFrames browser check
+        run: python scripts/cloud_runner.py check --episode "$EPISODE" $INCOMPLETE_FLAG
+      - name: Summary
+        if: always()
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, os, pathlib
+          ep = os.environ["EPISODE"]
+          p = pathlib.Path("episodes", ep, "renders", "cloud-report.json")
+          if not p.is_file():
+              print(f"### {ep}\n\n✗ 검사 실패 — 로그를 보세요.")
+          else:
+              r = json.loads(p.read_text(encoding="utf-8"))
+              print(f"### {ep} — {r['status']}\n")
+              print(f"- 장면 {r['scenes']}개, 근거 ⚠️ {r['unverified_evidence_rows']}개")
+              print(f"- 렌더 준비: {'예' if r.get('render_ready') else '아니오 (제작 중)'}")
+              for x in r.get("incomplete", []):
+                  print(f"- 제작 중: {x[:300]}")
+              for x in r["warnings"]:
+                  print(f"- 경고: {x}")
+          PY
+      - name: Upload check report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mystery-check-${{ matrix.episode }}-${{ github.run_id }}
+          retention-days: 14
+          if-no-files-found: ignore
+          path: episodes/${{ matrix.episode }}/renders/cloud-report.json
+
+  render:
+    name: Cloud MP4 + two thumbnails
+    if: github.event_name == 'workflow_dispatch' && inputs.render_full
+    needs: verify
+    runs-on: ubuntu-22.04
+    timeout-minutes: 355
+    env:
+      EPISODE: ${{ inputs.episode }}
+      THUMB_LARGE: ${{ inputs.thumb_large }}
+      THUMB_SMALL: ${{ inputs.thumb_small }}
+      QUALITY: ${{ inputs.quality }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install renderer dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m pip install -r requirements.txt
+          npm install --global playwright@1.63.0
+          npx playwright install --with-deps chromium
+      - name: Render and verify MP4; generate both thumbnails
+        run: |
+          python scripts/cloud_runner.py render \
+            --episode "$EPISODE" \
+            --thumb-large "$THUMB_LARGE" \
+            --thumb-small "$THUMB_SMALL" \
+            --quality "$QUALITY" \
+            --workers 2
+      - name: Upload render artifacts for review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mystery-${{ inputs.episode }}-${{ github.run_id }}
+          retention-days: 14
+          if-no-files-found: warn
+          path: |
+            episodes/${{ env.EPISODE }}/renders/*.mp4
+            episodes/${{ env.EPISODE }}/renders/cloud-report.json
+            episodes/${{ env.EPISODE }}/thumbnail/thumb-notext.jpg
+            episodes/${{ env.EPISODE }}/thumbnail/thumb-text.jpg

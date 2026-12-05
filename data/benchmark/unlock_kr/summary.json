@@ -1,0 +1,362 @@
+{
+ "handle": "@unlock_kr",
+ "channel": {
+  "name": "unlock_kr",
+  "followers": 38300,
+  "id": "UCdLuH2ViFGmdAbdcNy7EsQQ",
+  "total_views": 4323049,
+  "collected": "2026-12-04"
+ },
+ "count": 6,
+ "views": {
+  "median": 321911.5,
+  "max": 2585052
+ },
+ "duration_s": {
+  "median": 863.5
+ },
+ "title_pattern_counts": {
+  "N년만에 풀린/밝혀진": 3,
+  "역사상 가장 ~한": 1,
+  "실제로 존재했던": 1,
+  "국가명 포함": 5,
+  "미제/미스터리 단어": 3,
+  "반전/뒤흔든": 1
+ },
+ "videos": [
+  {
+   "id": "UV4I5My5C0E",
+   "title": "13년만에 풀린 일본 미제사건",
+   "upload_date": "20261020",
+   "duration_s": 656,
+   "views": 2585052,
+   "likes": 14197,
+   "comments": null,
+   "tags": [
+    "미제사건",
+    "미스테리",
+    "미스터리"
+   ],
+   "title_patterns": [
+    "N년만에 풀린/밝혀진",
+    "국가명 포함",
+    "미제/미스터리 단어"
+   ],
+   "transcript": {
+    "chars": 4169,
+    "chars_per_min": 381,
+    "sentences": 107,
+    "endings": {
+     "~습니다/~ㅂ니다": 39,
+     "~죠": 38,
+     "질문형(~까?)": 5
+    },
+    "opens_with_date": true,
+    "has_rewind_line": true
+   },
+   "timing": {
+    "question_pcts": [
+     0.189,
+     0.345,
+     0.566,
+     0.756
+    ],
+    "first_question_pct": 0.189,
+    "questions": 4,
+    "turn_pcts": [],
+    "rewind_pcts": [
+     0.069
+    ],
+    "stall_pcts": [],
+    "later_pcts": [],
+    "music_cues": 0,
+    "first_music_pct": null
+   }
+  },
+  {
+   "id": "0pU_k2OUC1I",
+   "title": "실제로 존재했던 인간 도살장",
+   "upload_date": "20261030",
+   "duration_s": 1136,
+   "views": 160280,
+   "likes": 1786,
+   "comments": null,
+   "tags": [
+    "미스테리",
+    "미스터리",
+    "실화",
+    "세르비아",
+    "ミステリー",
+    "衝撃の実話",
+    "事件の真相",
+    "未解決事件",
+    "미제사건"
+   ],
+   "title_patterns": [
+    "실제로 존재했던"
+   ],
+   "transcript": {
+    "chars": 7931,
+    "chars_per_min": 419,
+    "sentences": 159,
+    "endings": {
+     "~습니다/~ㅂ니다": 39,
+     "~죠": 58,
+     "질문형(~까?)": 3
+    },
+    "opens_with_date": false,
+    "has_rewind_line": false
+   },
+   "timing": {
+    "question_pcts": [
+     0.505,
+     0.745,
+     0.782
+    ],
+    "first_question_pct": 0.505,
+    "questions": 3,
+    "turn_pcts": [],
+    "rewind_pcts": [],
+    "stall_pcts": [],
+    "later_pcts": [],
+    "music_cues": 0,
+    "first_music_pct": null
+   }
+  },
+  {
+   "id": "t5BgBYoW_zg",
+   "title": "일본 역사상 가장 기괴하고 역겨운 사건",
+   "upload_date": "20261102",
+   "duration_s": 1116,
+   "views": 853939,
+   "likes": 6629,
+   "comments": null,
+   "tags": [
+    "기타큐슈",
+    "기타큐슈 감금살인사건",
+    "미제사건",
+    "일본미제사건",
+    "일본사건모음",
+    "가스라이팅",
+    "미스테리",
+    "범죄사건"
+   ],
+   "title_patterns": [
+    "역사상 가장 ~한",
+    "국가명 포함"
+   ],
+   "transcript": {
+    "chars": 7777,
+    "chars_per_min": 418,
+    "sentences": 153,
+    "endings": {
+     "~습니다/~ㅂ니다": 59,
+     "~죠": 25,
+     "질문형(~까?)": 9
+    },
+    "opens_with_date": true,
+    "has_rewind_line": false
+   },
+   "timing": {
+    "question_pcts": [
+     0.081,
+     0.237,
+     0.249,
+     0.462,
+     0.467,
+     0.505,
+     0.634,
+     0.68,
+     0.78,
+     0.789,
+     0.816,
+     0.842,
+     0.887
+    ],
+    "first_question_pct": 0.081,
+    "questions": 13,
+    "turn_pcts": [],
+    "rewind_pcts": [
+     0.124
+    ],
+    "stall_pcts": [],
+    "later_pcts": [],
+    "music_cues": 5,
+    "first_music_pct": 0.202
+   }
+  },
+  {
+   "id": "kXHIhuQLRvY",
+   "title": "23년만에 풀린 미국 미제사건",
+   "upload_date": "20261111",
+   "duration_s": 993,
+   "views": 192724,
+   "likes": 1769,
+   "comments": null,
+   "tags": [
+    "미제사건",
+    "미스터리",
+    "미스테리",
+    "미제사건 해결",
+    "未解決事件",
+    "海外の事件",
+    "取り調べ",
+    "実話",
+    "衝撃の実話",
+    "ミステリー",
+    "장기미제사건",
+    "사건사고",
+    "해외범죄사건",
+    "범죄사건",
+    "실제사건"
+   ],
+   "title_patterns": [
+    "N년만에 풀린/밝혀진",
+    "국가명 포함",
+    "미제/미스터리 단어"
+   ],
+   "transcript": {
+    "chars": 6598,
+    "chars_per_min": 399,
+    "sentences": 179,
+    "endings": {
+     "~습니다/~ㅂ니다": 69,
+     "~죠": 66,
+     "질문형(~까?)": 3
+    },
+    "opens_with_date": true,
+    "has_rewind_line": false
+   },
+   "timing": {
+    "question_pcts": [
+     0.161,
+     0.219,
+     0.891
+    ],
+    "first_question_pct": 0.161,
+    "questions": 3,
+    "turn_pcts": [],
+    "rewind_pcts": [
+     0.05
+    ],
+    "stall_pcts": [
+     0.383
+    ],
+    "later_pcts": [],
+    "music_cues": 0,
+    "first_music_pct": null
+   }
+  },
+  {
+   "id": "TpyIVmDYd3k",
+   "title": "14년만에 풀린 일본 장기 미제사건",
+   "upload_date": "20261120",
+   "duration_s": 664,
+   "views": 451099,
+   "likes": 2565,
+   "comments": null,
+   "tags": [
+    "미제사건",
+    "미스테리",
+    "미스터리",
+    "일본미제사건",
+    "일본미스테리",
+    "일본사건"
+   ],
+   "title_patterns": [
+    "N년만에 풀린/밝혀진",
+    "국가명 포함",
+    "미제/미스터리 단어"
+   ],
+   "transcript": {
+    "chars": 4495,
+    "chars_per_min": 406,
+    "sentences": 103,
+    "endings": {
+     "~습니다/~ㅂ니다": 41,
+     "~죠": 45,
+     "질문형(~까?)": 5
+    },
+    "opens_with_date": true,
+    "has_rewind_line": false
+   },
+   "timing": {
+    "question_pcts": [
+     0.119,
+     0.198,
+     0.305,
+     0.348,
+     0.577
+    ],
+    "first_question_pct": 0.119,
+    "questions": 5,
+    "turn_pcts": [
+     0.475
+    ],
+    "rewind_pcts": [
+     0.591
+    ],
+    "stall_pcts": [
+     0.462
+    ],
+    "later_pcts": [],
+    "music_cues": 19,
+    "first_music_pct": 0.154
+   }
+  },
+  {
+   "id": "O8Q9x5NOcqg",
+   "title": "일본 전역을 뒤흔든 역대급 반전의 고토 멘션 사건",
+   "upload_date": "20261127",
+   "duration_s": 734,
+   "views": 87974,
+   "likes": 702,
+   "comments": null,
+   "tags": [
+    "미스테리",
+    "공포",
+    "미제사건",
+    "실종사건",
+    "미스터리"
+   ],
+   "title_patterns": [
+    "국가명 포함",
+    "반전/뒤흔든"
+   ],
+   "transcript": {
+    "chars": 5308,
+    "chars_per_min": 434,
+    "sentences": 125,
+    "endings": {
+     "~습니다/~ㅂ니다": 52,
+     "~죠": 45,
+     "질문형(~까?)": 2
+    },
+    "opens_with_date": true,
+    "has_rewind_line": false
+   },
+   "timing": {
+    "question_pcts": [
+     0.08,
+     0.169
+    ],
+    "first_question_pct": 0.08,
+    "questions": 2,
+    "turn_pcts": [
+     0.471
+    ],
+    "rewind_pcts": [],
+    "stall_pcts": [
+     0.46,
+     0.464
+    ],
+    "later_pcts": [
+     0.358,
+     0.496
+    ],
+    "music_cues": 12,
+    "first_music_pct": 0.198
+   }
+  }
+ ]
+}
