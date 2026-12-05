@@ -34,11 +34,16 @@ STAMP_CSS = """
 
 def stairs(sid, dur, q):
     cam = cam_shots([
-        (0, [1.6, 1.75, 5.4], [0.2, 1.7, -3.0], 38),
-        (q[1], [-1.8, 0.55, 2.6], [0.4, 1.9, -2.6], 36),
-        (q[2], [-1.95, 1.2, 1.5], [0.5, 0.95, -1.4], 40),
-        (q[3], [0.6, 0.95, 3.0], [-0.25, 1.85, -3.6], 28),
-        (q[4], [0.5, 3.9, 1.6], [-0.15, 2.0, -3.7], 36),
+        # crane down from the street-door end of the hall toward the stairs
+        (0, [1.45, 2.7, 5.7], [0.2, 2.0, -3.2], 40, [1.2, 1.85, 4.5], [0.2, 1.85, -3.2]),
+        # low in the hall, looking up at the landing and its bare bulb
+        (q[1], [-1.6, 0.55, 3.3], [0.2, 3.0, -3.6], 36, [-1.35, 0.7, 2.4], [0.2, 3.1, -3.6]),
+        # tracking up beside the flight, railing in the foreground
+        (q[2], [-1.9, 1.0, 0.9], [0.4, 1.1, -1.0], 38, [-1.9, 1.75, -0.7], [0.4, 1.95, -2.6]),
+        # high over the stairs: the landing far below, the woman seen from afar
+        (q[3], [1.0, 3.7, 1.6], [0.0, 1.75, -3.1], 30, [0.9, 3.55, 0.9], [0.0, 1.75, -3.1]),
+        # from the hall: the neighbours' doors open on the landing
+        (q[4], [0.95, 1.3, 2.8], [0.0, 2.6, -3.6], 34, [0.7, 1.45, 1.8], [0.0, 2.65, -3.6]),
     ], dur)
     opts = f'{{ camera: {cam}, show: {{ fallen: true, neighbors: true }}, cues: {{ doorsOpen: {q[4] + 0.4} }} }}'
     overlay = f"""    {clip('st-date', q[0], q[2] - q[0] - 0.2, 'stamp disp', '1979.03.24<small>토요일</small>')}
@@ -54,12 +59,17 @@ def visitor(sid, dur, q):
     # She comes in from the street, stops in the hall (package close-ups), then walks to the foot of the stairs.
     path = f"[[0.7, 0.0, 6.7], [2.6, 0.05, 4.7], [{q[3]}, 0.05, 4.7], [{q[3] + 2.9}, 0.42, 1.45]]"
     cam = cam_shots([
-        (0, [0.9, 1.45, 1.2], [0.0, 1.2, 6.0], 36),
-        (q[1], [-0.95, 0.9, 3.6], [-0.22, 0.68, 4.72], 32),
-        (q[2], [-1.25, 1.15, 5.35], [-0.2, 0.75, 4.65], 32),
-        (q[3], [-0.7, 1.65, 5.6], [0.2, 1.45, -3.0], 34),
-        (q[4], [1.9, 1.25, 2.7], [0.1, 1.5, -1.6], 36),
-        (q[5], [-0.45, 0.78, 2.45], [0.14, 0.66, 1.45], 24),
+        # from inside the hall: the street door opens, she comes in against the daylight
+        (0, [0.4, 1.4, 1.5], [0.0, 1.3, 6.0], 36, [0.35, 1.35, 2.3], [0.0, 1.25, 6.0]),
+        # the parcel at her side
+        (q[1], [1.45, 1.3, 3.1], [0.1, 0.95, 4.7], 34, [1.3, 1.25, 3.4], [0.1, 0.95, 4.7]),
+        (q[2], [1.0, 1.0, 3.72], [0.25, 0.62, 4.7], 30, [0.9, 0.95, 3.88], [0.25, 0.62, 4.7]),
+        # over her shoulder: the stairs and the landing ahead
+        (q[3], [-0.55, 1.65, 6.1], [0.2, 1.9, -3.0], 34, [-0.4, 1.6, 5.2], [0.2, 1.9, -3.0]),
+        # wide from the side as she reaches the stairs
+        (q[4], [1.95, 1.3, 3.2], [0.2, 1.05, 0.2], 36, [1.8, 1.4, 2.6], [0.2, 1.1, 0.0]),
+        # the parcel again, at the foot of the stairs
+        (q[5], [1.55, 1.1, 0.3], [0.55, 0.7, 1.45], 30, [1.38, 1.04, 0.48], [0.55, 0.68, 1.45]),
     ], dur)
     opts = (f'{{ camera: {cam}, show: {{ fallen: true, neighbors: true, visitor: true }}, visitor: {{ path: {path} }}, '
             f'cues: {{ door: 0.3, doorsOpen: -10, glow: {q[1] + 0.3} }} }}')
@@ -102,10 +112,10 @@ def quote_card(cid, lines, src):
 def quote(sid, dur, q):
     vis = f'{{ path: [[0, 0.95, -3.05]], y: {LY}, face: -1.25 }}'
     cam = cam_shots([
-        (0, [0.9, 1.25, 2.3], [0.3, 2.45, -3.4], 34),
-        (q[1], [1.55, 1.3, 0.4], [0.9, 2.65, -3.0], 30),
-        (q[5], [-0.5, 1.2, 1.1], [0.6, 2.6, -3.3], 30),
-        (q[6], [0.35, 0.9, 3.4], [0.2, 2.25, -3.4], 30),
+        (0, [1.0, 1.2, 2.5], [0.4, 2.6, -3.4], 34, [0.9, 1.3, 1.6], [0.4, 2.65, -3.4]),
+        (q[1], [1.6, 1.3, 0.5], [0.9, 2.7, -3.0], 30, [1.4, 1.55, -0.5], [0.9, 2.75, -3.0]),
+        (q[5], [-0.5, 1.2, 1.1], [0.6, 2.6, -3.3], 30, [-0.35, 1.6, 0.3], [0.6, 2.65, -3.3]),
+        (q[6], [0.35, 0.9, 3.4], [0.2, 2.25, -3.4], 30, [0.3, 1.3, 2.2], [0.2, 2.35, -3.4]),
     ], dur)
     opts = (f'{{ camera: {cam}, show: {{ fallen: true, neighbors: true, visitor: true }}, visitor: {vis}, '
             f'cues: {{ doorsOpen: -10, glow: -10 }} }}')
@@ -139,15 +149,15 @@ CERT_HOSP = ('<svg width="120" height="120" viewBox="0 0 120 120"><rect x="14" y
 
 CERT_CSS = """
     .cewrap { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 42%, #1D1F22 0%, #0E0F11 78%); }
-    .route { position: absolute; left: 50%; top: 380px; width: 1600px; margin-left: -800px; display: flex; align-items: center; }
+    .route { position: absolute; left: 50%; top: 360px; width: 1600px; margin-left: -800px; display: flex; align-items: center; }
     .r-a, .r-b { width: 240px; text-align: center; }
-    .r-a b, .r-b b { display: block; font-size: 44px; font-weight: 500; color: #F3F0EA; margin-top: 10px; }
-    .route svg { display: block; margin: 0 auto; width: 170px; height: 170px; }
+    .r-a b, .r-b b { display: block; font-size: 54px; font-weight: 500; color: #F3F0EA; margin-top: 10px; }
+    .route svg { display: block; margin: 0 auto; width: 230px; height: 230px; }
     .claim svg { width: auto; height: auto; }
-    .r-line { position: relative; flex: 1; height: 0; border-top: 5px dashed rgba(233,229,221,.55); margin: 0 10px 50px; }
-    .amb { position: absolute; left: 0; top: -24px; width: 44px; height: 44px; border-radius: 50%; background: #E9E5DD; }
-    .stop { position: absolute; left: 62%; top: -42px; width: 80px; height: 80px; margin-left: -40px; border-radius: 50%; border: 6px solid #F0A23B; }
-    .stop span { position: absolute; left: 50%; top: 84px; transform: translateX(-50%); white-space: nowrap; font-size: 52px; color: #F0A23B; font-family: "Black Han Sans"; }
+    .r-line { position: relative; flex: 1; height: 0; border-top: 7px dashed rgba(233,229,221,.6); margin: 0 10px 64px; }
+    .amb { position: absolute; left: 0; top: -31px; width: 56px; height: 56px; border-radius: 50%; background: #E9E5DD; }
+    .stop { position: absolute; left: 62%; top: -52px; width: 98px; height: 98px; margin-left: -49px; border-radius: 50%; border: 6px solid #F0A23B; }
+    .stop span { position: absolute; left: 50%; top: 104px; transform: translateX(-50%); white-space: nowrap; font-size: 52px; color: #F0A23B; font-family: "Black Han Sans"; }
     .claim { position: absolute; left: 62%; top: -300px; margin-left: -100px; width: 200px; text-align: center; }
     .claim svg { display: block; margin: 0 auto 8px; }
     .claim em { font-style: normal; font-size: 40px; color: #F0A23B; }
@@ -180,6 +190,7 @@ def certificate(sid, dur, q):
     markup = f"""    {clip('ce-wrap', 0, dur, 'cewrap', inner)}
     {clip('ce-re', 0.3, dur - 0.3, 'tag-re', '재현')}"""
     script = f"""    const tl = gsap.timeline({{ paused: true }});
+    tl.fromTo("#ce-wrap", {{ scale: 1 }}, {{ scale: 1.05, duration: {dur}, ease: "none" }}, 0);  // slow push, like the 3D shots
     tl.fromTo("#ce-route", {{ opacity: 0, y: 20 }}, {{ opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }}, 0.1);
     tl.fromTo("#ce-amb", {{ x: 0 }}, {{ x: 660, duration: {round(q[1] - 0.6, 2)}, ease: "power1.inOut" }}, 0.5);  // 60% of the 1100 px line
     tl.fromTo("#ce-stop", {{ opacity: 0, scale: 1.6 }}, {{ opacity: 1, scale: 1, duration: 0.4, ease: "power3.out" }}, {q[1] + 0.3});
@@ -200,6 +211,20 @@ def certificate(sid, dur, q):
 
 def __getattr__(name):  # any scene id without its own function yet
     return placeholder
+
+
+def ambience(DATA):
+    """Room tone (synthesized, assets/sfx/room-tone.mp3, 60 s) under the stairwell scenes, quieter under the board.
+    Each bed must fit in the 60 s file."""
+    sc = {s["id"]: s for s in DATA["scenes"]}
+    beds = []
+    if "stairs" in sc and "quote" in sc:
+        st, en = sc["stairs"]["start"], sc["quote"]["end"]
+        beds.append(("room-tone", st, min(60.0, en - st), 0.7, 1.5, 0.6))
+    if "certificate" in sc:
+        c = sc["certificate"]
+        beds.append(("room-tone", c["start"], min(60.0, c["end"] - c["start"]), 0.35, 0.4, 1.2))
+    return beds
 
 
 def sfx_events(DATA):

@@ -26,16 +26,16 @@
   <script type="module">
     import { createMonserrat } from "./assets/lib/monserrat.js";
     const render = createMonserrat(document.getElementById("stairs-stage"), { camera: [
-      { t: 0, pos: [1.6, 1.75, 5.4], look: [0.2, 1.7, -3.0], fov: 38 },
-      { t: 3.0, pos: [1.516, 1.747, 4.896], look: [0.2, 1.7, -3.0], fov: 38, ease: "linear" },
-      { t: 3.02, pos: [-1.8, 0.55, 2.6], look: [0.4, 1.9, -2.6], fov: 36, cut: true },
-      { t: 6.14, pos: [-1.668, 0.631, 2.288], look: [0.4, 1.9, -2.6], fov: 36, ease: "linear" },
-      { t: 6.16, pos: [-1.95, 1.2, 1.5], look: [0.5, 0.95, -1.4], fov: 40, cut: true },
-      { t: 8.44, pos: [-1.803, 1.185, 1.326], look: [0.5, 0.95, -1.4], fov: 40, ease: "linear" },
-      { t: 8.46, pos: [0.6, 0.95, 3.0], look: [-0.25, 1.85, -3.6], fov: 28, cut: true },
-      { t: 11.06, pos: [0.549, 1.004, 2.604], look: [-0.25, 1.85, -3.6], fov: 28, ease: "linear" },
-      { t: 11.08, pos: [0.5, 3.9, 1.6], look: [-0.15, 2.0, -3.7], fov: 36, cut: true },
-      { t: 14.59, pos: [0.461, 3.786, 1.282], look: [-0.15, 2.0, -3.7], fov: 36, ease: "linear" }
+      { t: 0, pos: [1.45, 2.7, 5.7], look: [0.2, 2.0, -3.2], fov: 40 },
+      { t: 3.0, pos: [1.2, 1.85, 4.5], look: [0.2, 1.85, -3.2], fov: 40, ease: "linear" },
+      { t: 3.02, pos: [-1.6, 0.55, 3.3], look: [0.2, 3.0, -3.6], fov: 36, cut: true },
+      { t: 6.14, pos: [-1.35, 0.7, 2.4], look: [0.2, 3.1, -3.6], fov: 36, ease: "linear" },
+      { t: 6.16, pos: [-1.9, 1.0, 0.9], look: [0.4, 1.1, -1.0], fov: 38, cut: true },
+      { t: 8.44, pos: [-1.9, 1.75, -0.7], look: [0.4, 1.95, -2.6], fov: 38, ease: "linear" },
+      { t: 8.46, pos: [1.0, 3.7, 1.6], look: [0.0, 1.75, -3.1], fov: 30, cut: true },
+      { t: 11.06, pos: [0.9, 3.55, 0.9], look: [0.0, 1.75, -3.1], fov: 30, ease: "linear" },
+      { t: 11.08, pos: [0.95, 1.3, 2.8], look: [0.0, 2.6, -3.6], fov: 34, cut: true },
+      { t: 14.59, pos: [0.7, 1.45, 1.8], look: [0.0, 2.65, -3.6], fov: 34, ease: "linear" }
     ], show: { fallen: true, neighbors: true }, cues: { doorsOpen: 11.48 } });
     const st = { t: 0 };
     const tl = gsap.timeline({ paused: true });

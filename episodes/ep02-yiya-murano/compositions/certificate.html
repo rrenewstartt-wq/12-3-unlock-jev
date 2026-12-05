@@ -10,15 +10,15 @@
       border: 2px solid rgba(233,229,221,0.6); padding: 4px 14px 6px; }
 
     .cewrap { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 42%, #1D1F22 0%, #0E0F11 78%); }
-    .route { position: absolute; left: 50%; top: 380px; width: 1600px; margin-left: -800px; display: flex; align-items: center; }
+    .route { position: absolute; left: 50%; top: 360px; width: 1600px; margin-left: -800px; display: flex; align-items: center; }
     .r-a, .r-b { width: 240px; text-align: center; }
-    .r-a b, .r-b b { display: block; font-size: 44px; font-weight: 500; color: #F3F0EA; margin-top: 10px; }
-    .route svg { display: block; margin: 0 auto; width: 170px; height: 170px; }
+    .r-a b, .r-b b { display: block; font-size: 54px; font-weight: 500; color: #F3F0EA; margin-top: 10px; }
+    .route svg { display: block; margin: 0 auto; width: 230px; height: 230px; }
     .claim svg { width: auto; height: auto; }
-    .r-line { position: relative; flex: 1; height: 0; border-top: 5px dashed rgba(233,229,221,.55); margin: 0 10px 50px; }
-    .amb { position: absolute; left: 0; top: -24px; width: 44px; height: 44px; border-radius: 50%; background: #E9E5DD; }
-    .stop { position: absolute; left: 62%; top: -42px; width: 80px; height: 80px; margin-left: -40px; border-radius: 50%; border: 6px solid #F0A23B; }
-    .stop span { position: absolute; left: 50%; top: 84px; transform: translateX(-50%); white-space: nowrap; font-size: 52px; color: #F0A23B; font-family: "Black Han Sans"; }
+    .r-line { position: relative; flex: 1; height: 0; border-top: 7px dashed rgba(233,229,221,.6); margin: 0 10px 64px; }
+    .amb { position: absolute; left: 0; top: -31px; width: 56px; height: 56px; border-radius: 50%; background: #E9E5DD; }
+    .stop { position: absolute; left: 62%; top: -52px; width: 98px; height: 98px; margin-left: -49px; border-radius: 50%; border: 6px solid #F0A23B; }
+    .stop span { position: absolute; left: 50%; top: 104px; transform: translateX(-50%); white-space: nowrap; font-size: 52px; color: #F0A23B; font-family: "Black Han Sans"; }
     .claim { position: absolute; left: 62%; top: -300px; margin-left: -100px; width: 200px; text-align: center; }
     .claim svg { display: block; margin: 0 auto 8px; }
     .claim em { font-style: normal; font-size: 40px; color: #F0A23B; }
@@ -41,6 +41,7 @@
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#ce-wrap", { scale: 1 }, { scale: 1.05, duration: 21.57, ease: "none" }, 0);  // slow push, like the 3D shots
     tl.fromTo("#ce-route", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.1);
     tl.fromTo("#ce-amb", { x: 0 }, { x: 660, duration: 2.02, ease: "power1.inOut" }, 0.5);  // 60% of the 1100 px line
     tl.fromTo("#ce-stop", { opacity: 0, scale: 1.6 }, { opacity: 1, scale: 1, duration: 0.4, ease: "power3.out" }, 2.92);

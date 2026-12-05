@@ -62,15 +62,21 @@ def cam_shots(shots, end, push=0.06):
     """Camera keys for a 3D scene cut into shots.
 
     shots: [(t, pos, look, fov), ...] — each shot starts with a hard cut at t (the first at 0) and slowly
-    pushes `push` of the way toward its look point until the next shot. Returns a JS array literal.
+    pushes `push` of the way toward its look point until the next shot. A shot may instead give its own move:
+    (t, pos, look, fov, pos_end, look_end) — a dolly/crane from pos→pos_end while the aim travels look→look_end.
+    Returns a JS array literal.
     """
     keys = []
-    for i, (t, pos, look, fov) in enumerate(shots):
+    for i, shot in enumerate(shots):
+        t, pos, look, fov = shot[:4]
         t_end = shots[i + 1][0] - 0.02 if i + 1 < len(shots) else end
-        p2 = [round(p + (l - p) * push, 3) for p, l in zip(pos, look)]
+        if len(shot) >= 6:
+            p2, l2 = list(shot[4]), list(shot[5])
+        else:
+            p2, l2 = [round(p + (l - p) * push, 3) for p, l in zip(pos, look)], list(look)
         cut = ", cut: true" if i else ""
         keys.append(f"{{ t: {round(t, 2)}, pos: {list(pos)}, look: {list(look)}, fov: {fov}{cut} }}")
-        keys.append(f"{{ t: {round(t_end, 2)}, pos: {p2}, look: {list(look)}, fov: {fov}, ease: \"linear\" }}")
+        keys.append(f"{{ t: {round(t_end, 2)}, pos: {p2}, look: {l2}, fov: {fov}, ease: \"linear\" }}")
     return "[\n      " + ",\n      ".join(keys) + "\n    ]"
 
 

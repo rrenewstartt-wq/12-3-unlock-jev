@@ -81,6 +81,16 @@ def sfx_tags():
     return "\n".join(tags)
 
 
+def ambience_tags():
+    """Long beds under scenes (scenes.ambience(DATA) → [(file, start, dur, volume, fade_in, fade_out)]), lane 2."""
+    beds = S.ambience(DATA) if hasattr(S, "ambience") else []
+    return "\n".join(
+        f'      <audio id="bed-{n}" class="clip" src="assets/sfx/{f}.mp3" data-start="{round(st, 2)}" '
+        f'data-duration="{round(min(du, TOTAL - st), 2)}" data-track-index="2" data-volume="{vol}" '
+        f'data-fade-in="{fi}" data-fade-out="{fo}"></audio>'
+        for n, (f, st, du, vol, fi, fo) in enumerate(beds))
+
+
 def voice_tags():
     """One <audio> per narrated caption, when data/script.json was timed to an imported voice."""
     if not DATA.get("voice"):
@@ -130,6 +140,7 @@ def index(durs):
 {hosts}
       <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="{TOTAL}" data-track-index="2" data-track-kind="captions" data-width="1920" data-height="1080" style="z-index:60"></div>
 {sfx_tags()}
+{ambience_tags()}
 {voice_tags()}
       <div id="grain-wrap" data-layout-ignore style="position:absolute;inset:0;overflow:hidden;z-index:50;pointer-events:none"><div id="grain"></div></div>
       <div id="vignette" data-layout-ignore></div>

@@ -43,6 +43,9 @@
   - **샘플(2026-12-05):** 앞 4장면(stairs·visitor·quote·certificate, 0:00–1:14) 실제 장면으로 구현 → `renders/ep02-sample-1min.mp4`(커밋 안 함, `render --end 73.6` 으로 다시 만듦).
     3D 세트 `assets/lib/monserrat.js`(입구·계단·층계참·이웃 문, 쓰러진 사람은 실루엣만), 인용 카드 `quote_card`(→ `clarin` 에서 다시 씀), 진단서 카드(재현).
     이 4장면 자막의 근거는 `data/facts.md` 의 "(v2)" 행으로 보강함. 내레이션·음악 없음(효과음만).
+  - **샘플 v2(같은 날, 사용자 피드백 "전체적인 느낌이 별로"):** 룩을 다시 만듦 → `renders/ep02-sample-1min-v2.mp4`.
+    CC0 사진 텍스처(콘크리트·나무) 세트, Quaternius CC0 실사 여성 인물(걷기), 백열전구 주광·림·짙은 그림자, 컷마다 움직이는 카메라 + 핸드헬드,
+    합성 룸톤, 진단서 장면 도식 확대·느린 푸시. 방법은 `docs/visual-style.md` "실사 질감". 자산 +4 MB(`assets/tex`, `assets/figures`).
   - 남은 일: script-critic 검토 전 / 5번째 장면부터 `facts.md` v2 대조 / 장면 42개 자리표시.
   - HyperFrames check 경고 1개: `compositions/captions.html` 에 시간 요소 335개(16분 자막이 한 파일) — 장면 묶음별로 나누라는 권고. 렌더 전에 build.py 에서 나눌지 판단.
   - `structure_check` 2/8: v2 는 12/4 "두 시점 구조" 분석 전에 쓰여 첫 질문·막힘·되감기가 없다(전환 0.72). 두 시점 구조로 고칠지, 11분으로 줄일지 결정 필요(아래 결정 대기 6).

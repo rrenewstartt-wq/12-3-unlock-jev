@@ -12,6 +12,13 @@
 - `poseStanding`, `poseLying`, `cameraAt(keys, t)`: 카메라 키에 `cut: true` 를 주면 그 시각에 **하드 컷**.
 - **컷 속도:** 3D 장면은 `scenes_kit.cam_shots([(t, pos, look, fov), ...], dur)` 로 자막마다 한 컷(3~5초), 컷마다 느린 푸시인.
   한 장면을 카메라 이동 한 번으로 15초 넘게 끌지 않는다(벤치마크 컷 간격 약 4~8초).
+- **실사 질감(ep02 부터 기본):** 단색 상자·캡슐만으로 지은 세트는 싸 보인다(ep02 첫 샘플 피드백 "전체적인 느낌이 별로").
+  - 벽·바닥·문은 CC0 사진 텍스처(Poly Haven, `thumbkit/cache/textures` 에서 에피소드 `assets/tex/` 로 diff·nor·rough 만 복사)를 색조만 바꿔 쓴다.
+  - 인물은 Quaternius CC0 실사 체형(`assets/lib/figures.js`, 얼굴 없음, 옷은 정점 색). 여성은 `Superhero_Female_FullBody`. 걷기는 `restore()` 후 `walk()` — 보폭이 이동 거리를 따라 발이 미끄러지지 않는다.
+  - 조명은 화면 안의 광원 하나가 주광(ep02: 층계참의 백열전구) + 차가운 림 + 짙은 그림자. 밝게 고르게 비추지 않는다.
+  - 카메라는 고정 컷 대신 컷마다 천천히 움직인다: `cam_shots` 의 6원소 샷 `(t, pos, look, fov, pos_end, look_end)` = 돌리·크레인, 세트에서 핸드헬드 흔들림(결정적 사인).
+  - 비동기 자산(텍스처·glTF)은 `window.__hf.buildReady[key]` 약속으로 등록한다 — HyperFrames 가 다 불러온 뒤에 프레임을 찍는다.
+  - 몸짓·반응은 원문에 있을 때만(이웃은 문간에 서 있을 뿐, 놀라는 동작 없음).
 - 세트는 사건마다 새로 만든다(ep01: `beach.js` 해변 3모드, `station.js` 보관소). 모든 프레임은 시간 t 의 순수 함수.
 - 3D 장면에는 항상 `재현` 표기. 사실과 다른 디테일 금지(ep01: 발견 당시 담배는 타고 있지 않았으므로 불씨 없음).
 
@@ -41,4 +48,5 @@
 ## 소리
 - 기본은 효과음만(번들 Pixabay, 라이선스 `assets/sfx/CREDITS.md`). 효과음마다 화면 원인이 있어야 한다:
   장면 전환 whoosh(번갈아), 물건 착지 pop/click, 도장 click, 숫자 착지·신원 공개 impact, 글자 타이핑 key-press.
+- 3D 장면 밑에는 공간음(룸톤)을 깐다: 합성(ffmpeg 노이즈+50 Hz 험) `room-tone.mp3`, `scenes.ambience(DATA)` → build.py 가 페이드 붙여 배치. 녹음·외부 음원이 아니라 라이선스 문제 없음.
 - 내레이션은 본인 목소리 복제(VoxCPM2) — `docs/voice.md`. 음악은 아직 넣지 않는다(나중 단계).
