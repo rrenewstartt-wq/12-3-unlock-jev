@@ -8,15 +8,43 @@
     .disp { font-family: "Black Han Sans", sans-serif; font-weight: 400; }
     .tag-re { position: absolute; left: 96px; top: 72px; font-size: 28px; letter-spacing: 0.08em; color: #E9E5DD; background: rgba(20,22,25,0.62);
       border: 2px solid rgba(233,229,221,0.6); padding: 4px 14px 6px; }
-    .ph { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
-    .ph b { font-size: 120px; font-weight: 400; color: #F0A23B; } .ph span { font-size: 40px; margin-top: 16px; }
+
+    .stamp { position: absolute; left: 96px; top: 150px; font-size: 112px; line-height: 1; color: #F3F0EA; background: rgba(20,22,25,.62); padding: 26px 36px 30px; }
+    .stamp small { display: block; font-family: "Gothic A1", sans-serif; font-size: 40px; margin-top: 18px; color: #F3F0EA; }
+    .place { position: absolute; right: 96px; top: 150px; text-align: right; font-family: "Black Han Sans"; font-size: 80px; color: #F3F0EA; background: rgba(20,22,25,.62); padding: 26px 36px 30px; }
+    .place small { display: block; font-family: "Gothic A1", sans-serif; font-size: 32px; margin-top: 14px; opacity: .85; }
+    .lbl { position: absolute; padding: 14px 24px 18px; background: rgba(20,22,25,.82); border-left: 8px solid #F0A23B; }
+    .lbl b { display: block; font-family: "Black Han Sans"; font-weight: 400; font-size: 50px; color: #F3F0EA; }
+    .lbl span { display: block; font-size: 30px; color: #E9E5DD; margin-top: 4px; }
   </style>
   <div id="root" data-composition-id="stairs" data-width="1920" data-height="1080">
-    <div id="stairs-ph" class="clip ph" data-start="0" data-duration="14.59"><b class="disp">stairs</b><span>장면을 만들어 주세요</span></div>
+    <div id="stairs-stage" class="clip" data-start="0" data-duration="14.59" style="position:absolute;inset:0" data-layout-ignore></div>
+    <div id="stairs-re" class="clip tag-re" data-start="0.3" data-duration="14.29">재현</div>
+    <div id="st-date" class="clip stamp disp" data-start="0.4" data-duration="5.56">1979.03.24<small>토요일</small></div>
+    <div id="st-place" class="clip place" data-start="3.02" data-duration="2.94">몬세라트<small>아르헨티나 부에노스아이레스</small></div>
   </div>
-  <script>
+  <script type="module">
+    import { createMonserrat } from "./assets/lib/monserrat.js";
+    const render = createMonserrat(document.getElementById("stairs-stage"), { camera: [
+      { t: 0, pos: [1.6, 1.75, 5.4], look: [0.2, 1.7, -3.0], fov: 38 },
+      { t: 3.0, pos: [1.516, 1.747, 4.896], look: [0.2, 1.7, -3.0], fov: 38, ease: "linear" },
+      { t: 3.02, pos: [-1.8, 0.55, 2.6], look: [0.4, 1.9, -2.6], fov: 36, cut: true },
+      { t: 6.14, pos: [-1.668, 0.631, 2.288], look: [0.4, 1.9, -2.6], fov: 36, ease: "linear" },
+      { t: 6.16, pos: [-1.95, 1.2, 1.5], look: [0.5, 0.95, -1.4], fov: 40, cut: true },
+      { t: 8.44, pos: [-1.803, 1.185, 1.326], look: [0.5, 0.95, -1.4], fov: 40, ease: "linear" },
+      { t: 8.46, pos: [0.6, 0.95, 3.0], look: [-0.25, 1.85, -3.6], fov: 28, cut: true },
+      { t: 11.06, pos: [0.549, 1.004, 2.604], look: [-0.25, 1.85, -3.6], fov: 28, ease: "linear" },
+      { t: 11.08, pos: [0.5, 3.9, 1.6], look: [-0.15, 2.0, -3.7], fov: 36, cut: true },
+      { t: 14.59, pos: [0.461, 3.786, 1.282], look: [-0.15, 2.0, -3.7], fov: 36, ease: "linear" }
+    ], show: { fallen: true, neighbors: true }, cues: { doorsOpen: 11.48 } });
+    const st = { t: 0 };
     const tl = gsap.timeline({ paused: true });
-    tl.fromTo("#stairs-ph b", { opacity: 0.4 }, { opacity: 1, duration: 0.4 }, 0);
+    tl.to(st, { t: 14.59, duration: 14.59, ease: "none", onUpdate: () => render(st.t) }, 0);
+    tl.fromTo("#st-date", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.6, ease: "power3.out" }, 0.4);
+    tl.to("#st-date", { opacity: 0, duration: 0.3, ease: "power2.in" }, 5.61);
+    tl.fromTo("#st-place", { opacity: 0, clipPath: "inset(0 0 0 100%)" }, { opacity: 1, clipPath: "inset(0 0 0 0%)", duration: 0.7, ease: "power3.out" }, 3.02);
+    tl.to("#st-place", { opacity: 0, duration: 0.3, ease: "power2.in" }, 5.61);
+    render(0);
     window.__timelines["stairs"] = tl;
   </script>
 </template>

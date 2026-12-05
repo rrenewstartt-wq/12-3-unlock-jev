@@ -19,6 +19,15 @@ NF = Netflix 보도자료 · a24 = a24.com 2025-11-15 · G723 / G726 / G1042 = G
 | stairs·전체 | 피해자 셋째 = 무라노의 **육촌** | W-es "su prima segunda"(= 육촌). C1·본인 발언 I06 은 'prima', W-en 'cousin' — 어긋나지 않음 | ⚠️ (촌수는 W-es 단일) |
 | certificate | 의사들의 판단은 심장마비, 진단서에도 그렇게 | C1 "Los médicos dictaminaron 'paro cardíaco'" · G723 "El certificado de defunción decía que la Venturini había muerto por paro cardíaco" | ✅ |
 | certificate | 부검은 하지 않았다 | 이후 판사가 시신 발굴·부검을 명령한 것(W-es, C1)으로 보아 당시 부검 없음 | ✅ (추론, 다수 서술 일치) |
+| stairs (v2) | 소리를 듣고 이웃들이 달려 나왔다 | W-es "소리를 들은 이웃들이 달려왔다"(factpack §1) | ⚠️ (W-es 단독 — 자막은 "~다고 하죠", 화면은 문이 열리는 것까지만) |
+| visitor (v2) | 도착했을 때 쓰러진 사람의 숨이 아직 붙어 있었다 | C1 "había llegado cuando … agonizaba" | ✅ |
+| quote (v2) | “정말 믿을 수가 없네요. 친구들을 보러 올 때마다 다들 죽어 있거나 무슨 일이 생겨요” (이웃들이 기억한 말) | Clarín 1979-05-29 이웃 증언(GAGO 인용) "¡Qué increíble! Cada vez que vengo a visitar a mis amigas las encuentro muertas o algo les pasa" · C5 · W-en 비슷한 말 | ✅ (화면 출처 표기: 이웃들의 증언 · Clarín 1979년 5월 29일 보도) |
+| quote (v2) | 이 말은 두 달 뒤 신문에 실렸다 | 위 Clarín 1979-05-29 — 3/24 로부터 약 두 달(날짜 계산) | ✅ |
+| quote (v2) | 이웃들에게 쓰러지기 전에 무슨 말을 했느냐고 물었다 | W-es | ⚠️ (W-es 단독 — 자막은 "~다고 하죠") |
+| certificate (v2) | 구급차로 병원 가는 길에 숨졌다 | 위 stairs 행과 같음(W-es 계열 + I06 본인 발언) | ⚠️ |
+| certificate (v2) | 그녀의 말로는 그 구급차에 자신도 타고 있었다 | I06 본인 발언 "la acompaño en la ambulancia" | 본인 주장 (자막 "그녀의 말로는", 도식 점선 카드 + "본인 말") |
+| certificate (v2) | 구급차에서 의사에게 부검이 필요하냐고 물었다 | W-es | ⚠️ (W-es 단독 — 자막 "기록이 하나 있죠 … 물었다고요", 화면 "한 기록에만 있는 장면") |
+| certificate (v2 화면) | 진단서 카드 | 재현 표시. 실제 문서 그림이 아님. 고인 이름 대신 "육촌 · 60대", 부검 칸은 빈칸(위 "부검은 하지 않았다" 행) | — |
 | calendar | 2월 11일 새벽 이웃 사망 | W-es "El sábado 10 de febrero … falleció el domingo a la madrugada" · C5·I25 "11 de febrero". C1·W-en 은 2/10 | ⚠️ 2/10~11 엇갈림 → 새벽(11일)으로 통일 |
 | calendar | 2월 22일 친구가 자기 집에서 발견 | W-es "El 22 de febrero los vecinos … denunciaron … encontraron el cadáver". 2/22 = 발견일 | ✅ (발견일. 사망일 자체는 미확정) |
 | calendar | 6주 사이 세 여자 | 2/10~11 → 3/24 = 41~42일. C5 "en poco más de un mes" | ✅ |

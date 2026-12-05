@@ -40,7 +40,10 @@
 - 소재: 스페인어권 2차 발굴 → 선정(`data/topics/backlog.json`), 기획안 `data/topics/plans/yiya-murano-monserrat-1979.md`
   (0절 = 원문 확인 정정표, 본문보다 우선), 원문 확인 `-sources.md`, 당시 지면 자료 후보 `-archive.md`.
 - `episodes/ep02-yiya-murano`: **대본 v2 초안**(11-20, 대본팀 script-writer, 46장면, 읽기 속도 기준 16:30). 구성 `-beats.md`, 재료 `-factpack.md`.
-  - 남은 일: script-critic 검토 전 / `data/facts.md` 는 v1 기준이라 v2 자막과 다시 대조해야 함 / 장면 46개 모두 자리표시.
+  - **샘플(2026-12-05):** 앞 4장면(stairs·visitor·quote·certificate, 0:00–1:14) 실제 장면으로 구현 → `renders/ep02-sample-1min.mp4`(커밋 안 함, `render --end 73.6` 으로 다시 만듦).
+    3D 세트 `assets/lib/monserrat.js`(입구·계단·층계참·이웃 문, 쓰러진 사람은 실루엣만), 인용 카드 `quote_card`(→ `clarin` 에서 다시 씀), 진단서 카드(재현).
+    이 4장면 자막의 근거는 `data/facts.md` 의 "(v2)" 행으로 보강함. 내레이션·음악 없음(효과음만).
+  - 남은 일: script-critic 검토 전 / 5번째 장면부터 `facts.md` v2 대조 / 장면 42개 자리표시.
   - HyperFrames check 경고 1개: `compositions/captions.html` 에 시간 요소 335개(16분 자막이 한 파일) — 장면 묶음별로 나누라는 권고. 렌더 전에 build.py 에서 나눌지 판단.
   - `structure_check` 2/8: v2 는 12/4 "두 시점 구조" 분석 전에 쓰여 첫 질문·막힘·되감기가 없다(전환 0.72). 두 시점 구조로 고칠지, 11분으로 줄일지 결정 필요(아래 결정 대기 6).
   - (아래는 v1 당시 기록)
