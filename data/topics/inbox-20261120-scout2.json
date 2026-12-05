@@ -1,0 +1,288 @@
+{
+ "_meta": {
+  "agent": "case-scout",
+  "date": "2026-11-20",
+  "round": "2차 발굴 — 스페인어권 인터넷 커뮤니티 화제 사건, 위험 낮은 것 우선",
+  "access": "WebSearch 만 사용. WebFetch 는 www.eltiempo.com, www.interior.gob.es 에서 'ENOTFOUND(허용 도메인 밖)'로 막혀 우회하지 않고 중단 — 원문 대조 없이 검색 결과 요약 수준. Reddit·X·TikTok 원문은 직접 확인 못 함(커뮤니티 반응은 언론 보도로만 확인).",
+  "excluded_on_purpose": "Caso Cumbres(멕시코 2006, 아동 피해·판결 없는 생존 관련자를 네티즌이 지목, 2026 재화제), Francisca Cadenas(스페인, 2026 체포·재판 전), Debanhi Escobar(진행 중), Juana Canal(스페인, 판결 확정이나 화제 근거 약함·스페인 비중 초과), 소모시에라 소년(스페인, 2026 팟캐스트 화제 있으나 스페인 비중 초과), Fokker Alianza Lima(페루, 2025~26 화제 근거 못 찾음), Rosenberg(과테말라, 정치 중심·스페인어 커뮤니티 근거 약함)",
+  "region_mix": "스페인 4, 멕시코 2, 칠레 1, 아르헨티나 1, 콜롬비아 1, 푸에르토리코 1 (한 나라 40% 이하)"
+ },
+ "candidates": [
+  {
+   "slug": "yiya-murano-monserrat-1979",
+   "name": "야야 무라노 — 몬세라트의 독살자, 찻잔과 과자 (1979, 아르헨티나 부에노스아이레스)",
+   "aliases": ["Yiya Murano", "María de las Mercedes Bernardina Bolla Aponte de Murano", "La envenenadora de Monserrat"],
+   "keys": ["yiya murano", "야야 무라노", "envenenadora de monserrat", "몬세라트 독살"],
+   "region": "아르헨티나",
+   "years": {"event": 1979, "resolved": 1985, "gap": 6},
+   "logline": "1979년 2~3월 부에노스아이레스 몬세라트에서 돈을 빌려준 친구 둘과 사촌이 잇따라 숨졌고, 청산가리를 넣은 차·과자(masas)로 독살한 혐의를 받은 야야 무라노는 1982년 1심 무죄를 받았다가 1985년 항소심에서 종신형이 확정됐다.",
+   "hook": "무죄에서 종신형으로 — 친구들에게 차와 과자를 대접한 여자",
+   "focus_object": "찻상 위의 과자 상자(masas finas)",
+   "scenes_hint": ["몬세라트 아파트 찻상", "돈을 빌려준 세 여성의 동선", "1979-04-27 체포", "1982 무죄 판결 법정", "1985 항소심 뒤집힘", "가족이 밝힌 '다른 이름으로 묻힌 무덤'(2025)"],
+   "scores": {"hook": 3, "resolution": 5, "sources": 4, "visual": 5, "novelty": 5, "audience": 3, "risk": 2},
+   "buzz": {"level": 4, "summary": "2025-11-13 Flow 드라마 'Yiya' 공개 뒤 A24가 '스트리밍에서 열풍, 반응이 SNS로 빠르게 번졌다'고 보도. 2026-03 지상파 eltrece 방영."},
+   "risk_notes": "판결 확정(1985 종신형), 본인 2014년 사망 → 지목 위험 낮음. 아들(Martín Murano)은 생존·공개 발언자이나 '드라마는 허구'라며 거부 → 아들 사생활·발언은 인용 최소화, 실명 쓰지 않고 '아들'로. 피해자 유족은 '유족'으로. 독극물 제조·투여 방법은 구체적으로 묘사하지 않는다(청산가리라는 사실까지만). 2025 드라마(Flow)의 장면·대사·구성 차용 금지. 1979년 사건과 판결 사이 6년이라 '10년 이상' 기준에는 못 미침.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yiya_Murano",
+    "https://www.infobae.com/sociedad/2025/11/13/la-salvaje-vida-de-yiya-murano-la-mujer-que-enveneno-a-tres-amigas-y-se-rio-de-su-condena-en-la-mesa-de-mirtha/",
+    "https://www.canal26.com/policiales/2025/11/15/que-paso-con-yiya-murano-tras-su-muerte-su-familia-revelo-por-que-fue-sepultada-bajo-otra-identidad/",
+    "https://buenosairesherald.com/society/crime/they-sat-down-for-tea-and-pastries-yiya-murano-served-them-cyanide-instead",
+    "https://www.cadena3.com/noticia/espectaculos/martin-murano-sobre-la-serie-de-yiya-es-una-ficcion-no-refleja-la-realidad_487314"
+   ],
+   "open_questions": ["항소심 판결 날짜(1985-05-16 / 06-28 출처마다 다름)", "석방 연도와 사유(1995 감형 '2×1'법 / 메넴 사면 언급 — 출처 엇갈림)", "사망일(2014-04-26 / 06-23)", "판결문 원문 미확인"],
+   "notes": [
+    "buzz: 2025-11-15 A24 'Yiya Murano causa furor en el streaming' — 드라마 반응이 SNS·디지털 매체로 빠르게 번졌다고 보도 (https://www.a24.com/trends/yiya-murano-causa-furor-el-streaming-el-estreno-una-nueva-serie-apenas-5-episodios-n1498195)",
+    "buzz: 2025-11-11~15 Infobae·Canal26 연속 기획, 2025-11-15 '다른 신원으로 묻혔다' 가족 증언 기사가 재확산(Canal26), 2026-03 eltrece 지상파 방영(Cadena3)",
+    "buzz: X·TikTok 원문 수치는 직접 확인 못 함(언론 인용만)"
+   ]
+  },
+  {
+   "slug": "mujer-de-rosa-viladecans-2005",
+   "name": "'분홍 옷의 여인' — 20년 만에 이름을 찾은 비라데칸스 도로변의 여성 (2005, 스페인 바르셀로나주)",
+   "aliases": ["La mujer de rosa", "La dona de rosa", "Liudmila Zavada", "ES06 Identify Me"],
+   "keys": ["mujer de rosa", "dona de rosa", "분홍 옷의 여인", "liudmila zavada", "viladecans", "비라데칸스"],
+   "region": "스페인",
+   "years": {"event": 2005, "resolved": 2025, "gap": 20},
+   "logline": "2005년 7월 바르셀로나주 비라데칸스 도로변에서 분홍 옷을 입은 채 숨진 채 발견된 신원불명 여성이, 인터폴 'Identify Me' 캠페인으로 공개된 지문이 튀르키예 생체정보 DB와 일치하고 러시아 친족 DNA 대조로 확인되면서 2025년 9월 31세 러시아인 류드밀라 자바다로 밝혀졌다.",
+   "hook": "20년 동안 '분홍 옷의 여인'이었다 — 그녀의 이름은 튀르키예의 지문 기록에 있었다",
+   "focus_object": "분홍색 옷(신원불명 기간의 유일한 이름)",
+   "scenes_hint": ["2005-07-03 비라데칸스 도로변 발견", "인터폴 Identify Me 공개 카드(ES06)", "튀르키예 경찰 지문 DB 대조", "러시아 친족 DNA 대조", "스페인 국가경찰 법의인류학과 발표"],
+   "scores": {"hook": 4, "resolution": 4, "sources": 5, "visual": 3, "novelty": 5, "audience": 3, "risk": 2},
+   "buzz": {"level": 2, "summary": "2025-09 신원 확인 뉴스가 BBC Mundo를 거쳐 도미니카공화국·콜롬비아·멕시코 매체까지 퍼짐. 커뮤니티(X·TikTok·포럼) 반응을 다룬 기사는 못 찾음 — 새 진전 뉴스 위주."},
+   "risk_notes": "신원은 공식 확인됐지만 살해 여부·범인은 미해결이고 용의자 공개 없음 → 지목 위험 낮음. 피해자를 '여성 살해(feminicidio) 피해자'로 다루는 보도가 있으나 사인 공식 발표는 미확인 → 사인 단정 금지. 유족(러시아)은 실명·얼굴 쓰지 않음. 시신 상태 묘사 금지. 같은 캠페인의 리타 로버츠(rita-roberts-antwerp-1992)가 백로그에 있음 — 형식이 겹치므로 한 편으로 묶거나 하나만 고를 것.",
+   "sources": [
+    "https://www.interior.gob.es/opencms/es/detalle/articulo/La-Policia-Nacional-identifica-a-La-mujer-de-rosa-en-el-marco-del-Proyecto-IDENTIFY-ME-de-INTERPOL/",
+    "https://www.interpol.int/es/Noticias-y-acontecimientos/Noticias/2025/Tras-20-anos-se-identifica-a-una-mujer-desconocida-en-un-caso-espanol-que-estaba-sin-resolver",
+    "https://www.interpol.int/es/Que-puede-hacer-usted/Identify-Me/Paises-en-los-que-se-hallaron-los-cadaveres/Mujeres-halladas-en-Espana/ES06-La-mujer-de-rosa",
+    "https://www.3cat.cat/3catinfo/la-interpol-identifica-la-dona-de-rosa-una-noia-trobada-morta-a-viladecans-fa-vint-anys/noticia/3371379/",
+    "https://acento.com.do/bbc-news-mundo/la-mujer-de-rosa-que-fue-identificada-20-anos-despues-de-su-muerte-en-espana-9555596.html",
+    "https://www.elimparcial.com/mundo/2025/09/28/identifican-en-espana-a-mujer-rusa-hallada-muerta-hace-20-anos-gracias-a-interpol/"
+   ],
+   "open_questions": ["발견 연도: 인터폴 한 공지는 2004, 카드·보도는 2005-07-03", "공식 사인과 수사 상태", "어떻게 스페인에 왔는지(보도 미확인)", "내무부·인터폴 원문은 WebFetch 차단으로 직접 못 읽음"],
+   "notes": [
+    "buzz: 2025-09-28 El Imparcial(멕시코), Blu Radio(콜롬비아) '미스터리의 끝', BBC Mundo 기사 Acento(도미니카공화국) 전재 — 스페인어권 여러 나라로 확산",
+    "buzz: 커뮤니티 반응 근거 없음 → buzz 2(낮음). 새 진전 뉴스형"
+   ]
+  },
+  {
+   "slug": "expediente-vallecas-1991",
+   "name": "바예카스 사건 — 스페인 경찰 보고서에 남은 '설명할 수 없는 일' (1991, 스페인 마드리드)",
+   "aliases": ["Expediente Vallecas", "Caso Vallecas", "Estefanía Gutiérrez Lázaro", "Verónica"],
+   "keys": ["vallecas", "바예카스", "estefanía gutiérrez lázaro", "estefania gutierrez lazaro", "expediente vallecas"],
+   "region": "스페인",
+   "years": {"event": 1991, "resolved": 2025, "gap": 34},
+   "logline": "1991년 마드리드 바예카스의 18세 에스테파니아 구티에레스 라사로가 원인 불명 증상 끝에 병원에서 숨진 뒤 가족이 집 안의 이상 현상을 신고했고, 1992년 11월 출동한 경찰이 '설명할 수 없는 일'을 적은 보고서가 전설이 됐는데, 34년 뒤인 2025년 HBO Max 다큐가 진료 기록과 형제들의 증언으로 '위저보드 저주' 서사를 다시 짚었다.",
+   "hook": "스페인 경찰 보고서에 '설명할 수 없다'고 적힌 집 — 34년 뒤 가족이 입을 열었다",
+   "focus_object": "1992년 경찰 보고서 한 장",
+   "scenes_hint": ["바예카스 아파트 거실", "학교 위저보드 이야기(전설 버전)", "그레고리오 마라뇬 병원", "1992-11-27 새벽 출동한 경찰", "보고서에 적힌 현상 목록", "2025 다큐의 진료 기록·형제 증언"],
+   "scores": {"hook": 4, "resolution": 3, "sources": 4, "visual": 5, "novelty": 3, "audience": 3, "risk": 2},
+   "buzz": {"level": 3, "summary": "2025-11-07 HBO Max 다큐 'Expediente Vallecas' 공개 → '스페인에서 가장 유명한 폴터가이스트'로 Infobae·Espinof·Hipertextual 등 연속 보도, avpasion '맥스에서 휩쓴다'. 영화 '베로니카'(2017)로 이미 인터넷 단골. SNS 수치 근거는 못 찾음."},
+   "risk_notes": "범죄·용의자 없음. 사망자는 성인(18세)이고 공식 사인은 '급사·의심사'로 보도됨 → 병명·사인 단정 금지. 가족(부모·형제)이 생존하고 다큐에서 의견이 갈림(한 형제는 평범한 설명, 한 자매는 실제였다고 주장) → 어느 쪽도 조롱하지 않고 '가족 안에서도 엇갈린다'로. 경찰 보고서 원문은 미확인 — 보도에 나온 현상을 사실처럼 재연하지 말고 '보고서에 적혔다고 전해진다'. 영화 'Verónica'·HBO 다큐 영상·구성 차용 금지. 한국 유튜브에서 '베로니카 실화'로 다뤄졌을 가능성 높음(검색 도구로 유튜브 확인 불가) → novelty 3.",
+   "sources": [
+    "https://www.infobae.com/espana/cultura/2025/10/02/cuando-se-estrena-expediente-vallecas-la-serie-en-torno-al-caso-de-poltergeist-mas-famoso-en-espana/",
+    "https://www.infobae.com/espana/cultura/2025/11/13/la-serie-de-hbo-max-que-explora-el-caso-de-poltergeist-mas-famoso-en-espana/",
+    "https://www.esdiario.com/nacional/251111/172006/expediente-vallecas-historia-unico-caso-portergeist-informe-policial-espana.html",
+    "https://hipertextual.com/cine-television/el-terrorifico-caso-real-en-el-que-se-basa-expediente-vallecas/",
+    "https://www.espinof.com/documentales/hoy-hbo-max-serie-que-va-alla-morbo-primer-caso-paranormal-espanol-historia-real-escalofriante"
+   ],
+   "open_questions": ["사망일(1991-07-13 / 07-14 / 08-14 출처마다 다름)", "경찰 보고서 원문·작성자(호세 페드로 네그리 경감으로 보도) 1차 자료 미확인", "다큐에서 형제가 털어놓은 내용의 정확한 문장"],
+   "notes": [
+    "buzz: 2025-11-07 HBO Max 공개, 2025-11-11 Esdiario '경찰 보고서가 있는 스페인 유일의 폴터가이스트', 2025-11-13 Infobae, avpasion '맥스에서 휩쓰는 미니시리즈'",
+    "buzz: '형제가 경찰 방문 때 한 일을 인정' 해외 기사(creepycatalog)로 영어권까지 재확산 — 날짜 미확인",
+    "buzz: X·TikTok 반응 수치 기사는 못 찾음"
+   ]
+  },
+  {
+   "slug": "chupacabras-puerto-rico-1995",
+   "name": "추파카브라 — 푸에르토리코 가축 피 흡혈 소동의 정체 (1975 모카 / 1995 카노바나스, 푸에르토리코)",
+   "aliases": ["El Chupacabras", "El Vampiro de Moca", "Canóvanas"],
+   "keys": ["chupacabras", "chupacabra", "추파카브라", "vampiro de moca", "모카의 흡혈귀", "canóvanas", "canovanas", "카노바나스"],
+   "region": "푸에르토리코",
+   "years": {"event": 1995, "resolved": 2011, "gap": 16},
+   "logline": "1975년 푸에르토리코 모카에서 피가 빠진 가축 사체가 잇따르며 '모카의 흡혈귀' 소동이 났고, 20년 뒤 1995년 카노바나스의 한 목격담에서 '추파카브라'가 탄생해 중남미로 퍼졌는데, 이후 조사자들은 그 생김새가 같은 해 개봉한 SF 영화 속 괴물과 닮았고 미국·멕시코에서 잡힌 '추파카브라' 사체는 옴 걸린 개·코요테였다고 결론 냈다.",
+   "hook": "중남미를 공포에 떨게 한 흡혈 괴물 — 그 얼굴은 1995년 극장에 걸려 있었다",
+   "focus_object": "목격자가 그린 괴물 스케치",
+   "scenes_hint": ["1975 모카의 가축 사체", "1995 카노바나스 목격", "염소 미끼 우리를 둔 시장의 수색", "중남미·미국으로 번진 목격 지도", "옴 걸린 개 사체 감정", "영화 포스터와 스케치 비교 도식"],
+   "scores": {"hook": 4, "resolution": 3, "sources": 3, "visual": 4, "novelty": 3, "audience": 3, "risk": 1},
+   "buzz": {"level": 4, "summary": "2026-03-24 스페인어 대표 팟캐스트 Radio Ambulante(NPR) 'Un vampiro entre nosotros'(시즌15 25화)가 모카 흡혈귀를 다룸, 2025-08-20 스페인 팟캐스트 El Colegio Invisible '추파카브라 신화', 2026년 영어 팟캐스트 다수."},
+   "risk_notes": "범죄 아님 → 지목 위험 없음. 1995년 목격자(마델린 톨렌티노)는 사인(私人) — 실명·얼굴 쓰지 않고 '한 주민'으로, 조롱하지 않는다('영화와 닮았다'는 연구자 주장으로만). 당시 시장의 정치적 이용은 사실 보도 수준까지만. 동물 사체 묘사 최소화. 결말은 공식 발표가 아니라 연구자 조사(벤저민 래드퍼드 등) → '밝혀졌다'가 아니라 '조사자들은 ~라고 본다'.",
+   "sources": [
+    "https://radioambulante.org/en?p=52638",
+    "https://www.iheart.com/podcast/1119-radio-ambulante-28457191/episode/un-vampiro-entre-nosotros-327864197/",
+    "https://poderato.com/shows/el-colegio-invisible/el-colegio-invisible-20-08-2025-h-bridos-imposibles-vikingos-tard-os-y-el-mito-del-chupacabras",
+    "https://skeptoid.com/episodes/815",
+    "https://wearemitu.com/wearemitu/culture/what-to-know-chupacabra-legend/",
+    "https://www.pressreader.com/uk/fortean-times/20201008/281530818471195"
+   ],
+   "open_questions": ["래드퍼드 책(Tracking the Chupacabra, 2011) 연도·결론 원문 미확인 — resolved=2011 은 이 책 기준", "영화 'Species'와의 연결 근거를 1차 자료로 확인", "1975 모카 소동의 당시 신문 원문"],
+   "notes": [
+    "buzz: 2026-03-24 Radio Ambulante 'Un vampiro entre nosotros' (https://radioambulante.org/en?p=52638) — 스페인어권 최대 서사 팟캐스트",
+    "buzz: 2025-08-20 El Colegio Invisible(스페인) 추파카브라 회차, 2026-09-09 Conspiracy Theories, 2026-03-31 Dust and Echoes 등 2026 영어 팟캐스트",
+    "buzz: wearemitu '30년이 지나도 설명 못 하는 목격담' — 날짜 미확인"
+   ]
+  },
+  {
+   "slug": "armero-ninos-perdidos-1985",
+   "name": "아르메로의 사라진 아이들 — 화산 진흙에서 살아 나가 입양된 아이들 (1985, 콜롬비아 톨리마)",
+   "aliases": ["Los niños perdidos de Armero", "Tragedia de Armero", "Fundación Armando Armero"],
+   "keys": ["armero", "아르메로", "niños perdidos de armero", "nevado del ruiz", "네바도 델 루이스"],
+   "region": "콜롬비아",
+   "years": {"event": 1985, "resolved": 2019, "gap": 34},
+   "logline": "1985년 11월 13일 네바도 델 루이스 화산 이류가 아르메로를 덮친 뒤 살아서 구조됐다는 아이들 수백 명이 가족에게 돌아오지 못했고, 40년이 지난 2025년까지 아르만도 아르메로 재단의 DNA 대조로 네 명이 살아 있는 것으로 확인됐으며 그중 두 자매는 34년 만에 다시 만났다.",
+   "hook": "구조 영상 속 내 아이는 살아 있었다 — 40년째 이어지는 DNA 대조",
+   "focus_object": "구조 당시 TV 화면 속 아이(어머니가 알아본 장면)",
+   "scenes_hint": ["1985-11-13 밤 화산 이류", "구조 헬기와 임시 대피소", "입양 서류 도식", "재단의 DNA 시료 대조", "34년 만의 자매 재회", "2025 40주기 추모"],
+   "scores": {"hook": 4, "resolution": 3, "sources": 4, "visual": 4, "novelty": 4, "audience": 3, "risk": 3},
+   "buzz": {"level": 3, "summary": "2025-11 40주기에 AP 기사가 아르헨티나 Cadena 3 등으로 재배포, Vanguardia(콜롬비아) 2025-11-13 '아직 아이를 찾는 어머니들'. 커뮤니티 반응(조회수·스레드) 근거는 못 찾음."},
+   "risk_notes": "용의자 없음. 다만 입양 절차의 비리 의혹(재단 주장, 2025-11 Vanguardia)은 기관(ICBF 등) 비판이 되므로 '의혹이 제기됐다'까지, 특정 직원·입양 가정 지목 금지. 재회한 입양인·생모는 사인 → 실명·얼굴 쓰지 않음, 당시 미성년자였던 생존자. 오마이라 산체스 사진·영상은 재연하지 않는다(유명 사진 저작권·고인 존엄). 사망자 수(약 2만3천~2만5천)는 출처 확인 후 범위로.",
+   "sources": [
+    "https://www.cadena3.com/noticia/mundo/en-busqueda-de-los-ninos-perdidos-de-armero-40-anos-despues-de-la-erupcion-de-volcan-en-colombia_485800",
+    "https://www.vanguardia.com/colombia/2025/11/13/donde-estan-las-madres-que-aun-buscan-a-sus-hijos-tras-la-tragedia-de-armero/",
+    "https://www.noticiascaracol.com/los-informantes/tragedia-de-armero-las-separo-emotivo-reencuentro-dos-hermanas-34-anos-despues-de-ser-adoptadas",
+    "https://panamaamerica.com.pa/mundo/dos-hermanas-del-desastre-de-armero-en-colombia-se-encuentran-34-anos-despues-1149306",
+    "https://cambiocolombia.com/los-danieles/articulo/2021/11/los-ninos-perdidos-de-armero"
+   ],
+   "open_questions": ["사라진 아이 수(514 / 543 / 580 출처마다 다름)", "두 자매 재회 연도(34년 후 → 2019로 추정, 미확인)", "DNA 확인 네 건의 연도별 목록", "ICBF 등 공식 입장"],
+   "notes": [
+    "buzz: 2025-11-13 Vanguardia '아르메로 뒤 아직 아이를 찾는 어머니들', 2025-11 AP 기사(Cadena 3 재배포) '40년 뒤에도 계속되는 수색'",
+    "buzz: 커뮤니티 반응 근거 없음 → 40주기 보도 중심(buzz 3)"
+   ]
+  },
+  {
+   "slug": "matute-johns-concepcion-1999",
+   "name": "호르헤 마투테 존스 — 디스코텍에서 사라진 대학생 (1999, 칠레 비오비오)",
+   "aliases": ["Caso Matute Johns", "Jorge Matute Johns", "La Cucaracha", "Alguien tiene que saber"],
+   "keys": ["matute johns", "마투테", "la cucaracha", "라 쿠카라차", "alguien tiene que saber"],
+   "region": "칠레",
+   "years": {"event": 1999, "resolved": 2015, "gap": 16},
+   "logline": "1999년 11월 칠레 비오비오의 디스코텍 '라 쿠카라차'에서 23세 임학과 대학생 호르헤 마투테 존스가 사라졌고 2004년 2월 산타 후아나 길가에서 유해가 발견됐으며, 2015년 사인이 동물 마취제 성분(펜토바르비탈) 중독으로 정정됐지만 지금까지 책임자는 밝혀지지 않았다.",
+   "hook": "디스코텍에서 사라진 대학생 — 16년 뒤 바뀐 사인은 '동물 마취제'였다",
+   "focus_object": "디스코텍 출입 팔찌·입장권(마지막 행적)",
+   "scenes_hint": ["1999-11 라 쿠카라차 입구", "실종 신고와 초기 수색", "2004-02-10 산타 후아나 길 22.5km 지점", "2015 사인 정정 감정서", "2026 넷플릭스 드라마 공개와 가족의 반발"],
+   "scores": {"hook": 4, "resolution": 2, "sources": 4, "visual": 4, "novelty": 5, "audience": 3, "risk": 3},
+   "buzz": {"level": 4, "summary": "2026-04-15 넷플릭스 칠레 드라마 'Alguien tiene que saber'(8화) 공개 → 어머니의 공개 반발, 제작사 해명, 배우 반박이 2026-04 내내 이어짐. 2026-04-22 어머니가 '드라마 뒤 아들의 두개골 사진을 받았다'고 밝힘(BioBio) — 온라인 반응의 어두운 면."},
+   "risk_notes": "책임자 없음(사법 판단 없음). 2016년 디스코텍 전 경비원과 그 동거인이 용의자로 구금됐다 풀려남 → 실명·얼굴·직업 금지, '범인' 암시 금지. 디스코텍 주인(고인)도 의혹 보도가 있었으나 판결 없음 → 언급 최소화. 가족(어머니·형)은 생존·공개 활동하나 넷플릭스 드라마에 강하게 반대 → 드라마 화면·구성 차용 금지, 유족의 뜻을 존중하는 서술. 유해 상태·두개골 사진 언급 금지. 수사 재개 여부가 바뀔 수 있음 → 게시 직전 확인.",
+   "sources": [
+    "https://www.t13.cl/noticia/actualidad/nacional/video-1999-2005-la-cronologia-del-caso-matute-en-cinco-notas-de-prensa-de-teletrece",
+    "https://www.biobiochile.cl/noticias/2015/09/09/rectifican-causa-de-muerte-de-jorge-matute-johns-joven-fallecio-por-intoxicacion-con-pentobarbital.shtml",
+    "https://www.theclinic.cl/2026/04/15/alguien-tiene-que-saber-serie-netflix-caso-matute-johns-claves/",
+    "https://www.biobiochile.cl/noticias/sociedad/debate/2026/04/22/maria-teresa-johns-a-raiz-de-la-serie-de-netflix-me-enviaron-una-foto-del-craneo-de-coke.shtml",
+    "https://about.netflix.com/es/news/alguien-tiene-que-saber-llega-a-netflix-el-15-de-abril",
+    "https://www.excelsior.com.mx/trending/el-enigma-matute/1752850"
+   ],
+   "open_questions": ["실종일(1999-11-19 / 11-20)과 디스코텍 위치(탈카우아노 / 콘셉시온)", "현재 사건 상태: '책임자 없이 종결'(La Tercera 요약) vs '열려 있음' — 미확정", "2016년 구금자 처분 결과"],
+   "notes": [
+    "buzz: 2026-04-15 넷플릭스 공개(The Clinic, CNN Chile), 2026-04-04 어머니가 홍보물에 아들 얼굴 사용을 비판(Meganoticias), 2026-04-24·29 제작사·배우와 유족 공방(The Clinic)",
+    "buzz: 2026-04-22 BioBio — 드라마 뒤 어머니가 두개골 사진을 받았다고 밝힘(온라인 반응)",
+    "buzz: 2026-05 elintransigente '넷플릭스를 흔드는 칠레 시리즈', 네덜란드 filmvandaag '넷플릭스 히트' — 국외 확산"
+   ]
+  },
+  {
+   "slug": "belmez-faces-1971",
+   "name": "벨메스의 얼굴들 — 부엌 바닥에 떠오른 얼굴 (1971, 스페인 하엔 벨메스 데 라 모랄레다)",
+   "aliases": ["Las caras de Bélmez", "Bélmez Faces", "El Pelao", "María Gómez Cámara"],
+   "keys": ["bélmez", "belmez", "벨메스", "caras de bélmez", "el pelao"],
+   "region": "스페인",
+   "years": {"event": 1971, "resolved": null, "gap": 55},
+   "logline": "1971년 8월 23일 하엔주 벨메스 데 라 모랄레다의 한 집 부엌 시멘트 바닥에 사람 얼굴 같은 얼룩이 나타났다는 신고 뒤 바닥을 뜯어 분석까지 했지만, 55년이 지난 지금도 '조작'과 '설명 불가' 사이에서 결론이 나지 않았다.",
+   "hook": "뜯어내도 다시 나타났다는 얼굴 — 55년째 스페인을 가르는 부엌 바닥",
+   "focus_object": "'엘 펠라오'라 불린 바닥의 얼굴",
+   "scenes_hint": ["1971-08-23 부엌 바닥", "시장의 훼손 금지 명령과 바닥 절단", "1975 발렌시아 연구소 시료 분석", "알루미늄 성분 검출 도식", "관광지가 된 집"],
+   "scores": {"hook": 4, "resolution": 2, "sources": 3, "visual": 4, "novelty": 3, "audience": 3, "risk": 1},
+   "buzz": {"level": 3, "summary": "2026-06-03 El Debate '아직도 스페인을 가르는 하엔의 집', 2026-06-09 Que.es 기획, 2025년 유튜브 '54년 뒤 새 생물학 가설' 영상. SNS 수치 근거는 못 찾음."},
+   "risk_notes": "범죄 아님. 집주인 마리아 고메스 카마라(2004 사망)와 가족 → '조작했다'고 단정하지 않는다(분석이 엇갈림). 회의론·초자연론 양쪽 모두 '주장'으로. 2025-12 프랑스 영매 보도자료 같은 홍보성 자료는 쓰지 않는다. 결말이 없는 '끝까지 풀리지 않은' 유형 → resolution 2.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/B%C3%A9lmez_Faces",
+    "https://www.eldebate.com/espana/andalucia/20260603/casa-jaen-sigue-dividiendo-espana-misterio-desafia-toda-explicacion_424242.html",
+    "https://www.que.es/2026/06/09/belmez-parapsicologia-caras-misterio/",
+    "https://escepticos.es/node/3793"
+   ],
+   "open_questions": ["CSIC 분석 보고서 1차 자료(결론이 출처마다 정반대로 인용됨)", "1975 발렌시아 연구소 분석 결과 원문", "한국 유튜브 기존 영상 여부(확인 불가)"],
+   "notes": [
+    "buzz: 2026-06-03 El Debate '스페인을 아직도 가르는 미스터리' (https://www.eldebate.com/espana/andalucia/20260603/casa-jaen-sigue-dividiendo-espana-misterio-desafia-toda-explicacion_424242.html)",
+    "buzz: 2026-06-09 Que.es, 2025 유튜브 '54년 뒤' 영상 — 커뮤니티 반응 근거는 간접적(buzz 3)"
+   ]
+  },
+  {
+   "slug": "zona-del-silencio-mapimi-1970",
+   "name": "침묵의 지대 — 미국 로켓이 떨어진 멕시코 사막 (1970, 멕시코 두랑고·치와와 마피미)",
+   "aliases": ["La Zona del Silencio", "Mapimí Silent Zone", "Athena missile 1970"],
+   "keys": ["zona del silencio", "침묵의 지대", "mapimí", "mapimi", "마피미"],
+   "region": "멕시코",
+   "years": {"event": 1970, "resolved": 1970, "gap": 55},
+   "logline": "1970년 7월 미국 유타에서 쏜 아테나 시험 로켓이 경로를 벗어나 멕시코 마피미 사막에 떨어져 미국이 잔해를 회수한 일 뒤로 '전파가 죽고 나침반이 도는 곳'이라는 전설이 붙었지만, 통신 시험에선 다른 사막과 다른 점이 없었고 이 전설이 오히려 보호구역 생태계를 해쳤다.",
+   "hook": "무전이 끊긴다는 사막 — 시작은 1970년 미국 로켓 한 발이었다",
+   "focus_object": "추락한 아테나 로켓 잔해",
+   "scenes_hint": ["1970 유타 그린리버 발사", "경로 이탈 궤적 도식", "마피미 사막 추락·미군 회수", "자철석 지질과 나침반", "운석·거북을 가져가는 방문객"],
+   "scores": {"hook": 3, "resolution": 3, "sources": 3, "visual": 4, "novelty": 3, "audience": 3, "risk": 1},
+   "buzz": {"level": 2, "summary": "2025-03 스페인 Vandal '방사성 NASA 로켓·자기 이상·UFO… 과학자를 당황케 한 멕시코 지역' 기사, wearemitu '매트릭스의 결함' 기사. 커뮤니티 반응 수치 근거는 못 찾음."},
+   "risk_notes": "범죄·관련자 없음. 로켓 탑재물(코발트-57 소량) 이야기는 과장되기 쉬움 → 출처 확인 전 '방사능 오염' 단정 금지. 생태 보호구역(마피미 생물권 보존지역) 훼손 문제는 사실 보도로. 결말은 '공식 기록(추락·회수) + 과학적 반박'이지 하나의 공식 발표는 아님.",
+   "sources": [
+    "https://vandal.elespanol.com/noticia/r32344/un-cohete-radioactivo-de-la-nasa-anomalias-magneticas-ovnis-una-extrana-region-en-mexico-desconcierta-a-los-cientificos",
+    "https://www.mexicodesconocido.com.mx/zona-del-silencio-mapimi.html",
+    "https://atlasobscura.com/places/mapimi-silent-zone",
+    "https://en.wikipedia.com/wiki/Mapim%C3%AD_Silent_Zone",
+    "https://skeptoid.com/episodes/682"
+   ],
+   "open_questions": ["로켓 정확한 날짜(1970-07-11로 알려짐, 1차 자료 미확인)·목표 지점", "미국 측 회수 기록 1차 자료", "Vandal 기사 정확한 날짜(2025-03 으로 요약됨)"],
+   "notes": [
+    "buzz: 2025-03 Vandal(스페인) 'Random' 코너 기사 — 새 진전 아님, 화제성 재조명",
+    "buzz: 커뮤니티 반응 근거 없음 → buzz 2(낮음)"
+   ]
+  },
+  {
+   "slug": "poquianchis-guanajuato-1964",
+   "name": "라스 포키안치스 — 과나후아토 농장의 자매 (1964, 멕시코 과나후아토·할리스코)",
+   "aliases": ["Las Poquianchis", "Hermanas González Valenzuela", "Las muertas (Netflix 2025)"],
+   "keys": ["poquianchis", "포키안치스", "gonzález valenzuela", "gonzalez valenzuela", "las muertas"],
+   "region": "멕시코",
+   "years": {"event": 1964, "resolved": 1964, "gap": 0},
+   "logline": "1964년 1월 탈출한 피해 여성의 신고로 과나후아토 산 프란시스코 델 링콘의 농장을 수색한 경찰이 땅속에서 수십 구의 시신을 찾았고, 여성들을 가두고 착취하며 살해한 곤살레스 발렌수엘라 자매는 각각 징역 40년을 선고받았다.",
+   "hook": "탈출한 두 여성이 경찰서 문을 두드렸다 — 농장 땅속에서 나온 것",
+   "focus_object": "농장 마당을 파는 삽",
+   "scenes_hint": ["1964-01-12 레온 경찰서 신고", "농장 수색과 발굴", "자매 체포", "재판·40년형", "2025 넷플릭스 'Las muertas' 공개"],
+   "scores": {"hook": 4, "resolution": 5, "sources": 4, "visual": 3, "novelty": 4, "audience": 2, "risk": 4},
+   "buzz": {"level": 4, "summary": "2025-09-10 넷플릭스 'Las muertas'(루이스 에스트라다, 6화) 공개 → La Opinión 2025-09-14 '순위를 올리는 중', 아르헨티나 Los Andes 2025-09-19, 프랑스 Fnac '대박 난 멕시코 시리즈'. SNS 반응은 인용 한 줄 수준."},
+   "risk_notes": "가해자 전원 판결 확정·사망(막내는 출소 후 행방 불명으로 보도) → 지목 위험 낮음. 그러나 이야기의 중심이 강제 성매매·감금이고 피해자 중 미성년자가 있었다는 보도가 있음 → hard_exclude '성범죄 묘사가 중심'에 걸릴 수 있다. 다룬다면 착취 장면 재연 금지, 피해자 실명 금지, '수사·재판' 중심. 사망자 수(91명~150명 이상)는 출처마다 다름 → 범위·'최소' 표현. 'N년 만에' 구조가 아님(발견과 판결이 같은 해).",
+   "sources": [
+    "https://amp.milenio.com/policia/cronologia-las-poquianchis-que-paso-hermanas-gonzalez-valenzuela",
+    "https://transgresionycrimen.historicas.unam.mx/sites/default/files/2025-03/CJ015_CapLibro_Bailon_Vasquez_Caso_Las_Poquianchis.pdf",
+    "https://www.cronica.com.mx/nacional/poquianchis-caso-horror.html",
+    "https://laopinion.com/2025/09/14/las-muertas-una-nueva-miniserie-de-netflix-que-va-escalando-posiciones/",
+    "https://mexiconewsdaily.com/culture/netflixs-las-muertas/"
+   ],
+   "open_questions": ["판결 내용·날짜(40년형, 죄목) 1차 자료", "피해자 수", "농장 이름(Loma del Ángel / Rancho El Ángel)"],
+   "notes": [
+    "buzz: 2025-09-14 La Opinión '순위를 올리는 넷플릭스 미니시리즈', 2025-09-19 Los Andes(아르헨티나), Fnac(프랑스) — 국외 확산",
+    "buzz: SNS 반응은 '불처벌·여성 폭력은 과거 일이 아니다'라는 게시글 인용 한 줄만 확인"
+   ]
+  },
+  {
+   "slug": "los-galindos-paradas-1975",
+   "name": "로스 갈린도스 — 안달루시아 농장의 다섯 죽음 (1975, 스페인 세비야 파라다스)",
+   "aliases": ["El crimen de Los Galindos", "Cortijo de Los Galindos", "Los Galindos: toda la verdad"],
+   "keys": ["galindos", "갈린도스", "paradas", "파라다스"],
+   "region": "스페인",
+   "years": {"event": 1975, "resolved": null, "gap": 51},
+   "logline": "1975년 7월 22일 세비야주 파라다스의 로스 갈린도스 농장에서 일꾼 부부 등 다섯 명이 살해됐지만 범인을 찾지 못한 채 1995년 공소시효가 끝났고, 50주기(2025)와 2026년 프라임 비디오 다큐로 다시 화제가 됐다.",
+   "hook": "다섯 명이 죽은 농장 — 범인 없이 시효가 끝났다",
+   "focus_object": "농장 창고의 불탄 흔적",
+   "scenes_hint": ["1975-07-22 농장 배치도", "다섯 희생자의 위치 도식", "부실 수사 논란", "1995 공소시효 만료", "2026 다큐 공개"],
+   "scores": {"hook": 4, "resolution": 1, "sources": 4, "visual": 4, "novelty": 4, "audience": 3, "risk": 3},
+   "buzz": {"level": 4, "summary": "2024-05 텔레세시코 드라마 'El Marqués'+토론 프로그램, 2025-07 50주기(Vozpópuli), 2026-06-15 Moncloa·2026-08-06 Merca2 '프라임 비디오 다큐가 사건을 다시 열었다'. 커뮤니티 반응 수치 근거는 못 찾음."},
+   "risk_notes": "판결 없음·시효 만료. 농장주 후손이 쓴 책(2019)이 '가족 두 사람에게서 들은 고백'을 바탕으로 특정인을 지목한다고 보도됨 → 지목된 사람이 생존인지 미확인, 그 주장을 사실처럼 쓰지 않는다. 희생자 유족 생존 가능 → '유족'으로. 시신·현장 묘사 최소화. 결말이 없어 resolution 1.",
+   "sources": [
+    "https://www.eldiario.es/sevilla/galindos-45-anos-ultimo-crimen-impune-espana-franquista_1_6116964.html",
+    "https://ground.news/article/50-years-after-the-crime-of-los-galindos-the-motive-for-the-massacre-remains-a-mystery-to-researchers",
+    "https://www.moncloa.com/2026/06/15/prime-video-los-galindos-3384579/",
+    "https://www.espinof.com/criticas/uno-misterios-resolver-turbios-cronica-negra-espanola-amazon-prime-video-ha-estrenado-serie-documental-definitiva-caso",
+    "https://www.diezminutos.es/teleprograma/series-tv/a61013862/el-marques-serie-telecinco-documental-prime-video/"
+   ],
+   "open_questions": ["프라임 비디오 다큐 공개 연도(2024-06 / 2026 출처 엇갈림)", "책이 지목한 인물의 생존 여부", "희생자 다섯 명의 정확한 관계"],
+   "notes": [
+    "buzz: 2025-07 Vozpópuli '50년 뒤에도 동기는 미스터리'(Ground News 경유), 2026-06-15 Moncloa, 2026-08-06 Merca2 — 다큐로 재조명",
+    "buzz: 2024-05 Telecinco 드라마+토론 'La verdad de los Galindos' — 방송 주도형, SNS 수치 근거 없음"
+   ]
+  }
+ ]
+}
