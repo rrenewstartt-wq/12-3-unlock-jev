@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Gothic A1"; font-weight: 500; src: url("assets/fonts/GothicA1-Medium.ttf"); }
+      @font-face { font-family: "Black Han Sans"; font-weight: 400; src: url("assets/fonts/BlackHanSans-Regular.ttf"); }
+      :root { --ground: #1E2125; --ink: #E9E5DD; --amber: #F0A23B; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--ground); }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+      #grain { position: absolute; inset: -200px; z-index: 50; pointer-events: none; opacity: 0.07;
+        background-image: url("assets/grain.png"); background-size: 512px 512px; mix-blend-mode: overlay; }
+      #vignette { position: absolute; inset: 0; z-index: 51; pointer-events: none;
+        background: radial-gradient(ellipse at 50% 46%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.42) 100%); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="342.64" data-width="1920" data-height="1080">
+      <div id="stairs" data-composition-id="stairs" data-composition-src="compositions/stairs.html" data-start="0.0" data-duration="19.22" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="certificate" data-composition-id="certificate" data-composition-src="compositions/certificate.html" data-start="19.22" data-duration="13.42" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="calendar" data-composition-id="calendar" data-composition-src="compositions/calendar.html" data-start="32.64" data-duration="17.91" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="ledger" data-composition-id="ledger" data-composition-src="compositions/ledger.html" data-start="50.55" data-duration="16.94" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="verdicts" data-composition-id="verdicts" data-composition-src="compositions/verdicts.html" data-start="67.49" data-duration="16.23" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="map" data-composition-id="map" data-composition-src="compositions/map.html" data-start="83.72" data-duration="15.29" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="profile" data-composition-id="profile" data-composition-src="compositions/profile.html" data-start="99.01" data-duration="16.79" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="money" data-composition-id="money" data-composition-src="compositions/money.html" data-start="115.8" data-duration="17.2" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="tearoom" data-composition-id="tearoom" data-composition-src="compositions/tearoom.html" data-start="133.0" data-duration="10.79" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="first" data-composition-id="first" data-composition-src="compositions/first.html" data-start="143.79" data-duration="8.82" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="second" data-composition-id="second" data-composition-src="compositions/second.html" data-start="152.61" data-duration="16.2" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="note" data-composition-id="note" data-composition-src="compositions/note.html" data-start="168.81" data-duration="18.3" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="doorman" data-composition-id="doorman" data-composition-src="compositions/doorman.html" data-start="187.11" data-duration="13.47" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="exhume" data-composition-id="exhume" data-composition-src="compositions/exhume.html" data-start="200.58" data-duration="7.72" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="autopsy" data-composition-id="autopsy" data-composition-src="compositions/autopsy.html" data-start="208.3" data-duration="15.42" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="arrest" data-composition-id="arrest" data-composition-src="compositions/arrest.html" data-start="223.72" data-duration="17.2" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="court82" data-composition-id="court82" data-composition-src="compositions/court82.html" data-start="240.92" data-duration="17.07" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="years" data-composition-id="years" data-composition-src="compositions/years.html" data-start="257.99" data-duration="12.7" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="appeal" data-composition-id="appeal" data-composition-src="compositions/appeal.html" data-start="270.69" data-duration="14.84" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="tv" data-composition-id="tv" data-composition-src="compositions/tv.html" data-start="285.53" data-duration="25.77" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="unknowns" data-composition-id="unknowns" data-composition-src="compositions/unknowns.html" data-start="311.3" data-duration="18.24" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="ending" data-composition-id="ending" data-composition-src="compositions/ending.html" data-start="329.54" data-duration="13.1" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="342.64" data-track-index="2" data-track-kind="captions" data-width="1920" data-height="1080" style="z-index:60"></div>
+      <audio id="sfx-0" class="clip" src="assets/sfx/whoosh.mp3" data-start="19.11" data-duration="0.57" data-track-index="3" data-volume="0.35"></audio>
+      <audio id="sfx-1" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="32.53" data-duration="0.57" data-track-index="3" data-volume="0.35"></audio>
+      <audio id="sfx-2" class="clip" src="assets/sfx/whoosh.mp3" data-start="50.44" data-duration="0.57" data-track-index="3" data-volume="0.35"></audio>
+      <audio id="sfx-3" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="67.38" data-duration="0.57" data-track-index="3" data-volume="0.35"></audio>
+      <audio id="sfx-4" class="clip" src="assets/sfx/whoosh.mp3" data-start="83.61" data-duration="0.57" data-track-index="3" data-volume="0.35"></audio>
+      <audio id="sfx-5" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="98.9" data-duration="0.57" data-track-index="3" data-volume="0.35"></audio>
+      <audio id="sfx-6" class="clip" src="assets/sfx/whoosh.mp3" data-start="115.69" data-duration="0.57" data-track-index="3" data-volume="0.35"></audio>
+      <audio id="sfx-7" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="132.89" data-duration="0.57" data-track-index="3" data-volume="0.35"></audio>
+      <audio id="sfx-8" class="clip" src="assets/sfx/whoosh.mp3" data-start="143.68" data-duration="0.57" data-track-index="3" data-volume="0.35"></audio>
+      <audio id="sfx-9" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="152.5" data-duration="0.57" data-track-index="3" data-volume="0.35"></audio>
+      <audio id="sfx-10" class="clip" src="assets/sfx/whoosh.mp3" data-start="168.7" data-duration="0.57" data-track-index="3" data-volume="0.35"></audio>
+      <audio id="sfx-11" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="187.0" data-duration="0.57" data-track-index="3" data-volume="0.35"></audio>
+      <audio id="sfx-12" class="clip" src="assets/sfx/whoosh.mp3" data-start="200.47" data-duration="0.57" data-track-index="3" data-volume="0.35"></audio>
+      <audio id="sfx-13" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="208.19" data-duration="0.57" data-track-index="3" data-volume="0.35"></audio>
+      <audio id="sfx-14" class="clip" src="assets/sfx/whoosh.mp3" data-start="223.61" data-duration="0.57" data-track-index="3" data-volume="0.35"></audio>
+      <audio id="sfx-15" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="240.81" data-duration="0.57" data-track-index="3" data-volume="0.35"></audio>
+      <audio id="sfx-16" class="clip" src="assets/sfx/whoosh.mp3" data-start="257.88" data-duration="0.57" data-track-index="3" data-volume="0.35"></audio>
+      <audio id="sfx-17" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="270.58" data-duration="0.57" data-track-index="3" data-volume="0.35"></audio>
+      <audio id="sfx-18" class="clip" src="assets/sfx/whoosh.mp3" data-start="285.42" data-duration="0.57" data-track-index="3" data-volume="0.35"></audio>
+      <audio id="sfx-19" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="311.19" data-duration="0.57" data-track-index="3" data-volume="0.35"></audio>
+      <audio id="sfx-20" class="clip" src="assets/sfx/whoosh.mp3" data-start="329.43" data-duration="0.57" data-track-index="3" data-volume="0.35"></audio>
+
+      <div id="grain-wrap" data-layout-ignore style="position:absolute;inset:0;overflow:hidden;z-index:50;pointer-events:none"><div id="grain"></div></div>
+      <div id="vignette" data-layout-ignore></div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#grain", { backgroundPosition: "0px 0px" }, { backgroundPosition: "-563207px 365879px", duration: 342.64, ease: "steps(4111)" }, 0);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

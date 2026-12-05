@@ -1,0 +1,163 @@
+{
+  "_meta": {
+    "reviewer": "risk-reviewer",
+    "date": "2026-11-20",
+    "round": "2차 발굴(inbox-20261120-scout2.json) 중 5건",
+    "note": "법률 자문 아님. 웹 확인은 WebSearch 결과 요약 수준이고 원문 대조는 못 함. WebFetch 로 www.youtube.com, namu.wiki 를 열려 했으나 네트워크 설정으로 막힘(ENOTFOUND) — 우회하지 않았고 다른 사이트는 더 시도하지 않음. 그래서 한국 유튜브 기존 영상 수는 5건 모두 확인 못 함(추정만 적음). covered.json 중복은 5건 모두 없음(topics.py check). 바예카스·벨메스·추파카브라는 위험보다 '채널 성격(실화 미제사건)에 맞나'가 큰 문제라 사람 판단으로 올림. 마투테 존스는 게시 직전 사건 상태(2018 일시 면소 → 재개 여부)를 다시 확인할 것.",
+    "needs_human": [
+      "matute-johns-concepcion-1999",
+      "expediente-vallecas-1991",
+      "chupacabras-puerto-rico-1995",
+      "belmez-faces-1971"
+    ]
+  },
+  "reviews": [
+    {
+      "slug": "yiya-murano-monserrat-1979",
+      "risk": 2,
+      "decision": "조건부 진행",
+      "needs_human": false,
+      "human_question": null,
+      "risk_notes": "지목: 1985 항소심 종신형으로 판결 확정, 본인 2014년 사망 → 판결 범위(세 여성 독살) 안에서는 단정 가능. 다만 아들이 언론에서 '어머니가 다른 세 여성도 죽였다'고 주장한 것과, 일부 매체(C5N)의 '독을 건넨 공범' 이야기는 판결에 없는 주장 → 다루지 않는다(공범으로 거론되는 사람이 살아 있을 수 있음). 석방 경위(2×1법 감형 / 메넴 사면)도 출처가 엇갈림 → '1995년 석방됐다'까지. 사생활: 아들은 생존·공개 발언자이고 Flow 드라마가 자기 이름을 쓰지 못하게 했다고 밝힘 → 실명·얼굴·사생활 쓰지 않고 '아들'로, 그의 미검증 주장 인용 금지. 피해자(세 여성)는 판결·보도 범위에서 이름 최소, 유족은 '유족'으로. 묘사: 청산가리라는 사실까지만, 독 구하기·넣는 방법·분량·증상 묘사 금지(위험 콘텐츠 정책). 저작물: 겹치는 영상물이 둘이다 — Flow 드라마 'Yiya'(2025-11, 2026-03 eltrece 방영)와 넷플릭스 다큐 'Yiya Murano: Muerte a la hora del té'(2026-04-23 공개, 아들 인터뷰 포함, 백로그 후보엔 빠져 있음). 두 작품의 화면·인터뷰·구성 차용 금지, 1985 판결·당시 보도로 장면을 짠다. 넷플릭스 전 세계 공개라 한국 시청자 노출 가능성 → novelty 5는 다소 높아 보임(검수 시 재검토). 한국 유튜브: 검색 도구가 유튜브를 색인하지 않고 youtube.com 직접 열람이 막혀 확인 못 함. 기준 적합성(위험 아님): 사건→판결 6년이라 '10년 이상' 기준 미달. 표기 참고: 아르헨티나 발음은 '시샤/지자'에 가깝다 — '야야'는 재확인 필요. 플랫폼: 독살 방법만 피하면 일반 수준.",
+      "must_avoid": [
+        "청산가리 입수·투여 방법·분량·증상의 구체 묘사",
+        "아들의 실명·얼굴·사생활, '다른 세 명도 죽였다'는 아들 주장",
+        "판결에 없는 '공범' 이야기와 그 인물 특정",
+        "Flow 드라마·넷플릭스 다큐의 화면·인터뷰·구성 차용",
+        "석방 사유(감형·사면)를 확인 없이 단정"
+      ],
+      "safe_phrasing": [
+        "'1979년 봄, 부에노스아이레스 몬세라트에서 그녀에게 돈을 빌려준 여성 셋이 차례로 숨졌습니다.'",
+        "'1982년 1심은 무죄였습니다. 3년 뒤 항소법원은 판결을 뒤집고 종신형을 선고했습니다.'",
+        "'부검에서는 청산가리가 나왔습니다.'",
+        "'그녀는 1995년 풀려났고, 2014년 세상을 떠났습니다.'"
+      ],
+      "risk_sources": [
+        "https://www.cadena3.com/noticia/espectaculos/martin-murano-sobre-la-serie-de-yiya-es-una-ficcion-no-refleja-la-realidad_487314",
+        "https://www.lmneuquen.com/pais/bomba-el-caso-yiya-murano-el-hijo-asegura-que-hubo-otras-tres-mujeres-asesinadas-su-madre-n1231956/amp",
+        "https://www.c5n.com/sociedad/los-escalofriantes-secretos-yiya-murano-sus-amantes-la-politica-y-el-complice-que-le-dio-el-veneno-n119253/amp",
+        "https://about.netflix.com/es/news/yiya-murano-muerte-a-la-hora-del-te-estrena-el-23-de-abril",
+        "https://www.losandes.com.ar/espectaculos/netflix-confirmo-la-fecha-estreno-del-documental-yiya-murano-muerte-la-hora-del-te-n5987888",
+        "https://www.infobae.com/sociedad/2025/11/13/la-salvaje-vida-de-yiya-murano-la-mujer-que-enveneno-a-tres-amigas-y-se-rio-de-su-condena-en-la-mesa-de-mirtha/"
+      ]
+    },
+    {
+      "slug": "chupacabras-puerto-rico-1995",
+      "risk": 2,
+      "decision": "사람 판단 필요 (채널 성격)",
+      "needs_human": true,
+      "human_question": "범죄·실종 사건이 아니라 괴물 전설(미확인 생물)이고, '정체'는 공식 발표가 아니라 회의론 연구자(래드퍼드, 2011 책)의 결론이다. '실화 미제사건' 채널에 들일지, 들인다면 '집단 공포가 어떻게 만들어졌나' 사회 현상편으로 한정할지.",
+      "risk_notes": "지목: 범죄 아님, 지목 위험 없음. 사생활: 1995년 첫 목격자는 사인(私人) — 인터뷰가 많이 퍼져 있어도 실명·얼굴·집 쓰지 않고 '카노바나스의 한 주민'으로. '영화를 보고 착각했다'는 래드퍼드의 해석이므로 조롱·단정 금지('조사자는 ~로 본다'). 당시 시장(공인)의 수색 활동은 보도 범위까지, 정치적 동기 단정 금지. 저작물: 훅이 영화 'Species'(1995)의 괴물 'Sil'과의 비교인데, 영화 포스터·스틸·괴물 디자인을 화면에 쓰거나 그대로 본떠 그리면 저작권 문제 → 비교는 말로, 도식은 '등 가시·큰 눈' 같은 특징 목록으로만, 영화 이미지 사용 금지. 2026 Radio Ambulante 회차 등 팟캐스트 구성 차용 금지. 묘사: 피 빠진 가축 사체·상처 클로즈업은 유튜브 동물 폭력 정책상 연령 제한 가능 → 실사·상처 묘사 금지, 3D는 덮인 사체·실루엣 수준. 사실 단정: '흡혈 괴물이 있었다'처럼 쓰지 않는다. 미국·멕시코 '사체'가 옴 걸린 개·코요테였다는 건 DNA 검사 보도 근거로, 푸에르토리코 원조와는 별개임을 명시. 2026-10 멕시코 시우다드후아레스 '추파카브라 영상'(하이메 마우산 공개) 같은 최신 미확인 영상은 쓰지 않는다. 한국 유튜브: 확인 못 함(유튜브·나무위키 열람 막힘). '추파카브라'는 한국에서도 잘 알려진 괴물이라 미스터리·괴담 채널이 이미 다뤘을 가능성이 크다 → novelty 3도 높을 수 있음. 플랫폼: 사체 묘사만 피하면 일반 수준.",
+      "must_avoid": [
+        "첫 목격자의 실명·얼굴·집, 조롱조 서술",
+        "영화 'Species' 포스터·스틸·괴물 디자인 사용·모사",
+        "피 빠진 가축 사체·상처 실사·클로즈업",
+        "추파카브라 실재 단정, 정부 실험설 등 음모론을 사실처럼",
+        "2026 멕시코 미확인 영상 사용"
+      ],
+      "safe_phrasing": [
+        "'1995년 여름, 푸에르토리코 카노바나스에서 가축이 잇따라 죽은 채 발견됐습니다.'",
+        "'한 주민이 창밖에서 본 것을 설명했고, 그 모습이 \"추파카브라\"의 얼굴이 됐습니다.'",
+        "'미국의 조사자 벤저민 래드퍼드는 그 묘사가 그해 개봉한 SF 영화 속 괴물과 닮았다고 봅니다.'",
+        "'미국에서 \"추파카브라\"로 잡힌 동물들은 검사 결과 옴에 걸린 개와 코요테였습니다.'"
+      ],
+      "risk_sources": [
+        "https://skeptoid.com/episodes/815",
+        "https://www.mcgill.ca/oss/node/9559",
+        "https://alibi.com/?p=29985",
+        "https://www.livescience.com/13356-el-chupacabra-mystery-solved.html",
+        "https://www.ibtimes.co.uk/chupacabra-claims-ciudad-juarez-mexico-1827099"
+      ]
+    },
+    {
+      "slug": "expediente-vallecas-1991",
+      "risk": 3,
+      "decision": "사람 판단 필요 (채널 성격·유족)",
+      "needs_human": true,
+      "human_question": "초자연(폴터가이스트) 전설이고 '해결'이 없다. 실제로 숨진 젊은 여성과 지금도 의견이 갈린 가족(어머니 역할을 두고 '조작' 해석까지 보도됨)의 이야기다. 채널에 들일지, 들인다면 '전설이 어떻게 만들어졌나'로 한정하고 가족 안의 갈등·의료 정보를 어디까지 다룰지.",
+      "risk_notes": "지목: 범죄·용의자 없음. 다만 HBO 다큐 보도 일부가 '어머니가 폴터가이스트 서사를 이끌었다'·'조작과 트라우마'를 전함 → 살아 있을 수 있는 사인(어머니)을 '꾸며냈다'는 식으로 그리면 명예훼손 위험. 어머니의 역할은 다루지 않거나 '가족 안에서도 기억이 엇갈린다'까지. 미성년자: 숨진 에스테파니아의 나이가 출처마다 15·17·18세로 갈림 — 미성년이었을 수 있다. 이름·사진은 수십 년간 공개됐지만, 사진 사용 금지·학교·친구(위저보드를 함께 했다는 동급생, 당시 미성년) 신원 금지. 1992년 경찰 출동 때 형제들은 어린아이였고, 한 형제가 다큐에서 '돌을 던졌다'고 털어놓음 → 이름 쓰지 않고 '한 형제'로, 놀림조 금지. 사생활·의료: 형제들이 밝힌 간질(뇌전증) 가능성과 어머니의 병력은 민감한 건강 정보 → 진단처럼 단정하지 말고 '가족 일부는 의학적 원인을 든다' 수준, 어머니 병력은 쓰지 않는다. 공식 사인은 '급사·의심사'로 보도 → 사인 단정 금지. 사실 단정: 경찰 보고서 원문 미확인 — '보고서에 적혔다고 전해진다', 현상을 사실처럼 재연하지 않는다. '위저보드 저주로 죽었다' 서사 금지(실제 사망자를 괴담 소재로 소비). 저작물: 영화 '베로니카'(2017, 넷플릭스 배급)와 HBO Max 다큐 'Expediente Vallecas'(2025-11) — 영화 장면·포스터, 다큐 영상·인터뷰·미공개 자료 사용 금지, 다큐 구성 모방 금지. 한국 유튜브: 직접 확인 못 함(유튜브 열람 막힘). 영화가 넷플릭스로 '끝까지 못 보는 공포영화'라는 화제와 함께 퍼져 '베로니카 실화'로 국내 공포·미스터리 채널이 다뤘을 가능성이 높다(추정) → novelty 3 이하. 플랫폼: 공포 연출 자체는 문제 없으나 빙의·발작 장면 연출 금지.",
+      "must_avoid": [
+        "에스테파니아 사진, 학교·동급생 신원",
+        "어머니가 꾸며냈다는 식의 서술, 어머니 병력",
+        "형제 실명, '돌 던진 형제' 놀림",
+        "사인(뇌전증 등) 단정, '위저보드 저주로 죽었다' 서사",
+        "보고서 속 현상을 사실처럼 재연",
+        "영화 '베로니카'·HBO 다큐의 영상·인터뷰·구성"
+      ],
+      "safe_phrasing": [
+        "'1991년 마드리드 바예카스, 한 젊은 여성이 병원에서 숨졌습니다. 기록에 남은 사인은 \"급사\"였습니다.'",
+        "'1년 뒤, 가족의 신고로 경찰이 그 집을 찾았습니다.'",
+        "'그날 밤의 보고서는 \"설명할 수 없는 일\"을 적었다고 전해집니다. 원문의 문장은 지금도 논쟁거리입니다.'",
+        "'34년 뒤, 가족은 카메라 앞에서 서로 다른 기억을 꺼냈습니다.'"
+      ],
+      "risk_sources": [
+        "https://www.esdiario.com/nacional/251111/172006/expediente-vallecas-historia-unico-caso-portergeist-informe-policial-espana.html",
+        "https://hipertextual.com/cine-television/el-terrorifico-caso-real-en-el-que-se-basa-expediente-vallecas/",
+        "https://es.ara.cat/media/historia-terror_129_5563168.html",
+        "https://creepycatalog.com/the-real-case-behind-the-horror-film-veronica-still-divides-estefanias-family-and-one-brother-admits-what-he-did-during-the-police-visit/",
+        "https://slashfilm.com/1298119/netflix-audiences-couldnt-make-it-through-spanish-horror-film",
+        "https://www.idealista.com/news/node/778193"
+      ]
+    },
+    {
+      "slug": "matute-johns-concepcion-1999",
+      "risk": 4,
+      "decision": "사람 판단 필요 (진행 시 조건부)",
+      "needs_human": true,
+      "human_question": "피해자 어머니와 형이 2026년 넷플릭스 드라마를 '아들의 고통으로 돈을 번다'며 공개적으로 거부했고, 드라마 뒤 어머니가 아들 두개골 사진을 받는 2차 피해까지 있었다. 판결도 책임자도 없는 사건을 이 시점에 우리가 또 영상으로 만들지(유족 연락·동의를 받을지, 보류할지).",
+      "risk_notes": "지목: 책임자 없음. 2016년 7월 디스코텍 전 경비원과 그 동거인이 진술 불일치로 구금됐다 이틀 만에 풀려남(판사 '붙잡아 둘 법적 이유 없음') → 실명·얼굴·직업·당시 사진 금지, '마지막 접촉자' 서사로 의심 유도 금지. 2018년 수사 판사가 '가능한 범인은 이미 숨진 사람들 가운데 있다는 개인적 확신'을 말했다고 보도됨(El Desconcierto) → 고인이라도 특정 인물(디스코텍 관계자 등)을 범인처럼 다루지 않는다(유족·명예 문제). 재판: 2018-12-31 일시 면소(sobreseimiento temporal) — 새 증거가 있으면 다시 열 수 있고 가족은 재개를 원함. 판결 전 재판은 아니라 hard_exclude 는 아니지만 게시 직전 상태 재확인. 유족: 어머니가 넷플릭스·제작사 Fábula 를 '쓰레기'·'고통으로 돈벌이'라 비판, 형은 '어머니가 살아 있을 때 넘지 말아야 할 선'을 말함, 가족 공식 성명도 냄. 드라마 뒤 어머니가 두개골 사진을 받음 — 우리 영상도 같은 반응을 부를 수 있다 → 이것이 최대 위험이고 사람 판단 필요. 진행한다면 유족 발언은 공개 보도 인용까지, 사적 사진·홍보용 얼굴 사진 남용 금지. 묘사: 수사 판단에 '성적으로 학대하려고 펜토바르비탈을 먹였다'는 내용이 있음 → 성범죄 묘사가 중심이 되면 hard_exclude. 언급하더라도 '수사기관은 약물이 투여됐다고 본다' 수준, 성적 동기·과정 재연 금지. 유해 상태·두개골 언급 금지. 저작물: 넷플릭스 'Alguien tiene que saber'(2026-04-15, 8화) 화면·구성·캐릭터 차용 금지. 디스코텍 실명·외관 재연은 운영자·관계자 지목 효과 → '한 디스코텍'으로 일반화 권장. 한국 유튜브: 확인 못 함(유튜브 열람 막힘), 넷플릭스 해외 히트라 국내 노출 가능. 기준 적합성(위험 아님): 2015 사인 정정만 있고 책임자·판결 없음 → '풀린 사건'이 아니라 '끝까지 풀리지 않은' 유형. 플랫폼: 약물·성범죄 언급 방식에 따라 연령 제한 가능.",
+      "must_avoid": [
+        "2016년 구금 후 석방된 두 사람의 실명·얼굴·직업",
+        "고인 포함 특정 인물을 범인처럼 암시(디스코텍 관계자 등)",
+        "성적 학대 동기·과정의 묘사·재연",
+        "유해 상태·두개골, 실사 사진",
+        "넷플릭스 드라마 화면·구성 차용",
+        "유족 반대를 무시한 드라마식 연출, 사건 상태(면소/재개) 단정"
+      ],
+      "safe_phrasing": [
+        "'1999년 11월, 스물세 살 대학생 호르헤가 디스코텍에 간 뒤 돌아오지 않았습니다.'",
+        "'4년 뒤, 그는 산타 후아나의 길가에서 유해로 발견됐습니다.'",
+        "'2015년 감정은 사인을 동물용 마취제 성분 중독으로 고쳤습니다. 누가 그것을 먹였는지는 지금도 밝혀지지 않았습니다.'",
+        "'가족은 지금도 진실을 찾고 있습니다.'"
+      ],
+      "risk_sources": [
+        "https://www.t13.cl/noticia/nacional/caso-matute-johns-dejan-libertad-dos-sospechosos",
+        "https://www.theclinic.cl/2016/07/28/habla-el-hermano-de-jorge-matute-johns-tras-detencion-del-ex-guardia-de-la-cucaracha-y-su-pareja/",
+        "https://eldesconcierto.cl/2018/03/29/ministra-de-caso-matute-aseguro-tener-conviccion-personal-sobre-posible-autor-estaria-dentro-de-las-personas-fallecidas/amp",
+        "https://www.elciudadano.com/?p=590733",
+        "https://www.latercera.com/culto/noticia/madre-de-jorge-matute-johns-vuelve-a-criticar-la-serie-de-netflix-sobre-su-hijo-es-una-basura/",
+        "https://www.theclinic.cl/2026/04/16/alex-matute-johns-y-alguien-tiene-que-saber-en-netflix-no-es-justo-para-nosotros-que-un-dolor-tan-grande-sea-parte-de-una-plataforma-de-entretencion/",
+        "https://www.biobiochile.cl/noticias/sociedad/debate/2026/04/22/maria-teresa-johns-a-raiz-de-la-serie-de-netflix-me-enviaron-una-foto-del-craneo-de-coke.shtml",
+        "https://www.meganoticias.cl/nacional/466650-llamado-familia-jorge-matute-johns-crimen-investigacion-brk-20-11-2024.html"
+      ]
+    },
+    {
+      "slug": "belmez-faces-1971",
+      "risk": 2,
+      "decision": "사람 판단 필요 (채널 성격)",
+      "needs_human": true,
+      "human_question": "범죄도 해결도 없는 초자연 논쟁(진짜 vs 조작)이다. '실화 미제사건' 채널에 들일지. 들인다면 '조작이었다'도 '설명 불가'도 단정하지 않는 '논쟁의 역사'편이 되는데, 그래도 채널 성격에 맞는지.",
+      "risk_notes": "지목: 범죄 아님. 다만 2004년 신문 보도와 2007년 책('Los Caras de Bélmez')이 집주인의 아들을 얼굴을 그린 사람으로 지목했고, 손자·손녀 등 가족이 지금도 마을·집과 관련돼 보도에 나옴 → '가족이 조작했다'고 단정하면 명예 문제, '진짜 초자연'이라 단정하면 허위 정보. 양쪽 모두 '누가 무엇을 주장했다'로, 아들·손주 실명 쓰지 않는다(집주인 고 마리아 고메스 카마라는 공개 인물에 가까워 이름 가능). 분석 결과: CSIC 등 분석 결과가 출처마다 정반대로 인용됨('안료 없음' vs '안료 검출') → 1차 보고서 확인 전 결론 인용 금지. 묘사: 바닥 아래에서 사람 뼈가 나왔다(옛 묘지)는 이야기 — 유골 실사·선정적 연출 금지. 홍보: 2025-12 프랑스 영매 보도자료, 관광 홍보 자료는 근거로 쓰지 않는다. 마을 해석센터(2013)·관광지 사진은 저작권 확인 전 사용 금지. 한국 유튜브: 확인 못 함(유튜브·나무위키 열람 막힘). '세계 미스터리'류 국내 채널이 다뤘을 가능성 있음(추정). 플랫폼: 일반 수준.",
+      "must_avoid": [
+        "'가족이 조작했다' 또는 '초자연 현상이 맞다' 단정",
+        "아들·손주 등 생존 가능 가족의 실명·얼굴",
+        "분석 결과(안료 유무)를 1차 보고서 확인 없이 인용",
+        "바닥 아래 유골의 실사·선정적 연출",
+        "영매·관광 홍보 자료를 근거로 사용"
+      ],
+      "safe_phrasing": [
+        "'1971년 8월, 스페인 남부 작은 마을의 한 부엌 바닥에 얼굴 같은 얼룩이 나타났다는 신고가 들어왔습니다.'",
+        "'어떤 연구자는 초자연 현상이라 했고, 어떤 기자는 누군가 그렸다고 봤습니다.'",
+        "'분석 결과마저 인용하는 사람에 따라 정반대로 전해집니다.'",
+        "'55년이 지난 지금도, 결론은 나지 않았습니다.'"
+      ],
+      "risk_sources": [
+        "https://en.wikipedia.org/wiki/B%C3%A9lmez_Faces",
+        "https://www.metabunk.org/goto/post?id=317921",
+        "https://www.que.es/2026/06/09/belmez-parapsicologia-caras-misterio/",
+        "https://www.eldebate.com/espana/andalucia/20260603/casa-jaen-sigue-dividiendo-espana-misterio-desafia-toda-explicacion_424242.html",
+        "https://escepticos.es/node/26"
+      ]
+    }
+  ]
+}
