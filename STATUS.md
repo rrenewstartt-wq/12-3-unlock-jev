@@ -6,7 +6,8 @@
 - `claude-harness/mystery-unlock-style` → 이 저장소(이력 포함). 12/4 벤치마크 갱신과 **잊혀 있던 ep02 브랜치**를 합쳤다.
   Codex 클라우드 렌더(`scripts/cloud_runner.py`, `.github/workflows/mystery-cloud.yml`, `AGENTS.md`)와 mize-sagun 의 @unlock_kr 분석(`docs/reference/`)도 가져옴.
   자세한 출처와 정리 대상 브랜치·PR: `docs/CONSOLIDATION.md`.
-- 확인: `setup.sh` 재현 "모두 같음", 단위 테스트 7개 통과, ep01 preflight·HyperFrames check 통과, ep02 build 통과(preflight 는 장면 46개가 자리표시라 거부 — 정상).
+- PR 검사(Actions): 바뀐 에피소드만 빌드·check, 제작 중 에피소드는 경고로 통과(`docs/cloud-first.md`). 렌더는 수동 실행 + 엄격 검사.
+- 확인: `setup.sh` 재현 "모두 같음", 단위 테스트 통과(지금 16개), ep01 preflight·HyperFrames check 통과, ep02 build 통과(preflight 는 장면 46개가 자리표시라 거부 — 정상).
 
 ## 2026-12-04 벤치마크 갱신 (6편)
 - @unlock_kr 영상 6편(+2: 11-20 「14년만에 풀린 일본 장기 미제사건」 45만, 11-27 「…고토 멘션 사건」 8.8만), 구독자 3.83만.
@@ -40,6 +41,7 @@
   (0절 = 원문 확인 정정표, 본문보다 우선), 원문 확인 `-sources.md`, 당시 지면 자료 후보 `-archive.md`.
 - `episodes/ep02-yiya-murano`: **대본 v2 초안**(11-20, 대본팀 script-writer, 46장면, 읽기 속도 기준 16:30). 구성 `-beats.md`, 재료 `-factpack.md`.
   - 남은 일: script-critic 검토 전 / `data/facts.md` 는 v1 기준이라 v2 자막과 다시 대조해야 함 / 장면 46개 모두 자리표시.
+  - HyperFrames check 경고 1개: `compositions/captions.html` 에 시간 요소 335개(16분 자막이 한 파일) — 장면 묶음별로 나누라는 권고. 렌더 전에 build.py 에서 나눌지 판단.
   - `structure_check` 2/8: v2 는 12/4 "두 시점 구조" 분석 전에 쓰여 첫 질문·막힘·되감기가 없다(전환 0.72). 두 시점 구조로 고칠지, 11분으로 줄일지 결정 필요(아래 결정 대기 6).
   - (아래는 v1 당시 기록)
   장면은 아직 자리표시 — build·check 통과만 확인. 3D 세트(`monserrat.js` 계단·거실·외관, 판사 책상)와 2D 도식 16개가 남음.

@@ -87,6 +87,29 @@ class CloudRunnerTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Duplicate"):
                 runner.inspect(ep)
 
+    def test_allow_incomplete_reports_gaps_instead_of_failing(self):
+        with tempfile.TemporaryDirectory() as td:
+            ep = fake_episode(Path(td))
+            (ep / "scenes.py").write_text("def opening(sid,dur,q): pass\n", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "Unimplemented"):
+                runner.inspect(ep)
+            report = runner.inspect(ep, allow_incomplete=True)
+            self.assertFalse(report["render_ready"])
+            self.assertTrue(any("ending" in x for x in report["incomplete"]))
+
+    def test_allow_incomplete_still_rejects_structural_errors(self):
+        with tempfile.TemporaryDirectory() as td:
+            ep = fake_episode(Path(td))
+            (ep / "data/script.txt").write_text("@opening\nA\n@opening\nB\n", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "Duplicate"):
+                runner.inspect(ep, allow_incomplete=True)
+
+    def test_complete_episode_is_render_ready(self):
+        with tempfile.TemporaryDirectory() as td:
+            report = runner.inspect(fake_episode(Path(td)))
+            self.assertTrue(report["render_ready"])
+            self.assertEqual(report["incomplete"], [])
+
 
 if __name__ == "__main__":
     unittest.main()

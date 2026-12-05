@@ -5,6 +5,12 @@ Run from anywhere:
   python3 scripts/cloud_runner.py preflight --episode ep01-somerton
   python3 scripts/cloud_runner.py check --episode ep01-somerton
   python3 scripts/cloud_runner.py render --episode ep01-somerton --thumb-large "73년" --thumb-small "이름 없던 남자"
+  python3 scripts/cloud_runner.py check --episode ep02-yiya-murano --allow-incomplete   # PR check of an episode in production
+
+--allow-incomplete (check only): an episode that is still being made — placeholder scenes, the new_episode
+scaffold script, an unfilled facts ledger — is built and HyperFrames-checked anyway, and those gaps are reported
+as "incomplete" with render_ready=false instead of failing. Structural errors (bad ids, duplicate scenes, missing
+files), build errors and check errors still fail. render never accepts it.
 
 Output is in episodes/<ep>/renders/ plus episodes/<ep>/thumbnail/.
 Rendering is NOT human or publication approval.
@@ -34,7 +40,14 @@ def episode_dir(slug: str) -> Path:
     return ep
 
 
-def inspect(ep: Path) -> dict:
+def inspect(ep: Path, allow_incomplete: bool = False) -> dict:
+    incomplete = []
+
+    def gap(message: str) -> None:
+        if not allow_incomplete:
+            raise ValueError(message)
+        incomplete.append(message)
+
     needed = [
         "data/script.txt", "data/facts.md", "data/build_script.py",
         "scenes.py", "scenes_kit.py", "build.py", "package.json",
@@ -54,16 +67,16 @@ def inspect(ep: Path) -> dict:
     if len(scene_ids) != len(set(scene_ids)):
         raise ValueError("Duplicate @scene identifiers")
     if "(장소)" in script or "19XX" in script or "(도입의" in script:
-        raise ValueError("Scaffold placeholder script not replaced")
+        gap("Scaffold placeholder script not replaced")
 
     tree = ast.parse((ep / "scenes.py").read_text(encoding="utf-8"))
     functions = {n.name for n in tree.body if isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef))}
-    incomplete = [name for name in scene_ids if name not in functions]
-    if incomplete:
-        raise ValueError(f"Unimplemented scenes (would render placeholder): {incomplete}")
+    unimplemented = [name for name in scene_ids if name not in functions]
+    if unimplemented:
+        gap(f"Unimplemented scenes (would render placeholder): {unimplemented}")
     facts = (ep / "data/facts.md").read_text(encoding="utf-8")
     if "| 자막 | 근거 | 상태 |" not in facts or "(URL, 열람일)" in facts:
-        raise ValueError("Incomplete facts.md evidence ledger")
+        gap("Incomplete facts.md evidence ledger")
     warnings = []
     unverified = [
         line.strip() for line in facts.splitlines()
@@ -82,6 +95,8 @@ def inspect(ep: Path) -> dict:
         "scene_ids": scene_ids,
         "unverified_evidence_rows": len(unverified),
         "warnings": warnings,
+        "render_ready": not incomplete,
+        "incomplete": incomplete,
         "human_review_required": True,
         "publication_approved": False
     }
@@ -172,15 +187,19 @@ def main() -> int:
     parser.add_argument("--thumb-at", type=float, default=10)
     parser.add_argument("--quality", choices=["draft", "standard", "high"], default="standard")
     parser.add_argument("--workers", type=int, choices=range(1, 5), default=2)
+    parser.add_argument("--allow-incomplete", action="store_true",
+                        help="check only: report placeholder scenes / scaffold / unfilled facts instead of failing")
     args = parser.parse_args()
+    if args.allow_incomplete and args.mode != "check":
+        parser.error("--allow-incomplete is only for check (render and preflight stay strict)")
     try:
         ep = episode_dir(args.episode)
-        report = inspect(ep)
+        report = inspect(ep, allow_incomplete=args.allow_incomplete)
         report["generated_at_utc"] = datetime.now(timezone.utc).isoformat()
         report["status"] = "preflight-passed"
         if args.mode in ("check", "render"):
             build_and_check(ep)
-            report["status"] = "check-passed"
+            report["status"] = "check-passed" if report["render_ready"] else "check-passed-incomplete"
         if args.mode == "render":
             large = args.thumb_large or ("73년" if ep.name == "ep01-somerton" else "실화 사건")
             small = args.thumb_small or ("이름 없던 남자" if ep.name == "ep01-somerton" else ep.name[5:][:16])

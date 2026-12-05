@@ -55,6 +55,8 @@
 bash scripts/setup.sh                                   # 새 환경: 설치·자산 복원·재현 확인 (docs/SETUP.md). 이어서 할 일은 STATUS.md
 python3 -m unittest discover -s tests                   # 단위 테스트
 python3 scripts/cloud_runner.py preflight --episode <ep> # 자리표시 장면·대본 뼈대가 남았으면 거부
+python3 scripts/cloud_runner.py check --episode <ep> --allow-incomplete  # PR 검사와 같음: 제작 중이면 경고로 보고
+python3 scripts/changed_episodes.py --base origin/main  # PR 이 검사할 에피소드 (Actions: 바뀐 에피소드만, 공용 코드면 ep01 도)
 python3 scripts/benchmark.py @unlock_kr --source supadata  # 벤치마크 수집 + 대본 시간표(yt-dlp 기본 경로는 봇 확인 시 --offline)
 python3 scripts/structure_check.py episodes/<ep>        # 대본 구조를 벤치마크 시간표와 비교(--variant solved|open)
 python3 scripts/topics.py list --top 10                 # 소재 후보 순위 (add / check / set / show)

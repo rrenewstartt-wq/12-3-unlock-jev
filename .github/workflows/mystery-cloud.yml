@@ -42,12 +42,53 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  # 1) Unit tests + which episodes this change touches (scripts/changed_episodes.py).
+  #    PR: changed episodes (+ ep01 when shared code changed; none for docs-only).  Manual run: the chosen episode.
+  plan:
+    name: Unit tests and changed episodes
+    runs-on: ubuntu-22.04
+    timeout-minutes: 10
+    outputs:
+      episodes: ${{ steps.pick.outputs.episodes }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Python unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Pick episodes to check
+        id: pick
+        env:
+          EVENT: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          EPISODE: ${{ inputs.episode }}
+        run: |
+          if [ "$EVENT" = "workflow_dispatch" ]; then
+            printf 'episodes=%s\n' "$(python -c 'import json,sys; print(json.dumps([sys.argv[1]]))' "$EPISODE")" >> "$GITHUB_OUTPUT"
+          else
+            python scripts/changed_episodes.py --base "$BASE_SHA" --github-output
+          fi
+          cat "$GITHUB_OUTPUT"
+
+  # 2) Build + HyperFrames check, one job per episode (each shows its own ✓/✗ on the PR).
+  #    PR: an episode still in production (placeholder scenes, scaffold, unfilled facts) passes with a warning
+  #    and status check-passed-incomplete. Manual run before rendering: strict, it must be render-ready.
   verify:
-    name: Tests and HyperFrames check
+    name: Check ${{ matrix.episode }}
+    needs: plan
+    if: needs.plan.outputs.episodes != '[]'
     runs-on: ubuntu-22.04
     timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        episode: ${{ fromJSON(needs.plan.outputs.episodes) }}
     env:
-      EPISODE: ${{ github.event_name == 'workflow_dispatch' && inputs.episode || 'ep01-somerton' }}
+      EPISODE: ${{ matrix.episode }}
+      INCOMPLETE_FLAG: ${{ github.event_name == 'pull_request' && '--allow-incomplete' || '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -62,20 +103,35 @@ jobs:
           sudo apt-get install -y ffmpeg
           python -m pip install --upgrade pip
           python -m pip install -r requirements.txt
-      - name: Python unit tests
-        run: python -m unittest discover -s tests -v
-      - name: Preflight (no placeholder scenes)
-        run: python scripts/cloud_runner.py preflight --episode "$EPISODE"
-      - name: HyperFrames build and browser check
-        run: python scripts/cloud_runner.py check --episode "$EPISODE"
+      - name: Build and HyperFrames browser check
+        run: python scripts/cloud_runner.py check --episode "$EPISODE" $INCOMPLETE_FLAG
+      - name: Summary
+        if: always()
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, os, pathlib
+          ep = os.environ["EPISODE"]
+          p = pathlib.Path("episodes", ep, "renders", "cloud-report.json")
+          if not p.is_file():
+              print(f"### {ep}\n\n✗ 검사 실패 — 로그를 보세요.")
+          else:
+              r = json.loads(p.read_text(encoding="utf-8"))
+              print(f"### {ep} — {r['status']}\n")
+              print(f"- 장면 {r['scenes']}개, 근거 ⚠️ {r['unverified_evidence_rows']}개")
+              print(f"- 렌더 준비: {'예' if r.get('render_ready') else '아니오 (제작 중)'}")
+              for x in r.get("incomplete", []):
+                  print(f"- 제작 중: {x[:300]}")
+              for x in r["warnings"]:
+                  print(f"- 경고: {x}")
+          PY
       - name: Upload check report
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: mystery-check-${{ github.run_id }}
+          name: mystery-check-${{ matrix.episode }}-${{ github.run_id }}
           retention-days: 14
           if-no-files-found: ignore
-          path: episodes/${{ env.EPISODE }}/renders/cloud-report.json
+          path: episodes/${{ matrix.episode }}/renders/cloud-report.json
 
   render:
     name: Cloud MP4 + two thumbnails

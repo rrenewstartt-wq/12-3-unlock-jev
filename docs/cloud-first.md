@@ -35,7 +35,19 @@ Artifact retention is configured for **14 days**. Download and back up approved 
 
 ### On the PR branch
 
-The push/PR workflow runs unit tests, episode preflight and HyperFrames check **without paying the cost of a complete render**. Full rendering is intentionally opt-in via workflow_dispatch after merging; no claim of successful MP4 generation should be made until that action has completed and the artifact has been inspected.
+Every pull request runs the unit tests and then checks **only the episodes the PR changed** (`scripts/changed_episodes.py`),
+one job per episode, **without paying the cost of a complete render**:
+
+| What the PR changes | Episodes checked |
+|---|---|
+| files in `episodes/<ep>/` | that episode |
+| shared code (`scripts/`, `thumbkit/`, `assets/`, `requirements.txt`, the workflow, tests …) | also `ep01-somerton` as the reference |
+| only docs / research data (`docs/`, `*.md`, `data/topics/`, `data/benchmark/`, `.claude/`, `notebooks/`) | none (unit tests only) |
+
+On a PR an episode still in production (placeholder scenes, the scaffold script, an unfilled facts ledger) is built and
+checked with `--allow-incomplete`: it passes, the job summary lists what is missing, and the report says
+`render_ready: false` / `check-passed-incomplete`. Build errors, HyperFrames check errors and structural errors still fail.
+A manual run checks strictly, so the render job only starts for a render-ready episode. Full rendering is intentionally opt-in via workflow_dispatch after merging; no claim of successful MP4 generation should be made until that action has completed and the artifact has been inspected.
 
 ## Quality gates
 

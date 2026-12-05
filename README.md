@@ -19,7 +19,7 @@ AGENTS.md                Codex/ChatGPT 용 지침(클라우드 렌더 흐름)
                          대본 팀: script-writer, script-critic
                          썸네일 팀: thumb-copywriter, thumb-copy-critic(문구) / thumb-director, thumb-builder, thumb-critic(이미지)
 .agents/skills/typesafe-ai/  TypeSafe Jev(타입 질문 → 보정된 확률) 연동 지침 — 키워드 판정을 질문으로 바꿀 때
-.github/workflows/mystery-cloud.yml  PR 때 테스트·preflight·HyperFrames check, 수동 실행 시 클라우드 MP4 + 썸네일
+.github/workflows/mystery-cloud.yml  PR 때 테스트 + 바뀐 에피소드만 빌드·HyperFrames check, 수동 실행 시 클라우드 MP4 + 썸네일
 docs/
   benchmark-report.md    @unlock_kr 분석 (제목·대본 시간표·화면·썸네일, 6편 2026-12-04)
   script-formula.md      대본 7단계, 두 시점 구조 시간표, 문장 규칙, 제목 공식
@@ -48,7 +48,8 @@ scripts/
   fetch_benchmark.py     커밋하지 않는 벤치마크 썸네일 다시 받기
   voice.py               내레이션 pack(대본 → 줄 단위) / import(WAV → 자막·장면 재계산)
   topics.py              소재 백로그: add(중복·이미 다룬 사건 거름) / list / check / set / show / rescore
-  cloud_runner.py        preflight(자리표시 장면 거부) → check → render + 썸네일 2장 → cloud-report.json
+  cloud_runner.py        preflight(자리표시 장면 거부) → check(--allow-incomplete: 제작 중은 경고) → render + 썸네일 2장 → cloud-report.json
+  changed_episodes.py    PR 이 바꾼 에피소드 고르기(공용 코드면 ep01 도, 문서만이면 없음) — Actions 검사용
 tests/                   python3 -m unittest discover -s tests
 notebooks/voxcpm2_voice.ipynb  Colab: 내 목소리 등록 → 에피소드 줄 생성 → zip
 thumbkit/                썸네일 3D 정지 장면 도구(thumbkit.js: CC0 모델·질감·HDRI, 종이, 조명, 초점 마스크) + three.js

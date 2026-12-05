@@ -24,6 +24,8 @@ From the repository root:
 python3 -m unittest discover -s tests -v
 python3 scripts/cloud_runner.py preflight --episode ep01-somerton
 python3 scripts/cloud_runner.py check --episode ep01-somerton
+python3 scripts/cloud_runner.py check --episode ep02-yiya-murano --allow-incomplete   # episode in production (what PRs run)
+python3 scripts/changed_episodes.py --base origin/main                                 # which episodes a PR checks
 python3 scripts/cloud_runner.py render --episode ep01-somerton --thumb-large "73년" --thumb-small "이름 없던 남자"
 ```
 
