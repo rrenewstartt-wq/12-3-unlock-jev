@@ -1,0 +1,125 @@
+name: Mystery / cloud-first video build
+
+on:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Existing episode folder (epNN-slug)"
+        type: string
+        required: true
+        default: "ep01-somerton"
+      render_full:
+        description: "Render complete MP4 and thumbnails"
+        type: boolean
+        required: true
+        default: true
+      thumb_large:
+        description: "Large thumbnail text (optional)"
+        type: string
+        required: false
+        default: ""
+      thumb_small:
+        description: "Small thumbnail text (optional)"
+        type: string
+        required: false
+        default: ""
+      quality:
+        description: "Render quality"
+        type: choice
+        required: true
+        default: "standard"
+        options:
+          - "draft"
+          - "standard"
+          - "high"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mystery-cloud-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Tests and HyperFrames check
+    runs-on: ubuntu-22.04
+    timeout-minutes: 35
+    env:
+      EPISODE: ${{ github.event_name == 'workflow_dispatch' && inputs.episode || 'ep01-somerton' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install cloud dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+      - name: Python unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Preflight (no placeholder scenes)
+        run: python scripts/cloud_runner.py preflight --episode "$EPISODE"
+      - name: HyperFrames build and browser check
+        run: python scripts/cloud_runner.py check --episode "$EPISODE"
+      - name: Upload check report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mystery-check-${{ github.run_id }}
+          retention-days: 14
+          if-no-files-found: ignore
+          path: episodes/${{ env.EPISODE }}/renders/cloud-report.json
+
+  render:
+    name: Cloud MP4 + two thumbnails
+    if: github.event_name == 'workflow_dispatch' && inputs.render_full
+    needs: verify
+    runs-on: ubuntu-22.04
+    timeout-minutes: 355
+    env:
+      EPISODE: ${{ inputs.episode }}
+      THUMB_LARGE: ${{ inputs.thumb_large }}
+      THUMB_SMALL: ${{ inputs.thumb_small }}
+      QUALITY: ${{ inputs.quality }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install renderer dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m pip install -r requirements.txt
+          npm install --global playwright@1.63.0
+          npx playwright install --with-deps chromium
+      - name: Render and verify MP4; generate both thumbnails
+        run: |
+          python scripts/cloud_runner.py render \
+            --episode "$EPISODE" \
+            --thumb-large "$THUMB_LARGE" \
+            --thumb-small "$THUMB_SMALL" \
+            --quality "$QUALITY" \
+            --workers 2
+      - name: Upload render artifacts for review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mystery-${{ inputs.episode }}-${{ github.run_id }}
+          retention-days: 14
+          if-no-files-found: warn
+          path: |
+            episodes/${{ env.EPISODE }}/renders/*.mp4
+            episodes/${{ env.EPISODE }}/renders/cloud-report.json
+            episodes/${{ env.EPISODE }}/thumbnail/thumb-notext.jpg
+            episodes/${{ env.EPISODE }}/thumbnail/thumb-text.jpg

@@ -1,6 +1,6 @@
 # mystery-unlock-style 하네스 — Claude 운영 지침
 
-이 폴더는 **해외 실화 미제사건 롱폼(16:9) 채널**을 만드는 하네스다. 벤치마크는 @unlock_kr 이고,
+이 저장소는 **해외 실화 미제사건 롱폼(16:9) 채널**을 만드는 하네스다. 벤치마크는 @unlock_kr 이고,
 **형식만 가져오고 표현은 직접 만든다**(`docs/originality.md`). 영상은 HyperFrames(HTML → MP4)로 만든다.
 
 ## 파이프라인
@@ -18,7 +18,7 @@
 [8 썸네일]   썸네일 팀: thumb-director → thumb-builder(thumbkit 3D 정지 장면) → thumb-critic → thumbnail/out/   (/thumbnail, docs/thumbnail-benchmark.md → thumbnail-formula.md)
 ```
 
-슬래시 스킬: `/benchmark` `/scout` `/plan` `/make-episode` `/review` `/thumbnail`. 팀 에이전트: `.claude/agents/`(기획·소재: case-scout, source-verifier, risk-reviewer, episode-planner / 썸네일: thumb-copywriter, thumb-copy-critic, thumb-director, thumb-builder, thumb-critic). HyperFrames 작업 전에는 `/hyperframes` 스킬을 먼저 읽는다(렌더 계약).
+슬래시 스킬: `/benchmark` `/scout` `/plan` `/make-episode` `/review` `/thumbnail`. 팀 에이전트: `.claude/agents/`(기획·소재: case-scout, source-verifier, risk-reviewer, episode-planner / 대본: script-writer, script-critic / 썸네일: thumb-copywriter, thumb-copy-critic, thumb-director, thumb-builder, thumb-critic). HyperFrames 작업 전에는 `/hyperframes` 스킬을 먼저 읽는다(렌더 계약). TypeSafe Jev 질문을 설계할 때는 `.agents/skills/typesafe-ai/SKILL.md` 를 읽는다.
 
 ## 에피소드 폴더 계약 (`episodes/<ep>/`)
 - `data/script.txt` → `python3 data/build_script.py` → `data/script.json`(장면·자막 시각). **대본은 여기만 고친다.**
@@ -28,6 +28,15 @@
 - `assets/lib/world.js` — 마네킹·카메라 키 공용 3D 도구. 사건별 세트는 같은 폴더에 새 파일로.
 - `data/facts.md` — 모든 자막의 근거. `SPEC.md` — 그 에피소드의 룩·장면 설계.
 - `renders/`, `.hyperframes/` 는 커밋하지 않는다(용량 큼, 다시 만들 수 있음).
+
+## 저장소 하나, 작업 흐름 하나
+이 채널(@unlock_kr 형식의 해외 실화 미제사건 롱폼)의 작업은 **이 저장소에서만** 한다. 예전에는 같은 일이 여러 하네스·브랜치에서
+따로 진행되다 잊혔다(`docs/CONSOLIDATION.md`). 그래서:
+- **세션 시작:** `STATUS.md` 를 읽고, `git fetch` 후 열린 PR과 최근 브랜치(`git branch -r --sort=-committerdate | head`)를 본다.
+  STATUS 에 없는 진행 중 작업이 브랜치에 있으면 먼저 사용자에게 알린다.
+- **세션 끝:** 결과를 커밋·푸시하고 PR을 연다(병합은 사람이). `STATUS.md` 의 "다음 순서"와 "결정 대기"를 갱신한다.
+- 벤치마크 분석·새 형식 실험을 다른 저장소나 폴더에 새 하네스로 만들지 않는다. 여기 `docs/`·`scripts/` 를 고친다.
+- 다른 도구(Codex·ChatGPT)는 `AGENTS.md` 를 따른다. 같은 규칙이다.
 
 ## 반드시 지킬 것
 1. **복제 금지:** 벤치마크 채널의 대본 문장·썸네일·그래픽·채널명·빨간 단색을 쓰지 않는다. 벤치마크 원본 자료는 `raw/` 에만, 커밋 금지.
@@ -44,6 +53,8 @@
 ## 자주 쓰는 명령
 ```bash
 bash scripts/setup.sh                                   # 새 환경: 설치·자산 복원·재현 확인 (docs/SETUP.md). 이어서 할 일은 STATUS.md
+python3 -m unittest discover -s tests                   # 단위 테스트
+python3 scripts/cloud_runner.py preflight --episode <ep> # 자리표시 장면·대본 뼈대가 남았으면 거부
 python3 scripts/benchmark.py @unlock_kr --source supadata  # 벤치마크 수집 + 대본 시간표(yt-dlp 기본 경로는 봇 확인 시 --offline)
 python3 scripts/structure_check.py episodes/<ep>        # 대본 구조를 벤치마크 시간표와 비교(--variant solved|open)
 python3 scripts/topics.py list --top 10                 # 소재 후보 순위 (add / check / set / show)

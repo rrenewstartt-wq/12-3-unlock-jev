@@ -65,6 +65,10 @@ def main():
     (dst / "data" / "script.txt").write_text(SCRIPT_TPL, encoding="utf-8")
     (dst / "data" / "facts.md").write_text(FACTS_TPL.format(name=name), encoding="utf-8")
     (dst / "scenes.py").write_text(SCENES_TPL.replace("__NAME__", name), encoding="utf-8")
+    package_path = dst / "package.json"
+    package = json.loads(package_path.read_text(encoding="utf-8"))
+    package["name"] = slug
+    package_path.write_text(json.dumps(package, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     spec = (REF / "SPEC.md").read_text(encoding="utf-8")
     spec = spec.split("\n## ", 1)
     (dst / "SPEC.md").write_text(

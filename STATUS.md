@@ -1,6 +1,12 @@
-# 현재 상태와 다음 할 일 (2026-12-04 기준)
+# 현재 상태와 다음 할 일 (2026-12-05 기준)
 
 새 세션·다른 계정에서 이어 갈 때 이 파일부터 읽는다. 설치는 `docs/SETUP.md` (`bash scripts/setup.sh`).
+
+## 2026-12-05 독립 저장소로 통합
+- `claude-harness/mystery-unlock-style` → 이 저장소(이력 포함). 12/4 벤치마크 갱신과 **잊혀 있던 ep02 브랜치**를 합쳤다.
+  Codex 클라우드 렌더(`scripts/cloud_runner.py`, `.github/workflows/mystery-cloud.yml`, `AGENTS.md`)와 mize-sagun 의 @unlock_kr 분석(`docs/reference/`)도 가져옴.
+  자세한 출처와 정리 대상 브랜치·PR: `docs/CONSOLIDATION.md`.
+- 확인: `setup.sh` 재현 "모두 같음", 단위 테스트 7개 통과, ep01 preflight·HyperFrames check 통과, ep02 build 통과(preflight 는 장면 46개가 자리표시라 거부 — 정상).
 
 ## 2026-12-04 벤치마크 갱신 (6편)
 - @unlock_kr 영상 6편(+2: 11-20 「14년만에 풀린 일본 장기 미제사건」 45만, 11-27 「…고토 멘션 사건」 8.8만), 구독자 3.83만.
@@ -32,7 +38,10 @@
 ## ep02 이야(Yiya) 무라노 (1979 부에노스아이레스, 진행 중)
 - 소재: 스페인어권 2차 발굴 → 선정(`data/topics/backlog.json`), 기획안 `data/topics/plans/yiya-murano-monserrat-1979.md`
   (0절 = 원문 확인 정정표, 본문보다 우선), 원문 확인 `-sources.md`, 당시 지면 자료 후보 `-archive.md`.
-- `episodes/ep02-yiya-murano`: **대본 v1**(22장면·117줄, 읽기 속도 기준 5:43, 내레이션 400자/분이면 약 5.8분) + `data/facts.md`(자막별 근거 ✅/⚠️).
+- `episodes/ep02-yiya-murano`: **대본 v2 초안**(11-20, 대본팀 script-writer, 46장면, 읽기 속도 기준 16:30). 구성 `-beats.md`, 재료 `-factpack.md`.
+  - 남은 일: script-critic 검토 전 / `data/facts.md` 는 v1 기준이라 v2 자막과 다시 대조해야 함 / 장면 46개 모두 자리표시.
+  - `structure_check` 2/8: v2 는 12/4 "두 시점 구조" 분석 전에 쓰여 첫 질문·막힘·되감기가 없다(전환 0.72). 두 시점 구조로 고칠지, 11분으로 줄일지 결정 필요(아래 결정 대기 6).
+  - (아래는 v1 당시 기록)
   장면은 아직 자리표시 — build·check 통과만 확인. 3D 세트(`monserrat.js` 계단·거실·외관, 판사 책상)와 2D 도식 16개가 남음.
 - 기획안과 달라진 점: 피해자 셋째 '육촌'은 스페인어 위키 "prima segunda" 로 확인(⚠️ 단일) / 1982 1심은 구두 공판 없는 서면 절차라 3D '법정' 대신 **판사 책상** /
   지도엔 몬세라트·멕시코 거리만 / 길이는 10분 → 약 6분(확인된 사실만으로 채운 결과, 늘리려면 5단계 단서 보강 필요).
@@ -43,6 +52,8 @@
 3. ~~다음 편 사건~~ → 이야 무라노로 진행 중.
 4. ~~ep02 제목·길이~~ → 제목 **T3 「무죄 3년 만에 종신형으로 뒤집힌 아르헨티나 독살 사건」**, 길이 **15~20분**(사용자 결정). 대본은 기획팀 구성안(`-beats.md`) → 대본팀(script-writer → script-critic) 으로 다시 씀. 사실 재료는 `-factpack.md`.
 5. ep02 기록 자료(archive.md 5절): 무라노 본인 얼굴이 든 1979 잡지 지면을 쓸지, 피해자 이름을 가린 예심 결정문 지면을 쓸지, 미국 URAA 위험 감수 여부.
+6. **ep02 길이·구조 재결정:** 11-20 에 15~20분으로 정했지만 12/4 벤치마크는 11분 안팎 편이 더 잘 됐다. v2(16:30)를 유지할지, 두 시점 구조로 11분 안팎으로 다시 짤지.
+7. **정리할 브랜치·PR**(claude-harness): `docs/CONSOLIDATION.md` 의 목록을 닫거나 보관할지.
 
 ## 다음 순서 (사건이 정해지면)
 `/plan <slug>` → facts.md(1차 자료) → 대본 → 장면(3D 섞기 + 2D 도식) → `/review` → 렌더 → `/thumbnail`(문구 먼저) → 음성(본인) → 사람이 업로드.
